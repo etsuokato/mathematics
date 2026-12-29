@@ -25,7 +25,8 @@ topics:
   information:
     name: Information theory and probability
     guide: Which optimization problems characterize relative entropy? Start with the fixed three-point mean constraint, then
-      ask what choices reveal when the reward is also unknown. The Bayesian paper in the tetration section gives
+      ask what choices reveal when the reward is also unknown. The likelihood tilt paper asks how few changes
+      of reference suffice to identify relative entropy. The Bayesian paper in the tetration section gives
       another characterization via consistency.
 papers:
 - key: Kato2026Abel
@@ -288,3 +289,31 @@ papers:
     statistic in Corollary 2. ChatGPT verified the extension and added the converse using the two
     contrast equations. The sixth Claude report suggested clarifying the example and the directional
     argument in Corollary 2 and reusing its notation in Corollary 4.
+- key: Kato2026LikelihoodTilts
+  hexagon: 2612.11098v1
+  year: 2026
+  topic: information
+  title: Characterizing relative entropy by invariance under likelihood tilts
+  summary: On a fixed three-point mean slice, a rule minimizes a finite convex f-divergence and fixes
+    feasible inputs. Invariance under one nonzero exponential tilt at every positive reference forces
+    the divergence to be a nonnegative multiple of relative entropy. For tests starting at feasible
+    laws, the paper classifies all additive subgroups of tilt parameters and gives a finite interval
+    test for lattices.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: ChatGPT 6.3 Astra developed the arguments and drafted and revised the manuscript. Claude Opus 5.6
+    and Gemini 3.1 Pro reviewed drafts 0.1 through 0.5, 0.7 and 0.8. The first Claude report proposed
+    the one-sided formulation, omitted intervals and the reduction and five-point example in Proposition
+    6. The second Claude report proposed the lattice criterion in Theorem 2, its consequences for fine
+    lattices and the exceptional mean, and the tail increment argument. The third Claude report
+    suggested stating the classification of global tests after Theorem 3 and clarifying several steps of
+    its proof. The fifth Claude report suggested distinguishing the starting mixtures for the two tests
+    in Section 5. The Claude report on draft 0.7 suggested clarifying the induced priors and the
+    comparison of fitted parameters in Section 4.6. The Claude report on draft 0.8 suggested
+    distinguishing the roles of Remark 4.8 and equation (5.19) of [TVV] in Section 1. ChatGPT developed
+    the finite interval test, the extension of Lemma 2.1 to rational spacings and the proof of Theorem
+    3. ChatGPT compared Axiom I5 of [TVV] with Theorem 3 and developed the example in Section 4.6.
+    ChatGPT verified the quadratic identities in Section 4.6 using SymPy. ChatGPT checked the numerical
+    example by interval arithmetic and rechecked it with rational bounds. The endpoint scaling in
+    Section 4 was informed by a related argument for approximate invariance developed from a Claude Opus
+    5.6 review.

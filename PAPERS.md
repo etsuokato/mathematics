@@ -61,3 +61,6 @@
 
 **Identifying rewards and information costs from constrained choice**  
 [2612.10978v1](https://hexagonmath.org/2612.10978v1) · [PDF](https://hexagonmath.org/pdf/2612.10978v1) · BibTeX `Kato2026ConstrainedChoice`
+
+**Characterizing relative entropy by invariance under likelihood tilts**  
+[2612.11098v1](https://hexagonmath.org/2612.11098v1) · [PDF](https://hexagonmath.org/pdf/2612.11098v1) · BibTeX `Kato2026LikelihoodTilts`
