@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Research map](../RESEARCH-MAP.md) · [BibTeX](../references.bib)
 
-Which optimization problems characterize relative entropy? Start with the fixed three-point mean constraint, then ask what choices reveal when the reward is also unknown. The likelihood tilt paper asks how few changes of reference suffice to identify relative entropy. The Bayesian paper in the tetration section gives another characterization via consistency.
+Which optimization problems characterize relative entropy? Start with the fixed three-point mean constraint, then ask what choices reveal when the reward is also unknown. The stability paper studies how errors in observed choices affect recovery and what can be estimated from finite designs. The likelihood tilt paper asks how few changes of reference suffice to identify relative entropy. The Bayesian paper in the tetration section gives another characterization via consistency.
 
 ## Characterizing relative entropy by one fixed three-point moment constraint
 
@@ -21,3 +21,9 @@ With three distinct sites and a fixed interior mean, varying the prior identifie
 On a fixed three-point mean slice, a rule minimizes a finite convex f-divergence and fixes feasible inputs. Invariance under one nonzero exponential tilt at every positive reference forces the divergence to be a nonnegative multiple of relative entropy. For tests starting at feasible laws, the paper classifies all additive subgroups of tilt parameters and gives a finite interval test for lattices.
 
 [2612.11098v1](https://hexagonmath.org/2612.11098v1) · [PDF](https://hexagonmath.org/pdf/2612.11098v1) · BibTeX `Kato2026LikelihoodTilts` · [AI use](../AI-DISCLOSURE.md#kato2026likelihoodtilts)
+
+## Stability of KL choice and finite-design estimation of information costs under a three-point mean constraint
+
+On a three-point mean constraint, the paper bounds errors in recovering an information cost and a reward contrast from discrepancies in choice log odds. It gives sharp thresholds for stability under one-sided tests. For finite designs, it shows how distinct costs can produce identical choices and bounds the estimation error of a monotone spline fit.
+
+[2612.11147v1](https://hexagonmath.org/2612.11147v1) · [PDF](https://hexagonmath.org/pdf/2612.11147v1) · BibTeX `Kato2026KLChoiceStability` · [AI use](../AI-DISCLOSURE.md#kato2026klchoicestability)

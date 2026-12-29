@@ -64,3 +64,6 @@
 
 **Characterizing relative entropy by invariance under likelihood tilts**  
 [2612.11098v1](https://hexagonmath.org/2612.11098v1) · [PDF](https://hexagonmath.org/pdf/2612.11098v1) · BibTeX `Kato2026LikelihoodTilts`
+
+**Stability of KL choice and finite-design estimation of information costs under a three-point mean constraint**  
+[2612.11147v1](https://hexagonmath.org/2612.11147v1) · [PDF](https://hexagonmath.org/pdf/2612.11147v1) · BibTeX `Kato2026KLChoiceStability`

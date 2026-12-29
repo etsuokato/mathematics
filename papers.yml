@@ -25,7 +25,8 @@ topics:
   information:
     name: Information theory and probability
     guide: Which optimization problems characterize relative entropy? Start with the fixed three-point mean constraint, then
-      ask what choices reveal when the reward is also unknown. The likelihood tilt paper asks how few changes
+      ask what choices reveal when the reward is also unknown. The stability paper studies how errors in observed choices affect recovery
+      and what can be estimated from finite designs. The likelihood tilt paper asks how few changes
       of reference suffice to identify relative entropy. The Bayesian paper in the tetration section gives
       another characterization via consistency.
 papers:
@@ -317,3 +318,25 @@ papers:
     example by interval arithmetic and rechecked it with rational bounds. The endpoint scaling in
     Section 4 was informed by a related argument for approximate invariance developed from a Claude Opus
     5.6 review.
+- key: Kato2026KLChoiceStability
+  hexagon: 2612.11147v1
+  year: 2026
+  topic: information
+  title: Stability of KL choice and finite-design estimation of information costs under a three-point mean constraint
+  summary: On a three-point mean constraint, the paper bounds errors in recovering an information
+    cost and a reward contrast from discrepancies in choice log odds. It gives sharp thresholds for
+    stability under one-sided tests. For finite designs, it shows how distinct costs can produce
+    identical choices and bounds the estimation error of a monotone spline fit.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: ChatGPT 6.3 Astra developed the mathematical arguments, wrote and ran the numerical
+    experiments, and drafted and revised the manuscript. Claude Opus 5.6 and Gemini 3.1 Pro reviewed
+    drafts v0.1 through v0.6. Both reviews of v0.2 identified the endpoint error in the rewarded
+    comparison. Claude Opus 5.6 proposed the restricted tests and counterexample developed in
+    Propositions 4 and 5. Its review of v0.3 proposed the positive-mean threshold, the exact
+    counterexample and the sufficient condition in Corollary 4.1. ChatGPT revised the proofs and
+    made the adjusted-mean comparison explicit. The review of v0.4 by Claude Opus 5.6 proposed the
+    critical cutoff for rewarded choices in Proposition 7. ChatGPT checked the argument, extended it
+    to ordinary projection cutoffs and added the worked example. The review of v0.5 by Claude Opus
+    5.6 proposed the stability results in Theorem 7.1. ChatGPT developed the proof using paired
+    tests and a uniform positive increment.
