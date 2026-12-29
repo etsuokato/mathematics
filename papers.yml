@@ -27,8 +27,9 @@ topics:
     guide: Which optimization problems characterize relative entropy? Start with the fixed three-point mean constraint, then
       ask what choices reveal when the reward is also unknown. The stability paper studies how errors in observed choices affect recovery
       and what can be estimated from finite designs. The control paper asks how a three-action calibration
-      helps recover rewards when actions affect future states. The likelihood tilt paper asks how few changes
-      of reference suffice to identify relative entropy. The Bayesian paper in the tetration section gives
+      helps recover rewards when actions affect future states. The first likelihood tilt paper asks how few changes
+      of reference suffice to identify relative entropy. The second asks when further tilts have
+      a vanishing effect on fitted log odds under a fixed mean constraint. The Bayesian paper in the tetration section gives
       another characterization via consistency.
 papers:
 - key: Kato2026Abel
@@ -341,6 +342,38 @@ papers:
     to ordinary projection cutoffs and added the worked example. The review of v0.5 by Claude Opus
     5.6 proposed the stability results in Theorem 7.1. ChatGPT developed the proof using paired
     tests and a uniform positive increment.
+- key: Kato2026LikelihoodTiltSensitivity
+  hexagon: 2612.11284v1
+  year: 2026
+  topic: information
+  title: Likelihood-tilt sensitivity of moment-constrained divergence projections on three points
+  summary: For three points with a fixed mean, the paper characterizes when the fitted log odds
+    have uniformly vanishing oscillation on unit intervals as the tilt tends to minus infinity.
+    Under two-sided curvature bounds, this requires both agreement with scaled relative entropy
+    up to an affine term above a sharp threshold and regular variation of the exponential of
+    the generator derivative at zero. The paper also bounds errors for approximate minimizers.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: ChatGPT 6.3 Astra developed the initial arguments, drafted and revised the manuscript, and
+    implemented and reran the numerical check. Claude Opus 5.6 and Gemini 3.1 Pro reviewed versions
+    0.1 through 0.7. The Claude reports proposed, among other changes, the orbit variation
+    criterion, rigidity under decay of variation on unit intervals, one-sided endpoint sharpness,
+    the general three-point oscillatory construction and the residual and gap estimates. The Claude
+    review of version 0.3 proposed the counterexample to the sufficiency of (6) alone and the
+    positive-side result for noncentral means. The Gemini review of version 0.2 raised the question
+    of two-sided rigidity. ChatGPT developed the original variation estimate in Proposition 4, the
+    oscillation formulation and translation argument in Theorem 3, the two-sided sharpness example
+    and the simultaneous choice of frequency and sequence in Theorem 6. ChatGPT derived the
+    explicit lower bound on the limiting upper oscillation in the sinusoidal example. The Claude
+    review of version 0.4 proposed the necessary and sufficient conditions in Theorem 3, the main
+    steps of their proof and the logarithmic example in Corollary 3.1. ChatGPT 6.3 Astra revised
+    the proof using bounded shifts for necessity and a subsequence argument for sufficiency in
+    version 0.5, and established the unbounded-error claim in that corollary. The Claude review of
+    version 0.5 suggested the fixed-orbit bound and the regular variation interpretation. ChatGPT
+    6.3 Astra rechecked both directions of Theorem 3, derived the direct uniform estimates and the
+    common slope limit in version 0.6, and supplied the finite-net argument for regular variation.
+    The Claude review of version 0.6 identified the overlap with [KI2, Theorem 1] and suggested
+    stating the fixed-orbit bound explicitly in Corollary 3.1.
 - key: Kato2026RewardRecovery
   hexagon: 2612.11320v1
   year: 2026

@@ -68,5 +68,8 @@
 **Stability of KL choice and finite-design estimation of information costs under a three-point mean constraint**  
 [2612.11147v1](https://hexagonmath.org/2612.11147v1) · [PDF](https://hexagonmath.org/pdf/2612.11147v1) · BibTeX `Kato2026KLChoiceStability`
 
+**Likelihood-tilt sensitivity of moment-constrained divergence projections on three points**  
+[2612.11284v1](https://hexagonmath.org/2612.11284v1) · [PDF](https://hexagonmath.org/pdf/2612.11284v1) · BibTeX `Kato2026LikelihoodTiltSensitivity`
+
 **From a three-action calibration to reward recovery in regularized control**  
 [2612.11320v1](https://hexagonmath.org/2612.11320v1) · [PDF](https://hexagonmath.org/pdf/2612.11320v1) · BibTeX `Kato2026RewardRecovery`

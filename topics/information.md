@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Research map](../RESEARCH-MAP.md) · [BibTeX](../references.bib)
 
-Which optimization problems characterize relative entropy? Start with the fixed three-point mean constraint, then ask what choices reveal when the reward is also unknown. The stability paper studies how errors in observed choices affect recovery and what can be estimated from finite designs. The control paper asks how a three-action calibration helps recover rewards when actions affect future states. The likelihood tilt paper asks how few changes of reference suffice to identify relative entropy. The Bayesian paper in the tetration section gives another characterization via consistency.
+Which optimization problems characterize relative entropy? Start with the fixed three-point mean constraint, then ask what choices reveal when the reward is also unknown. The stability paper studies how errors in observed choices affect recovery and what can be estimated from finite designs. The control paper asks how a three-action calibration helps recover rewards when actions affect future states. The first likelihood tilt paper asks how few changes of reference suffice to identify relative entropy. The second asks when further tilts have a vanishing effect on fitted log odds under a fixed mean constraint. The Bayesian paper in the tetration section gives another characterization via consistency.
 
 ## Characterizing relative entropy by one fixed three-point moment constraint
 
@@ -27,6 +27,12 @@ On a fixed three-point mean slice, a rule minimizes a finite convex f-divergence
 On a three-point mean constraint, the paper bounds errors in recovering an information cost and a reward contrast from discrepancies in choice log odds. It gives sharp thresholds for stability under one-sided tests. For finite designs, it shows how distinct costs can produce identical choices and bounds the estimation error of a monotone spline fit.
 
 [2612.11147v1](https://hexagonmath.org/2612.11147v1) · [PDF](https://hexagonmath.org/pdf/2612.11147v1) · BibTeX `Kato2026KLChoiceStability` · [AI use](../AI-DISCLOSURE.md#kato2026klchoicestability)
+
+## Likelihood-tilt sensitivity of moment-constrained divergence projections on three points
+
+For three points with a fixed mean, the paper characterizes when the fitted log odds have uniformly vanishing oscillation on unit intervals as the tilt tends to minus infinity. Under two-sided curvature bounds, this requires both agreement with scaled relative entropy up to an affine term above a sharp threshold and regular variation of the exponential of the generator derivative at zero. The paper also bounds errors for approximate minimizers.
+
+[2612.11284v1](https://hexagonmath.org/2612.11284v1) · [PDF](https://hexagonmath.org/pdf/2612.11284v1) · BibTeX `Kato2026LikelihoodTiltSensitivity` · [AI use](../AI-DISCLOSURE.md#kato2026likelihoodtiltsensitivity)
 
 ## From a three-action calibration to reward recovery in regularized control
 
