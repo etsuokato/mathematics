@@ -58,3 +58,6 @@
 
 **Characterizing relative entropy by one fixed three-point moment constraint**  
 [2612.10586v1](https://hexagonmath.org/2612.10586v1) · [PDF](https://hexagonmath.org/pdf/2612.10586v1) · BibTeX `Kato2026RelativeEntropy`
+
+**Identifying rewards and information costs from constrained choice**  
+[2612.10978v1](https://hexagonmath.org/2612.10978v1) · [PDF](https://hexagonmath.org/pdf/2612.10978v1) · BibTeX `Kato2026ConstrainedChoice`

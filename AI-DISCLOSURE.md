@@ -177,3 +177,11 @@ OpenAI ChatGPT developed the arguments, checked proofs, searched the literature 
 **Primarily AI-generated text** · **Human understanding: no parts**
 
 ChatGPT developed the mathematical arguments and drafted and revised the manuscript. Gemini 3.1 Pro and Claude Opus 5.6 reviewed the first six drafts. Claude’s reports contributed the increment argument, the extension to interior means, the periodic perturbation, the logarithmic threshold, the rationality criterion and the rate and lower-bound arguments in Propositions 11–12. ChatGPT developed the common dilation limit proof, the general little-o condition, the vanishing-tolerance argument, the fixed-argument proof of (14) and the rescaled cutoff in Proposition 12. See the [AI assistance section](https://hexagonmath.org/pdf/2612.10586v1#page=14).
+
+### Kato2026ConstrainedChoice
+
+[Identifying rewards and information costs from constrained choice](https://hexagonmath.org/2612.10978v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT developed the arguments and drafted and revised the manuscript. Claude Opus 5.6 and Gemini 3.1 Pro reviewed versions 0.1 through 0.6. The first Claude report suggested the earlier smoothing proof, the negative-contrast extension and the examples involving repeated sites and different middle actions. ChatGPT developed the positive-contrast argument in version 0.2. Both reviews of version 0.2 identified the error in its zero-tilt formula. The second Claude report suggested the one-sided extension, the reverse-direction example and the connection to the Pexider equation. The third Claude report suggested expanding the comparison with [BDP] and clarifying test direction, uniqueness and the two-experiment result. The fourth Claude report identified a missing hypothesis in the abstract, proposed the extension to one binary statistic in Corollary 4 and supplied the periodic counterexample for two binary statistics. The fifth Claude report suggested allowing a binary statistic in Corollary 2. ChatGPT verified the extension and added the converse using the two contrast equations. The sixth Claude report suggested clarifying the example and the directional argument in Corollary 2 and reusing its notation in Corollary 4.

@@ -24,8 +24,9 @@ topics:
       of an exponential field in which the parameters can be recovered.
   information:
     name: Information theory and probability
-    guide: Which optimization problems characterize relative entropy? The three-point result fixes both the support
-      and the target mean. The Bayesian paper in the tetration section gives another characterization via consistency.
+    guide: Which optimization problems characterize relative entropy? Start with the fixed three-point mean constraint, then
+      ask what choices reveal when the reward is also unknown. The Bayesian paper in the tetration section gives
+      another characterization via consistency.
 papers:
 - key: Kato2026Abel
   hexagon: 2612.06091v1
@@ -263,3 +264,27 @@ papers:
     clarifications to the references, domains and drift hypothesis. Claude also suggested the transfer criterion,
     the comparability hypothesis in Theorem 8, two corollaries on coordinate recovery and the comparison with
     a single orbit. No proof assistant was used. See the [AI disclosure](https://hexagonmath.org/pdf/2612.10843v1#page=10).
+- key: Kato2026ConstrainedChoice
+  hexagon: 2612.10978v1
+  year: 2026
+  topic: information
+  title: Identifying rewards and information costs from constrained choice
+  summary: With three distinct sites and a fixed interior mean, varying the prior identifies the KL cost
+    and a nonzero reward contrast up to a common nonnegative scale. For ordinary KL projections over all
+    positive priors, a middle-action bonus can offset a total variation penalty exactly when the sites are equally spaced and
+    the target is the middle site.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: ChatGPT developed the arguments and drafted and revised the manuscript. Claude Opus 5.6 and Gemini 3.1
+    Pro reviewed versions 0.1 through 0.6. The first Claude report suggested the earlier smoothing proof,
+    the negative-contrast extension and the examples involving repeated sites and different middle
+    actions. ChatGPT developed the positive-contrast argument in version 0.2. Both reviews of version 0.2
+    identified the error in its zero-tilt formula. The second Claude report suggested the one-sided
+    extension, the reverse-direction example and the connection to the Pexider equation. The third Claude
+    report suggested expanding the comparison with [BDP] and clarifying test direction, uniqueness and
+    the two-experiment result. The fourth Claude report identified a missing hypothesis in the abstract,
+    proposed the extension to one binary statistic in Corollary 4 and supplied the periodic
+    counterexample for two binary statistics. The fifth Claude report suggested allowing a binary
+    statistic in Corollary 2. ChatGPT verified the extension and added the converse using the two
+    contrast equations. The sixth Claude report suggested clarifying the example and the directional
+    argument in Corollary 2 and reusing its notation in Corollary 4.
