@@ -201,3 +201,11 @@ ChatGPT 6.3 Astra developed the arguments and drafted and revised the manuscript
 **Primarily AI-generated text** · **Human understanding: no parts**
 
 ChatGPT 6.3 Astra developed the mathematical arguments, wrote and ran the numerical experiments, and drafted and revised the manuscript. Claude Opus 5.6 and Gemini 3.1 Pro reviewed drafts v0.1 through v0.6. Both reviews of v0.2 identified the endpoint error in the rewarded comparison. Claude Opus 5.6 proposed the restricted tests and counterexample developed in Propositions 4 and 5. Its review of v0.3 proposed the positive-mean threshold, the exact counterexample and the sufficient condition in Corollary 4.1. ChatGPT revised the proofs and made the adjusted-mean comparison explicit. The review of v0.4 by Claude Opus 5.6 proposed the critical cutoff for rewarded choices in Proposition 7. ChatGPT checked the argument, extended it to ordinary projection cutoffs and added the worked example. The review of v0.5 by Claude Opus 5.6 proposed the stability results in Theorem 7.1. ChatGPT developed the proof using paired tests and a uniform positive increment.
+
+### Kato2026RewardRecovery
+
+[From a three-action calibration to reward recovery in regularized control](https://hexagonmath.org/2612.11320v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT 6.3 Astra developed the mathematical arguments, drafted and revised the paper, and performed numerical and symbolic checks. Gemini 3.1 Pro and Claude Opus 5.6 reviewed drafts v0.1 through v0.5. Claude Opus 5.6 also proposed the bonus measurement, the action-independent kernel criterion, the two-discount and cycle calculations, the finite-size comparison, the dense-test argument, and parts of the recurrent analysis. ChatGPT 6.3 Astra developed the full convex classification in Proposition 6. Further details are given in the AI assistance section of the manuscript.

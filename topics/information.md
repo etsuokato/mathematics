@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Research map](../RESEARCH-MAP.md) · [BibTeX](../references.bib)
 
-Which optimization problems characterize relative entropy? Start with the fixed three-point mean constraint, then ask what choices reveal when the reward is also unknown. The stability paper studies how errors in observed choices affect recovery and what can be estimated from finite designs. The likelihood tilt paper asks how few changes of reference suffice to identify relative entropy. The Bayesian paper in the tetration section gives another characterization via consistency.
+Which optimization problems characterize relative entropy? Start with the fixed three-point mean constraint, then ask what choices reveal when the reward is also unknown. The stability paper studies how errors in observed choices affect recovery and what can be estimated from finite designs. The control paper asks how a three-action calibration helps recover rewards when actions affect future states. The likelihood tilt paper asks how few changes of reference suffice to identify relative entropy. The Bayesian paper in the tetration section gives another characterization via consistency.
 
 ## Characterizing relative entropy by one fixed three-point moment constraint
 
@@ -27,3 +27,9 @@ On a fixed three-point mean slice, a rule minimizes a finite convex f-divergence
 On a three-point mean constraint, the paper bounds errors in recovering an information cost and a reward contrast from discrepancies in choice log odds. It gives sharp thresholds for stability under one-sided tests. For finite designs, it shows how distinct costs can produce identical choices and bounds the estimation error of a monotone spline fit.
 
 [2612.11147v1](https://hexagonmath.org/2612.11147v1) · [PDF](https://hexagonmath.org/pdf/2612.11147v1) · BibTeX `Kato2026KLChoiceStability` · [AI use](../AI-DISCLOSURE.md#kato2026klchoicestability)
+
+## From a three-action calibration to reward recovery in regularized control
+
+With a fixed mean and a fixed effective reward contrast, the paper gives conditions under which choices among three actions identify a KL cost up to scale. It shows how a known bonus determines the scale and compares the sensitivity of reward recovery on a cycle and under uniform resets. A recurrent example shows how a return to the calibration state can invalidate the test.
+
+[2612.11320v1](https://hexagonmath.org/2612.11320v1) · [PDF](https://hexagonmath.org/pdf/2612.11320v1) · BibTeX `Kato2026RewardRecovery` · [AI use](../AI-DISCLOSURE.md#kato2026rewardrecovery)
