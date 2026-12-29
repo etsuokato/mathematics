@@ -1,0 +1,23 @@
+# Abel transitions and parameter recovery
+
+[Home](../README.md) · [Research map](../RESEARCH-MAP.md) · [BibTeX](../references.bib)
+
+Read in order to follow the recovery of the unit, criteria for defining multiplication, and the interpretation of an exponential field in which the parameters can be recovered.
+
+## Scales of exponential Abel transitions: Uniform recovery of the unit and criteria for multiplication
+
+For exponential Abel coordinates with positive derivatives, $C^2$ regularity and unequal exponential parameters, a single parameter-free formula recovers the number one from order, addition and the transition map.
+
+[2612.10405v1](https://hexagonmath.org/2612.10405v1) · [PDF](https://hexagonmath.org/pdf/2612.10405v1) · BibTeX `Kato2026AbelTransitions` · [AI use](../AI-DISCLOSURE.md#kato2026abeltransitions)
+
+## Beyond the halving scale of exponential Abel transitions
+
+When the limiting drift is nonconstant, the structure defines ordinary multiplication if and only if it defines a function $F$ with $F(t)\to\infty$ and $F(t+1)-F(t)\to 0$ as $t\to\infty$.
+
+[2612.10576v1](https://hexagonmath.org/2612.10576v1) · [PDF](https://hexagonmath.org/pdf/2612.10576v1) · BibTeX `Kato2026BeyondHalvingScale` · [AI use](../AI-DISCLOSURE.md#kato2026beyondhalvingscale)
+
+## Interpreting the real exponential field and recovering parameters from Abel transitions
+
+For unequal parameters, order, addition and the transition map suffice to interpret the real exponential field. Two limits in that field recover the ordered pair of parameters.
+
+[2612.10843v1](https://hexagonmath.org/2612.10843v1) · [PDF](https://hexagonmath.org/pdf/2612.10843v1) · BibTeX `Kato2026AbelParameterRecovery` · [AI use](../AI-DISCLOSURE.md#kato2026abelparameterrecovery)
