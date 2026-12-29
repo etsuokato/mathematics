@@ -35,16 +35,15 @@ papers:
   summary: Theorems C–E identify the normalized coordinate, establish joint real analyticity and bound its derivatives.
   text_origin: Primarily AI-generated text
   human_understanding: no parts
-  ai: '**OpenAI ChatGPT (GPT-6.3 Astra)** proposed and formulated the main theorems, developed most of the mathematical
-    arguments and proofs, and drafted and revised most of the text. It also assisted with literature searches,
-    LaTeX typesetting, illustrations and supporting scripts, including the Python code for Figure 2 of the Abel
-    paper.
+  ai: |-
+    **OpenAI ChatGPT (GPT-6.3 Astra)** formulated the main theorems and developed their proofs. It wrote
+    and revised the manuscript and helped with the literature search, typesetting and numerical
+    illustrations.
 
+    **Anthropic Claude Opus 5.5** reviewed successive drafts for gaps, suggested corrections and checked
+    whether Figure 2 could be reproduced. The numerical reproduction uses Python with **mpmath**.
 
-    **Anthropic Claude Opus 5.5** reviewed successive drafts, checked selected arguments and citations, and suggested
-    corrections and generalizations. It also checked notation and cross-references across the three papers. The
-    AI reviews and numerical checks do not constitute independent human verification or formal verification of
-    the proofs.'
+    The arguments and proofs have not undergone independent human verification.
   note: Manuscript version 1.0.0
 - key: Kato2026Pairs
   hexagon: 2612.06796v1
@@ -55,16 +54,15 @@ papers:
     tetration.
   text_origin: Primarily AI-generated text
   human_understanding: no parts
-  ai: '**OpenAI ChatGPT (GPT-6.3 Astra)** proposed and formulated the main theorems, developed most of the mathematical
-    arguments and proofs, and drafted and revised most of the text. It also assisted with literature searches,
-    LaTeX typesetting, illustrations and supporting scripts, including the Python code for Figure 2 of the Abel
-    paper.
+  ai: |-
+    **OpenAI ChatGPT (GPT-6.3 Astra)** formulated the main theorems and developed the proofs, including
+    the classification of exceptional pairs and the proof for Kneser tetration. It wrote and revised the
+    manuscript and helped with the literature search and typesetting.
 
+    **Anthropic Claude Opus 5.5** reviewed successive drafts, flagged steps left implicit and passages
+    open to different interpretations, suggested clarifications and checked the references.
 
-    **Anthropic Claude Opus 5.5** reviewed successive drafts, checked selected arguments and citations, and suggested
-    corrections and generalizations. It also checked notation and cross-references across the three papers. The
-    AI reviews and numerical checks do not constitute independent human verification or formal verification of
-    the proofs.'
+    The arguments and proofs have not undergone independent human verification.
   note: Manuscript version 1.0.0
 - key: Kato2026Bayes
   hexagon: 2612.06807v1
@@ -74,16 +72,15 @@ papers:
   summary: Section 7 identifies a phase distribution and relates its endpoint density to the height derivative.
   text_origin: Primarily AI-generated text
   human_understanding: no parts
-  ai: '**OpenAI ChatGPT (GPT-6.3 Astra)** proposed and formulated the main theorems, developed most of the mathematical
-    arguments and proofs, and drafted and revised most of the text. It also assisted with literature searches,
-    LaTeX typesetting, illustrations and supporting scripts, including the Python code for Figure 2 of the Abel
-    paper.
+  ai: |-
+    **OpenAI ChatGPT (GPT-6.3 Astra)** formulated the main theorems, developed their proofs and wrote
+    and revised the manuscript. It explored how Bayesian consistency relates to information theory,
+    complex analysis and tetration.
 
+    **Anthropic Claude Opus 5.5** reviewed successive drafts, flagged claims that were too broad,
+    proposed corrections and generalizations, and checked the references.
 
-    **Anthropic Claude Opus 5.5** reviewed successive drafts, checked selected arguments and citations, and suggested
-    corrections and generalizations. It also checked notation and cross-references across the three papers. The
-    AI reviews and numerical checks do not constitute independent human verification or formal verification of
-    the proofs.'
+    The arguments and proofs have not undergone independent human verification.
   note: Manuscript version 1.0.0
 - key: Kato2026Relations
   hexagon: 2612.07299v1
@@ -113,17 +110,27 @@ papers:
     F compares one and two analytic tetrations.
   text_origin: Primarily AI-generated text
   human_understanding: no parts
-  ai: '**Anthropic Claude**, including **Claude Opus 5.6** in earlier versions, proposed recovering the integers
-    from the periods of the drift, developed and checked proofs, performed computations, searched the literature
-    and drafted the paper. Section 4 follows the November research note cited as reference [20] except for the
-    last step of Theorem 4.1.
+  ai: |-
+    **Google Gemini Helium** suggested investigating the decidability of the tetration structure and
+    whether it defines the integers. Helium and **Google Gemini Neon** reviewed earlier drafts. Neon
+    found an error in an earlier proof concerning Walker’s function.
 
+    **Anthropic Claude** proposed using the periods of the drift to recover the integers. It developed
+    proofs, performed computations, searched the literature and wrote and revised the paper. Earlier
+    versions used **Claude Opus 5.6**. The proof in Section 4 follows the November research note [20]
+    except for the final step of Theorem 4.1.
 
-    **OpenAI ChatGPT (GPT-6.3 Astra)** reviewed drafts, corrected proofs and repeated numerical calculations.
-    ChatGPT and Claude independently identified how the theorem of Chernikov, Kaplan and Padgett applies to a
-    single tetration. ChatGPT proposed a bounded-orbit argument that Claude refined using a complex fixed point.
-    For versions 1.5.0–1.5.2, ChatGPT reconstructed and checked the TeX source and revised the discussion of prior
-    work with input from Claude and Gemini.'
+    **OpenAI ChatGPT (GPT-6.3 Astra)** reviewed drafts, corrected proofs and repeated numerical
+    calculations. ChatGPT and Claude independently recognized the relevance of the theorem of Chernikov,
+    Kaplan and Padgett. For Theorem 6.6, ChatGPT proposed an argument using a bounded orbit. Claude
+    refined it using a complex fixed point.
+
+    For versions 1.5.0–1.5.2, ChatGPT reconstructed the TeX source from an earlier source file and a
+    PDF, checked the reconstruction and revised proofs and references in light of reviews by Claude and
+    Gemini. It also checked the correction to the numerical evidence in Justus’s repository.
+
+    The manuscript describes the scope and limits of these checks. The work has not undergone peer
+    review or formal verification.
   note: Manuscript version 1.5.2
 - key: Kato2026MomentDepth
   hexagon: 2612.10138v1
