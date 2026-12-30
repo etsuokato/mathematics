@@ -447,3 +447,19 @@ papers:
     drafting and revision. Claude Opus 5.6 reviewed the manuscript, proposed proof arguments
     and suggested improvements. Gemini 3.1 Pro reviewed the manuscript and explored
     mathematical approaches to the problem.
+- key: Kato2026RelativeArithmetic
+  hexagon: 2612.12152v1
+  year: 2026
+  topic: definability
+  title: Arithmetic from ratios on a common domain
+  summary: When the outputs of a ratio table can be reused as inputs, tests on squares
+    and cubes characterize when an endpoint limit recovers addition in a power coordinate.
+    For continuous nonconstant log-periodic profiles with the required monotonicity,
+    both endpoint tests fail, yet the table uniformly defines ordinary addition,
+    exponentiation and the positive integers without parameters.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: ChatGPT 6.3 Astra was used for mathematical research, proof development, drafting
+    and revision. Claude Opus 5.6 reviewed the manuscript and proposed proof strategies
+    and extensions, including contributions to Theorem 14 and Proposition 17. Gemini
+    3.1 Pro reviewed the manuscript.

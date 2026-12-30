@@ -21,3 +21,9 @@ Each map in the family separately gives an o-minimal structure. Any two distinct
 A variable-base Kneser tetration relation defines real arithmetic, while naming each graph separately cannot define an infinite linear order. For the named graphs, defining successor is equivalent to realizing it on the entire positive half-line by a finite composition of the maps and their partial inverses. Even on a tail, such a composition requires at least fourteen letters.
 
 [2612.12195v1](https://hexagonmath.org/2612.12195v1) · [PDF](https://hexagonmath.org/pdf/2612.12195v1) · BibTeX `Kato2026IterationInformation` · [AI use](../AI-DISCLOSURE.md#kato2026iterationinformation)
+
+## Arithmetic from ratios on a common domain
+
+When the outputs of a ratio table can be reused as inputs, tests on squares and cubes characterize when an endpoint limit recovers addition in a power coordinate. For continuous nonconstant log-periodic profiles with the required monotonicity, both endpoint tests fail, yet the table uniformly defines ordinary addition, exponentiation and the positive integers without parameters.
+
+[2612.12152v1](https://hexagonmath.org/2612.12152v1) · [PDF](https://hexagonmath.org/pdf/2612.12152v1) · BibTeX `Kato2026RelativeArithmetic` · [AI use](../AI-DISCLOSURE.md#kato2026relativearithmetic)

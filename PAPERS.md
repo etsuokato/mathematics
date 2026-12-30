@@ -27,6 +27,9 @@
 **Named iterates and a variable base: limits of arithmetic recovery**  
 [2612.12195v1](https://hexagonmath.org/2612.12195v1) · [PDF](https://hexagonmath.org/pdf/2612.12195v1) · BibTeX `Kato2026IterationInformation`
 
+**Arithmetic from ratios on a common domain**  
+[2612.12152v1](https://hexagonmath.org/2612.12152v1) · [PDF](https://hexagonmath.org/pdf/2612.12152v1) · BibTeX `Kato2026RelativeArithmetic`
+
 ## [Moment problems and quadrature](topics/moments.md)
 
 **Maximum halfspace depth on the moment curve: Uniqueness in every dimension and exact values through dimension seven**  

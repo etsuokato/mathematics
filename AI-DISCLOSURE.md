@@ -106,6 +106,14 @@ The record lists OpenAI ChatGPT, Anthropic Claude Opus 5.6 and Google Gemini 3.1
 
 ChatGPT 6.3 Astra was used for mathematical research, development of the proofs, drafting and revision. Claude Opus 5.6 reviewed the manuscript, proposed proof arguments and suggested improvements. Gemini 3.1 Pro reviewed the manuscript and explored mathematical approaches to the problem.
 
+### Kato2026RelativeArithmetic
+
+[Arithmetic from ratios on a common domain](https://hexagonmath.org/2612.12152v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT 6.3 Astra was used for mathematical research, proof development, drafting and revision. Claude Opus 5.6 reviewed the manuscript and proposed proof strategies and extensions, including contributions to Theorem 14 and Proposition 17. Gemini 3.1 Pro reviewed the manuscript.
+
 ## Moment problems and quadrature
 
 ### Kato2026MomentDepth
