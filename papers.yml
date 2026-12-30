@@ -432,7 +432,7 @@ papers:
     argument in Lemma A. Gemini 3.1 Pro reviewed versions 0.1 through 0.3, checked proofs and suggested
     clarifications of notation, domains and references. See the [AI disclosure](https://hexagonmath.org/pdf/2612.12050v1#page=12).
 - key: Kato2026IterationInformation
-  hexagon: 2612.12195v1
+  hexagon: 2612.12195v2
   year: 2026
   topic: definability
   title: 'Named iterates and a variable base: limits of arithmetic recovery'

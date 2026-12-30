@@ -100,7 +100,7 @@ The record lists OpenAI ChatGPT, Anthropic Claude Opus 5.6 and Google Gemini 3.1
 
 ### Kato2026IterationInformation
 
-[Named iterates and a variable base: limits of arithmetic recovery](https://hexagonmath.org/2612.12195v1)
+[Named iterates and a variable base: limits of arithmetic recovery](https://hexagonmath.org/2612.12195v2)
 
 **Primarily AI-generated text** · **Human understanding: no parts**
 
