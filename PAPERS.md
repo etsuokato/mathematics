@@ -54,6 +54,9 @@
 **Interpreting the real exponential field and recovering parameters from Abel transitions**  
 [2612.10843v1](https://hexagonmath.org/2612.10843v1) · [PDF](https://hexagonmath.org/pdf/2612.10843v1) · BibTeX `Kato2026AbelParameterRecovery`
 
+**Definable families of slopes and centralizers of Abel time changes**  
+[2612.12010v1](https://hexagonmath.org/2612.12010v1) · [PDF](https://hexagonmath.org/pdf/2612.12010v1) · BibTeX `Kato2026AbelCentralizers`
+
 ## [Information theory and probability](topics/information.md)
 
 **Characterizing relative entropy by one fixed three-point moment constraint**  

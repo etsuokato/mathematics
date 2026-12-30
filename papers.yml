@@ -393,3 +393,20 @@ papers:
     dense-test argument, and parts of the recurrent analysis. ChatGPT 6.3 Astra developed the full
     convex classification in Proposition 6. Further details are given in the AI assistance section
     of the manuscript.
+- key: Kato2026AbelCentralizers
+  hexagon: 2612.12010v1
+  year: 2026
+  topic: transitions
+  title: Definable families of slopes and centralizers of Abel time changes
+  summary: For unequal exponential Abel transitions with nonconstant limiting drift, ordinary multiplication
+    is definable if and only if a single definable family contains infinitely many distinct rational time changes.
+    When multiplication is undefinable, the positive rational time changes are exactly the definable differentiable
+    germs tending to infinity that commute with a fixed rational dilation of factor greater than one in Abel time.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: ChatGPT 6.3 Astra developed the arguments, checked proofs, consulted the literature and drafted and revised
+    the manuscript. Its contributions include the fixed-shift formulation and the proof under differentiability
+    alone. Claude Opus 5.6 and Gemini 3.1 Pro reviewed versions 0.1–0.5 and checked the revised two-dilation
+    argument and examples. Claude suggested the centralizer formulation, the family equivalence, several proof
+    arguments and references. Gemini distinguished uniform definability from uniform convergence and suggested
+    editorial corrections. See the [AI disclosure](https://hexagonmath.org/pdf/2612.12010v1#page=9).

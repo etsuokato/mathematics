@@ -168,6 +168,14 @@ ChatGPT developed the arguments and drafted the manuscript. Gemini 3.1 Pro and C
 
 OpenAI ChatGPT developed the arguments, checked proofs, searched the literature and drafted and revised the manuscript. Google Gemini 3.1 Pro and Anthropic Claude Opus 5.6 reviewed versions 0.1–0.4 and suggested clarifications to the references, domains and drift hypothesis. Claude also suggested the transfer criterion, the comparability hypothesis in Theorem 8, two corollaries on coordinate recovery and the comparison with a single orbit. No proof assistant was used. See the [AI disclosure](https://hexagonmath.org/pdf/2612.10843v1#page=10).
 
+### Kato2026AbelCentralizers
+
+[Definable families of slopes and centralizers of Abel time changes](https://hexagonmath.org/2612.12010v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT 6.3 Astra developed the arguments, checked proofs, consulted the literature and drafted and revised the manuscript. Its contributions include the fixed-shift formulation and the proof under differentiability alone. Claude Opus 5.6 and Gemini 3.1 Pro reviewed versions 0.1–0.5 and checked the revised two-dilation argument and examples. Claude suggested the centralizer formulation, the family equivalence, several proof arguments and references. Gemini distinguished uniform definability from uniform convergence and suggested editorial corrections. See the [AI disclosure](https://hexagonmath.org/pdf/2612.12010v1#page=9).
+
 ## Information theory and probability
 
 ### Kato2026RelativeEntropy
