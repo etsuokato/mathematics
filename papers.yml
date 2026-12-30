@@ -410,3 +410,24 @@ papers:
     argument and examples. Claude suggested the centralizer formulation, the family equivalence, several proof
     arguments and references. Gemini distinguished uniform definability from uniform convergence and suggested
     editorial corrections. See the [AI disclosure](https://hexagonmath.org/pdf/2612.12010v1#page=9).
+- key: Kato2026RelativeInvariants
+  hexagon: 2612.12050v1
+  year: 2026
+  topic: transitions
+  title: Two exponential maps determine the scale of Abel differences
+  summary: For two distinct exponential bases above e^(1/e), equality of Abel height differences
+    determines both height scales. A nonconstant self-map of (1, ∞) carrying these relations to
+    those of two target bases above the same threshold must fix both base labels and every point.
+    For bases greater than one, preservation on a common right ray fixes the labels and forces
+    the map to be the identity on a tail.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: ChatGPT 6.3 Astra developed the mathematical arguments, checked proofs, searched the literature,
+    and drafted, revised and typeset the manuscript. Claude Opus 5.6 reviewed versions 0.1 through 0.7.
+    Its contributions included the common conjugacy, the extension to the full ray, the comparison of
+    iterates for unequal base labels, and proposals for the results on tails, affine changes of height
+    and the classification at one base. It also identified the need to distinguish bijections from
+    general self-maps and suggested the automatic monotonicity argument. ChatGPT 6.3 Astra developed
+    the proof using uniform comparison and integer approximation in Theorem 11 and the recurrence
+    argument in Lemma A. Gemini 3.1 Pro reviewed versions 0.1 through 0.3, checked proofs and suggested
+    clarifications of notation, domains and references. See the [AI disclosure](https://hexagonmath.org/pdf/2612.12050v1#page=12).

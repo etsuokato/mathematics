@@ -57,6 +57,9 @@
 **Definable families of slopes and centralizers of Abel time changes**  
 [2612.12010v1](https://hexagonmath.org/2612.12010v1) · [PDF](https://hexagonmath.org/pdf/2612.12010v1) · BibTeX `Kato2026AbelCentralizers`
 
+**Two exponential maps determine the scale of Abel differences**  
+[2612.12050v1](https://hexagonmath.org/2612.12050v1) · [PDF](https://hexagonmath.org/pdf/2612.12050v1) · BibTeX `Kato2026RelativeInvariants`
+
 ## [Information theory and probability](topics/information.md)
 
 **Characterizing relative entropy by one fixed three-point moment constraint**  

@@ -27,3 +27,9 @@ For unequal parameters, order, addition and the transition map suffice to interp
 For unequal exponential Abel transitions with nonconstant limiting drift, ordinary multiplication is definable if and only if a single definable family contains infinitely many distinct rational time changes. When multiplication is undefinable, the positive rational time changes are exactly the definable differentiable germs tending to infinity that commute with a fixed rational dilation of factor greater than one in Abel time.
 
 [2612.12010v1](https://hexagonmath.org/2612.12010v1) · [PDF](https://hexagonmath.org/pdf/2612.12010v1) · BibTeX `Kato2026AbelCentralizers` · [AI use](../AI-DISCLOSURE.md#kato2026abelcentralizers)
+
+## Two exponential maps determine the scale of Abel differences
+
+For two distinct exponential bases above e^(1/e), equality of Abel height differences determines both height scales. A nonconstant self-map of (1, ∞) carrying these relations to those of two target bases above the same threshold must fix both base labels and every point. For bases greater than one, preservation on a common right ray fixes the labels and forces the map to be the identity on a tail.
+
+[2612.12050v1](https://hexagonmath.org/2612.12050v1) · [PDF](https://hexagonmath.org/pdf/2612.12050v1) · BibTeX `Kato2026RelativeInvariants` · [AI use](../AI-DISCLOSURE.md#kato2026relativeinvariants)
