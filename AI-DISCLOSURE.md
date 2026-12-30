@@ -106,6 +106,14 @@ The record lists OpenAI ChatGPT, Anthropic Claude Opus 5.6 and Google Gemini 3.1
 
 ChatGPT 6.3 Astra was used for mathematical research, development of the proofs, drafting and revision. Claude Opus 5.6 reviewed the manuscript, proposed proof arguments and suggested improvements. Gemini 3.1 Pro reviewed the manuscript and explored mathematical approaches to the problem.
 
+### Kato2026IterationSuccessor
+
+[Free generation by Kneser tetrations and the exclusion of successor](https://hexagonmath.org/2612.12397v2)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT 6.3 Astra was used for research, checking and restructuring proofs, drafting and revision. Claude Opus 5.6 proposed the complex approximation obstruction, the proofs of freeness and the independent-phase theorem, and the smooth counterexample. Gemini 3.1 Pro proposed the shift covariance, derivative identity and translation combination in Section 8. Claude Opus 5.6 and Gemini 3.1 Pro also reviewed the manuscript and checked its presentation.
+
 ### Kato2026RelativeArithmetic
 
 [Arithmetic from ratios on a common domain](https://hexagonmath.org/2612.12152v1)

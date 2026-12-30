@@ -447,6 +447,24 @@ papers:
     drafting and revision. Claude Opus 5.6 reviewed the manuscript, proposed proof arguments
     and suggested improvements. Gemini 3.1 Pro reviewed the manuscript and explored
     mathematical approaches to the problem.
+- key: Kato2026IterationSuccessor
+  hexagon: 2612.12397v2
+  year: 2026
+  topic: definability
+  title: Free generation by Kneser tetrations and the exclusion of successor
+  summary: Real Kneser tetrations with distinct bases above e^(1/e) freely generate
+    a group of germs at positive infinity. No finite composition of these maps and
+    their partial inverses agrees with successor on any right ray. When each graph
+    is named separately, successor is not first-order definable even with parameters
+    and arbitrary unary predicates.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: ChatGPT 6.3 Astra was used for research, checking and restructuring proofs,
+    drafting and revision. Claude Opus 5.6 proposed the complex approximation obstruction,
+    the proofs of freeness and the independent-phase theorem, and the smooth counterexample.
+    Gemini 3.1 Pro proposed the shift covariance, derivative identity and translation
+    combination in Section 8. Claude Opus 5.6 and Gemini 3.1 Pro also reviewed the
+    manuscript and checked its presentation.
 - key: Kato2026RelativeArithmetic
   hexagon: 2612.12152v1
   year: 2026

@@ -22,6 +22,12 @@ A variable-base Kneser tetration relation defines real arithmetic, while naming 
 
 [2612.12195v1](https://hexagonmath.org/2612.12195v1) · [PDF](https://hexagonmath.org/pdf/2612.12195v1) · BibTeX `Kato2026IterationInformation` · [AI use](../AI-DISCLOSURE.md#kato2026iterationinformation)
 
+## Free generation by Kneser tetrations and the exclusion of successor
+
+Real Kneser tetrations with distinct bases above e^(1/e) freely generate a group of germs at positive infinity. No finite composition of these maps and their partial inverses agrees with successor on any right ray. When each graph is named separately, successor is not first-order definable even with parameters and arbitrary unary predicates.
+
+[2612.12397v2](https://hexagonmath.org/2612.12397v2) · [PDF](https://hexagonmath.org/pdf/2612.12397v2) · BibTeX `Kato2026IterationSuccessor` · [AI use](../AI-DISCLOSURE.md#kato2026iterationsuccessor)
+
 ## Arithmetic from ratios on a common domain
 
 When the outputs of a ratio table can be reused as inputs, tests on squares and cubes characterize when an endpoint limit recovers addition in a power coordinate. For continuous nonconstant log-periodic profiles with the required monotonicity, both endpoint tests fail, yet the table uniformly defines ordinary addition, exponentiation and the positive integers without parameters.

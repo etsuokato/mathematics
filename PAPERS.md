@@ -27,6 +27,9 @@
 **Named iterates and a variable base: limits of arithmetic recovery**  
 [2612.12195v1](https://hexagonmath.org/2612.12195v1) · [PDF](https://hexagonmath.org/pdf/2612.12195v1) · BibTeX `Kato2026IterationInformation`
 
+**Free generation by Kneser tetrations and the exclusion of successor**  
+[2612.12397v2](https://hexagonmath.org/2612.12397v2) · [PDF](https://hexagonmath.org/pdf/2612.12397v2) · BibTeX `Kato2026IterationSuccessor`
+
 **Arithmetic from ratios on a common domain**  
 [2612.12152v1](https://hexagonmath.org/2612.12152v1) · [PDF](https://hexagonmath.org/pdf/2612.12152v1) · BibTeX `Kato2026RelativeArithmetic`
 
