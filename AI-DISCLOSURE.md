@@ -98,6 +98,14 @@ review or formal verification.
 
 The record lists OpenAI ChatGPT, Anthropic Claude Opus 5.6 and Google Gemini 3.1 Pro. The record also lists mpmath.
 
+### Kato2026IterationInformation
+
+[Named iterates and a variable base: limits of arithmetic recovery](https://hexagonmath.org/2612.12195v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT 6.3 Astra was used for mathematical research, development of the proofs, drafting and revision. Claude Opus 5.6 reviewed the manuscript, proposed proof arguments and suggested improvements. Gemini 3.1 Pro reviewed the manuscript and explored mathematical approaches to the problem.
+
 ## Moment problems and quadrature
 
 ### Kato2026MomentDepth

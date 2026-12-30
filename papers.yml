@@ -431,3 +431,19 @@ papers:
     the proof using uniform comparison and integer approximation in Theorem 11 and the recurrence
     argument in Lemma A. Gemini 3.1 Pro reviewed versions 0.1 through 0.3, checked proofs and suggested
     clarifications of notation, domains and references. See the [AI disclosure](https://hexagonmath.org/pdf/2612.12050v1#page=12).
+- key: Kato2026IterationInformation
+  hexagon: 2612.12195v1
+  year: 2026
+  topic: definability
+  title: 'Named iterates and a variable base: limits of arithmetic recovery'
+  summary: A variable-base Kneser tetration relation defines real arithmetic, while naming
+    each graph separately cannot define an infinite linear order. For the named graphs,
+    defining successor is equivalent to realizing it on the entire positive half-line
+    by a finite composition of the maps and their partial inverses. Even on a tail,
+    such a composition requires at least fourteen letters.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: ChatGPT 6.3 Astra was used for mathematical research, development of the proofs,
+    drafting and revision. Claude Opus 5.6 reviewed the manuscript, proposed proof arguments
+    and suggested improvements. Gemini 3.1 Pro reviewed the manuscript and explored
+    mathematical approaches to the problem.

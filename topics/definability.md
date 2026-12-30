@@ -15,3 +15,9 @@ Theorem B recovers the positive integers without parameters from variable-base K
 Each map in the family separately gives an o-minimal structure. Any two distinct maps define the integers without parameters.
 
 [2612.10176v1](https://hexagonmath.org/2612.10176v1) · [PDF](https://hexagonmath.org/pdf/2612.10176v1) · BibTeX `Kato2026IterationPairs` · [AI use](../AI-DISCLOSURE.md#kato2026iterationpairs)
+
+## Named iterates and a variable base: limits of arithmetic recovery
+
+A variable-base Kneser tetration relation defines real arithmetic, while naming each graph separately cannot define an infinite linear order. For the named graphs, defining successor is equivalent to realizing it on the entire positive half-line by a finite composition of the maps and their partial inverses. Even on a tail, such a composition requires at least fourteen letters.
+
+[2612.12195v1](https://hexagonmath.org/2612.12195v1) · [PDF](https://hexagonmath.org/pdf/2612.12195v1) · BibTeX `Kato2026IterationInformation` · [AI use](../AI-DISCLOSURE.md#kato2026iterationinformation)
