@@ -39,3 +39,9 @@ For two distinct exponential bases above e^(1/e), equality of Abel height differ
 For real analytic Abel coordinates of distinct exponential maps, any definable solution of the translation equation yields exact recovery of the inverse coordinate. Ordinary multiplication is definable exactly when a definable set and its complement are both unbounded above and membership is eventually invariant under the induced time change. Whether every such transition defines multiplication remains open.
 
 [2612.13354v1](https://hexagonmath.org/2612.13354v1) · [PDF](https://hexagonmath.org/pdf/2612.13354v1) · BibTeX `Kato2026AbelInvariantSets` · [AI use](../AI-DISCLOSURE.md#kato2026abelinvariantsets)
+
+## Sparse interpolation of Abel transitions and the o-minimal two-group question
+
+Two conditional criteria use sparse interpolation to rule out definability of multiplication from an Abel transition. Interpolation of iterates on an interval with a sparse orbit would also give a negative answer to the o-minimal two-group question. Whether the standard orbit is sparse in the reduct naming its interpolant remains open.
+
+[2612.13465v1](https://hexagonmath.org/2612.13465v1) · [PDF](https://hexagonmath.org/pdf/2612.13465v1) · BibTeX `Kato2026SparseAbel` · [AI use](../AI-DISCLOSURE.md#kato2026sparseabel)

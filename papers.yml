@@ -579,3 +579,29 @@ papers:
 
 
     [AI disclosure in the PDF](https://hexagonmath.org/pdf/2612.13354v1#page=10)
+- key: Kato2026SparseAbel
+  hexagon: 2612.13465v1
+  year: 2026
+  topic: transitions
+  title: Sparse interpolation of Abel transitions and the o-minimal two-group question
+  summary: Two conditional criteria use sparse interpolation to rule out definability of multiplication
+    from an Abel transition. Interpolation of iterates on an interval with a sparse orbit would also
+    give a negative answer to the o-minimal two-group question. Whether the standard orbit is sparse
+    in the reduct naming its interpolant remains open.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: >-
+    ChatGPT 6.3 Astra developed and checked the arguments, prepared the separate paper from an earlier
+    joint draft, revised it and produced the LaTeX source and PDF. Its work included the Pfaffian
+    argument, Proposition 2.6, the proof of Lemma 4.2, the sufficient test in §4.1, rechecking
+    Propositions 2.7 and 3.3, the ratio argument under sparsity and the normalization in §5.
+    Claude Opus 5.6 and Gemini 3.1 Pro provided AI reviews of the joint and separate manuscripts,
+    including proofs, references and final formatting. Claude proposed sparse interpolation, the term
+    test, rigidity, the two-group implications, phase removal, the integer sparsity strategy, the
+    obstruction in Proposition 2.7, the growth and integration arguments in Proposition 3.3 and the
+    test in §5. Gemini proposed the sampled derivative calculation and derivative obstruction,
+    discussed interpolation and growth, and identified a sign reversal in an explanation and a
+    missing coding detail for restricted analytic maps.
+
+
+    [AI disclosure in the PDF](https://hexagonmath.org/pdf/2612.13465v1#page=16)

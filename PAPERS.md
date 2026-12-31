@@ -72,6 +72,9 @@
 **Recovering multiplication from Abel transitions via invariant sets and difference relations**  
 [2612.13354v1](https://hexagonmath.org/2612.13354v1) · [PDF](https://hexagonmath.org/pdf/2612.13354v1) · BibTeX `Kato2026AbelInvariantSets`
 
+**Sparse interpolation of Abel transitions and the o-minimal two-group question**  
+[2612.13465v1](https://hexagonmath.org/2612.13465v1) · [PDF](https://hexagonmath.org/pdf/2612.13465v1) · BibTeX `Kato2026SparseAbel`
+
 ## [Information theory and probability](topics/information.md)
 
 **Characterizing relative entropy by one fixed three-point moment constraint**  
