@@ -180,6 +180,16 @@ OpenAI ChatGPT (GPT-6.3 Astra) developed the mathematical arguments, checked pro
 
 [AI disclosure in the PDF](https://hexagonmath.org/pdf/2612.12050v2#page=12)
 
+### Kato2026AbelInvariantSets
+
+[Recovering multiplication from Abel transitions via invariant sets and difference relations](https://hexagonmath.org/2612.13354v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT 6.3 Astra developed and checked the arguments, investigated prior work, and drafted and revised the paper. It also prepared the separate manuscript from an earlier joint draft and checked the final typesetting. Claude Opus 5.6 and Gemini 3.1 Pro provided AI reviews of the joint draft and the separate manuscript, including checks of proofs, references and presentation. Claude Opus 5.6 proposed the continuity-point observation, the numerical primitive and countable-set criteria, the single-coordinate comparison and the comparisons with difference rigidity and fast sequences. Both reviewers suggested clarifications of hypotheses and definitions.
+
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2612.13354v1#page=10)
+
 ## Information theory and probability
 
 ### Kato2026RelativeEntropy

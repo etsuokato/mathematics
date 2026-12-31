@@ -69,6 +69,9 @@
 **Two exponential maps determine the scale of Abel differences**  
 [2612.12050v2](https://hexagonmath.org/2612.12050v2) · [PDF](https://hexagonmath.org/pdf/2612.12050v2) · BibTeX `Kato2026RelativeInvariants`
 
+**Recovering multiplication from Abel transitions via invariant sets and difference relations**  
+[2612.13354v1](https://hexagonmath.org/2612.13354v1) · [PDF](https://hexagonmath.org/pdf/2612.13354v1) · BibTeX `Kato2026AbelInvariantSets`
+
 ## [Information theory and probability](topics/information.md)
 
 **Characterizing relative entropy by one fixed three-point moment constraint**  

@@ -33,3 +33,9 @@ For unequal exponential Abel transitions with nonconstant limiting drift, ordina
 For two distinct exponential bases above e^(1/e), equality of Abel height differences determines both height scales. A nonconstant self-map of (1, ∞) carrying these relations to those of two target bases above the same threshold must fix both base labels and every point. For bases greater than one, preservation on a common right ray fixes the labels and forces the map to be the identity on a tail.
 
 [2612.12050v2](https://hexagonmath.org/2612.12050v2) · [PDF](https://hexagonmath.org/pdf/2612.12050v2) · BibTeX `Kato2026RelativeInvariants` · [AI use](../AI-DISCLOSURE.md#kato2026relativeinvariants)
+
+## Recovering multiplication from Abel transitions via invariant sets and difference relations
+
+For real analytic Abel coordinates of distinct exponential maps, any definable solution of the translation equation yields exact recovery of the inverse coordinate. Ordinary multiplication is definable exactly when a definable set and its complement are both unbounded above and membership is eventually invariant under the induced time change. Whether every such transition defines multiplication remains open.
+
+[2612.13354v1](https://hexagonmath.org/2612.13354v1) · [PDF](https://hexagonmath.org/pdf/2612.13354v1) · BibTeX `Kato2026AbelInvariantSets` · [AI use](../AI-DISCLOSURE.md#kato2026abelinvariantsets)

@@ -555,3 +555,27 @@ papers:
     revision. Anthropic Claude Opus 5.6 reviewed the manuscript and proposed proof strategies and
     extensions, including contributions to Theorem 14 and Proposition 17. Google Gemini 3.1 Pro reviewed
     the manuscript.
+- key: Kato2026AbelInvariantSets
+  hexagon: 2612.13354v1
+  year: 2026
+  topic: transitions
+  title: Recovering multiplication from Abel transitions via invariant sets and difference relations
+  summary: For real analytic Abel coordinates of distinct exponential maps, any definable solution of
+    the translation equation yields exact recovery of the inverse coordinate. Ordinary multiplication
+    is definable exactly when a definable set and its complement are both unbounded above and membership
+    is eventually invariant under the induced time change. Whether every such transition defines
+    multiplication remains open.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: >-
+    ChatGPT 6.3 Astra developed and checked the arguments, investigated prior work, and drafted and
+    revised the paper. It also prepared the separate manuscript from an earlier joint draft and
+    checked the final typesetting. Claude Opus 5.6 and Gemini 3.1 Pro provided AI reviews of the
+    joint draft and the separate manuscript, including checks of proofs, references and
+    presentation. Claude Opus 5.6 proposed the continuity-point observation, the numerical primitive
+    and countable-set criteria, the single-coordinate comparison and the comparisons with difference
+    rigidity and fast sequences. Both reviewers suggested clarifications of hypotheses and
+    definitions.
+
+
+    [AI disclosure in the PDF](https://hexagonmath.org/pdf/2612.13354v1#page=10)
