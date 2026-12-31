@@ -2,7 +2,7 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**27 papers · 63 citation pairs · 1 January 2027**
+**28 papers · 66 citation pairs · 1 January 2027**
 
 To find the results a paper uses, start with its **Proof** and **Hypothesis** columns. Follow the paper name for the cited results and links to the relevant PDF pages. The reverse index under each paper lists all papers that cite it.
 
@@ -12,13 +12,13 @@ Each row in the index starts with the citing paper. Each pair has one primary ro
 
 | Role | Pairs | Meaning |
 |---|---:|---|
-| Proof | 26 | A proof or derivation uses a cited result. |
+| Proof | 29 | A proof or derivation uses a cited result. |
 | Hypothesis | 4 | A cited result verifies a hypothesis for a particular case. |
 | Rederived | 7 | The paper also derives the result or the part it needs. |
 | Application | 5 | An example, interpretation or follow-up observation uses or illustrates the result. |
 | Context | 21 | The citation identifies background, a comparison, notation or a method. |
 
-The 26 proof links and 4 hypothesis links form an acyclic graph. For example, [Abel](#abel), [Exceptional](#exceptional) and [Bayesian](#bayesian) cite one another. Exceptional and Bayesian both use results from Abel. Exceptional gives a probabilistic interpretation after proving Theorem 5, and Bayesian cites that theorem in a closing observation about Lie algebras.
+The 29 proof links and 4 hypothesis links form an acyclic graph. For example, [Abel](#abel), [Exceptional](#exceptional) and [Bayesian](#bayesian) cite one another. Exceptional and Bayesian both use results from Abel. Exceptional gives a probabilistic interpretation after proving Theorem 5, and Bayesian cites that theorem in a closing observation about Lie algebras.
 
 **Indirect inputs** are papers reachable through two or more proof or hypothesis links, excluding direct inputs. A path alone does not establish that the same theorem is needed at every step.
 
@@ -53,6 +53,7 @@ The 26 proof links and 4 hypothesis links form an acyclic graph. For example, [A
 | [Iteration-Successor](#iteration-successor) | [Iteration-Information](#iteration-information) | [Abel](#abel) | 3 |
 | [Abel-G4-G7](#abel-g4-g7) | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G](#abel-g) | — | 7 |
 | [Abel-G9](#abel-g9) | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G](#abel-g), [Abel-G4-G7](#abel-g4-g7) | — | 4 |
+| [Abel-G8](#abel-g8) | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | — | 3 |
 
 ## Evidence by paper
 
@@ -122,7 +123,7 @@ The heading links in the index lead to the versions examined. Reference labels l
 **Change of base in tetration defines the integers**  
 [2612.08229v2](https://hexagonmath.org/2612.08229v2) · `Kato2026Integers`
 
-**Cited by** [IterationPairs-C](#iterationpairs-c), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9)  
+**Cited by** [IterationPairs-C](#iterationpairs-c), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8)  
 **Indirect inputs** —
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -208,7 +209,7 @@ This paper cites no other paper in this collection.
 **Scales of exponential Abel transitions: Uniform recovery of the unit and criteria for multiplication**  
 [2612.10405v2](https://hexagonmath.org/2612.10405v2) · `Kato2026AbelTransitions`
 
-**Cited by** [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9)  
+**Cited by** [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -266,7 +267,7 @@ This paper cites no other paper in this collection.
 **Interpreting the real exponential field and recovering parameters from Abel transitions**  
 [2612.10843v2](https://hexagonmath.org/2612.10843v2) · `Kato2026AbelParameterRecovery`
 
-**Cited by** [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9)  
+**Cited by** [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -468,5 +469,21 @@ This paper cites no other paper in this collection.
 | [8](https://hexagonmath.org/pdf/2612.13465v1#page=15) | [Abel-G3](#abel-g3) · Unversioned | Proof | [1,2,11](https://hexagonmath.org/pdf/2612.13465v1#page=1) | Lemma 1 and Theorems 2, 3 and 7 give the interpreted exponential field, approximate coordinates, parameters and time map. Section 4.1 reapplies §§2–3 after removing the periodic phase. |
 | [9](https://hexagonmath.org/pdf/2612.13465v1#page=15) | [Abel-G](#abel-g) · Unversioned | Proof | [1,2,14](https://hexagonmath.org/pdf/2612.13465v1#page=1) | Proposition 1.2 gives the time integers in §1 and multiplication in the irrational-slope case of Theorem 2. Lemma 4.2 gives smooth convergence to the limiting profile. |
 | [10](https://hexagonmath.org/pdf/2612.13465v1#page=15) | [Abel-G4-G7](#abel-g4-g7) · Unversioned | Proof | [3,4,8,13](https://hexagonmath.org/pdf/2612.13465v1#page=3) | Proposition 3.1 uses Theorem A and Proposition 6.1 for coordinate recovery and transfer. Proposition 2.2 and Theorem 2 use Corollary 2.3 only for their additional conclusions about invariant sets. |
+
+[Back to index](#index)
+
+### Abel-G8
+
+**Quasianalytic phases and uniform level bounds for translates of Abel transitions**  
+[2612.13434v1](https://hexagonmath.org/2612.13434v1) · `Kato2026QuasianalyticAbel`
+
+**Cited by** —  
+**Indirect inputs** [Abel](#abel)
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [5](https://hexagonmath.org/pdf/2612.13434v1#page=15) | [Change-of-Base](#change-of-base) · Unversioned | Proof | [2,4,6](https://hexagonmath.org/pdf/2612.13434v1#page=2) | Theorem 6.6 gives the periodic limit and shows it is nowhere real analytic for distinct parameters. Nonconstancy is used with quasianalyticity to bound the orders of vanishing in §2. |
+| [6](https://hexagonmath.org/pdf/2612.13434v1#page=16) | [Abel-G](#abel-g) · Unversioned | Proof | [2,3,7](https://hexagonmath.org/pdf/2612.13434v1#page=2) | Proposition 1.2 defines the time integers. Lemma 4.2 gives smooth convergence, and its proof supplies derivative estimates used in §3.1. Section 2 proves quantitative bounds separately. |
+| [7](https://hexagonmath.org/pdf/2612.13434v1#page=16) | [Abel-G3](#abel-g3) · Unversioned | Proof | [1,2,3,6,12,13](https://hexagonmath.org/pdf/2612.13434v1#page=1) | Lemma 1 and Theorems 2, 3 and 7 supply the numerical exponential field, the coordinate Y and the ordered parameters. Proposition 4 transfers integer definability. The derivative estimates in §2 of the cited paper control orbit gaps and the growth of Y. |
 
 [Back to index](#index)

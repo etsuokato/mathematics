@@ -200,6 +200,17 @@ ChatGPT 6.3 Astra developed and checked the arguments, prepared the separate pap
 
 [AI disclosure in the PDF](https://hexagonmath.org/pdf/2612.13465v1#page=16)
 
+### Kato2026QuasianalyticAbel
+
+[Quasianalytic phases and uniform level bounds for translates of Abel transitions](https://hexagonmath.org/2612.13434v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+OpenAI ChatGPT (GPT-6.3 Astra) developed and revised the arguments in the broader manuscript and prepared the first standalone draft. Its contributions included the real derivative estimates, the common-level argument and revisions to the inverse-branch, normalization and counting proofs.
+Claude Opus 5.6 and Gemini 3.1 Pro provided AI reviews of earlier versions of the broader manuscript and of the first three standalone drafts. Both models also checked the formatting of the fourth and fifth standalone drafts. Claude proposed the weight, inverse branches, phase comparison, two-shift argument, finite-sum elimination and phase normalization. Gemini proposed tests using translation errors, rescalings and endpoint increments and discussed second differences and numerical growth.
+OpenAI Codex (GPT-6) evaluated the reviews, rechecked proofs and original sources, and revised the manuscript. This work included checking the relative error for the residual derivative, deriving the affine comparison with the base-change limit and updating the references. Codex also prepared the LaTeX source and checked the typeset document.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2612.13434v1#page=16)
+
 ## Information theory and probability
 
 ### Kato2026RelativeEntropy

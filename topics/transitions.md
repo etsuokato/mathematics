@@ -45,3 +45,9 @@ For real analytic Abel coordinates of distinct exponential maps, any definable s
 Two conditional criteria use sparse interpolation to rule out definability of multiplication from an Abel transition. Interpolation of iterates on an interval with a sparse orbit would also give a negative answer to the o-minimal two-group question. Whether the standard orbit is sparse in the reduct naming its interpolant remains open.
 
 [2612.13465v1](https://hexagonmath.org/2612.13465v1) · [PDF](https://hexagonmath.org/pdf/2612.13465v1) · BibTeX `Kato2026SparseAbel` · [AI use](../AI-DISCLOSURE.md#kato2026sparseabel)
+
+## Quasianalytic phases and uniform level bounds for translates of Abel transitions
+
+For Abel coordinates of two distinct exponential maps, the unit profiles and their periodic limit share a quasianalytic derivative bound. For each fixed number of distinct nonnegative shifts, nontrivial linear combinations of translates of the displacement have uniformly bounded level counts on late unit intervals, even when shifts coalesce. A width criterion characterizes definability of multiplication on the time line.
+
+[2612.13434v1](https://hexagonmath.org/2612.13434v1) · [PDF](https://hexagonmath.org/pdf/2612.13434v1) · BibTeX `Kato2026QuasianalyticAbel` · [AI use](../AI-DISCLOSURE.md#kato2026quasianalyticabel)

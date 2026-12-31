@@ -75,6 +75,9 @@
 **Sparse interpolation of Abel transitions and the o-minimal two-group question**  
 [2612.13465v1](https://hexagonmath.org/2612.13465v1) · [PDF](https://hexagonmath.org/pdf/2612.13465v1) · BibTeX `Kato2026SparseAbel`
 
+**Quasianalytic phases and uniform level bounds for translates of Abel transitions**  
+[2612.13434v1](https://hexagonmath.org/2612.13434v1) · [PDF](https://hexagonmath.org/pdf/2612.13434v1) · BibTeX `Kato2026QuasianalyticAbel`
+
 ## [Information theory and probability](topics/information.md)
 
 **Characterizing relative entropy by one fixed three-point moment constraint**  
