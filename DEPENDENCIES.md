@@ -1,0 +1,454 @@
+# Citations and proof dependencies
+
+[Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
+
+**26 papers · 59 citation pairs · 31 December 2026**
+
+To find the results a paper uses, start with its **Proof** and **Hypothesis** columns. Follow the paper name for the cited results and links to the relevant PDF pages. The reverse index under each paper lists all papers that cite it.
+
+## Reading the map
+
+Each row in the index starts with the citing paper. Each pair has one primary role, with proof use taking priority. A dependency may affect just one corollary. The map records how results are used and does not certify the proofs.
+
+| Role | Pairs | Meaning |
+|---|---:|---|
+| Proof | 22 | A proof or derivation uses a cited result. |
+| Hypothesis | 4 | A cited result verifies a hypothesis for a particular case. |
+| Rederived | 7 | The paper also derives the result or the part it needs. |
+| Application | 5 | An example, interpretation or follow-up observation uses or illustrates the result. |
+| Context | 21 | The citation identifies background, a comparison, notation or a method. |
+
+The 22 proof links and 4 hypothesis links form an acyclic graph. For example, [Abel](#abel), [Exceptional](#exceptional) and [Bayesian](#bayesian) cite one another. Exceptional and Bayesian both use results from Abel. Exceptional gives a probabilistic interpretation after proving Theorem 5, and Bayesian cites that theorem in a closing observation about Lie algebras.
+
+**Indirect inputs** are papers reachable through two or more proof or hypothesis links, excluding direct inputs. A path alone does not establish that the same theorem is needed at every step.
+
+## Index
+
+| Paper | Proof | Hypothesis | All citations |
+|---|---|---|---:|
+| [Abel](#abel) | — | — | 2 |
+| [Exceptional](#exceptional) | [Abel](#abel) | — | 2 |
+| [Bayesian](#bayesian) | [Abel](#abel) | — | 2 |
+| [Sum-Direct](#sum-direct) | — | — | 1 |
+| [Change-of-Base](#change-of-base) | [Abel](#abel) | — | 1 |
+| [MomentDepth-A](#momentdepth-a) | — | — | 0 |
+| [RobustQuadrature-B](#robustquadrature-b) | — | — | 1 |
+| [IterationPairs-C](#iterationpairs-c) | [Change-of-Base](#change-of-base) | — | 1 |
+| [Grid-D](#grid-d) | [MomentDepth-A](#momentdepth-a), [RobustQuadrature-B](#robustquadrature-b) | — | 2 |
+| [Period-E](#period-e) | — | — | 4 |
+| [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base) | 2 |
+| [Frequency-F](#frequency-f) | — | — | 1 |
+| [Abel-G2](#abel-g2) | [Abel-G](#abel-g) | [Change-of-Base](#change-of-base) | 2 |
+| [KL-H](#kl-h) | — | — | 1 |
+| [Abel-G3](#abel-g3) | [Abel-G](#abel-g) | [Change-of-Base](#change-of-base) | 3 |
+| [KL-I1](#kl-i1) | — | — | 1 |
+| [KL-J1](#kl-j1) | [KL-H](#kl-h) | — | 2 |
+| [KL-I2](#kl-i2) | [KL-H](#kl-h) | — | 2 |
+| [KL-J2](#kl-j2) | [KL-H](#kl-h) | — | 3 |
+| [KL-I3](#kl-i3) | [KL-H](#kl-h), [KL-I1](#kl-i1) | — | 3 |
+| [Abel-G6](#abel-g6) | [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3) | — | 3 |
+| [Relative-Invariants](#relative-invariants) | — | — | 5 |
+| [Relative-Arithmetic](#relative-arithmetic) | — | — | 3 |
+| [Iteration-Information](#iteration-information) | [Abel](#abel), [Change-of-Base](#change-of-base) | — | 2 |
+| [Iteration-Successor](#iteration-successor) | [Iteration-Information](#iteration-information) | [Abel](#abel) | 3 |
+| [Abel-G4-G7](#abel-g4-g7) | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G](#abel-g) | — | 7 |
+
+## Evidence by paper
+
+The heading links in the index lead to the versions examined. Reference labels link to the bibliography. Page links open the first listed PDF page. “Unversioned” means the original citation omits the version. The YAML uses the same BibTeX keys as [papers.yml](papers.yml).
+
+### Abel
+
+**Abel functions for exponential maps: Kneser's construction, sharp growth and analytic dependence**  
+[2612.06091v2](https://hexagonmath.org/2612.06091v2) · `Kato2026Abel`
+
+**Cited by** [Exceptional](#exceptional), [Bayesian](#bayesian), [Change-of-Base](#change-of-base), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [12](https://hexagonmath.org/pdf/2612.06091v2#page=22) | [Exceptional](#exceptional) · Unversioned | Application | [21](https://hexagonmath.org/pdf/2612.06091v2#page=21) | The growth bounds meet the hypotheses of the exceptional-pair criterion in Theorems 4–5. |
+| [13](https://hexagonmath.org/pdf/2612.06091v2#page=22) | [Bayesian](#bayesian) · Unversioned | Application | [21](https://hexagonmath.org/pdf/2612.06091v2#page=21) | Theorem C identifies the phase law studied in §7. Theorems D and E also apply there. |
+
+[Back to index](#index)
+
+### Exceptional
+
+**Lie algebras generated by tetration at integer heights: exceptional pairs and the Kneser case**  
+[2612.06796v2](https://hexagonmath.org/2612.06796v2) · `Kato2026Pairs`
+
+**Cited by** [Abel](#abel), [Bayesian](#bayesian), [Sum-Direct](#sum-direct)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [1](https://hexagonmath.org/pdf/2612.06796v2#page=13) | [Abel](#abel) · Unversioned | Proof | [11–12](https://hexagonmath.org/pdf/2612.06796v2#page=11) | Theorem 5 uses the normalization of Theorem C and §7.2, analyticity from Theorem D and the growth bound in Theorem E (1.7). The height reparametrization also uses Theorem D. |
+| [2](https://hexagonmath.org/pdf/2612.06796v2#page=13) | [Bayesian](#bayesian) · Unversioned | Application | [11–12](https://hexagonmath.org/pdf/2612.06796v2#page=11) | After proving Theorem 5, the paper uses Theorem 7.6 and (7.6) to express velocity through the endpoint density. |
+
+[Back to index](#index)
+
+### Bayesian
+
+**A Bayesian characterization of the Cauchy family and the complex logarithm**  
+[2612.06807v2](https://hexagonmath.org/2612.06807v2) · `Kato2026Bayes`
+
+**Cited by** [Abel](#abel), [Exceptional](#exceptional)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [1](https://hexagonmath.org/pdf/2612.06807v2#page=19) | [Abel](#abel) · Unversioned | Proof | [15–18](https://hexagonmath.org/pdf/2612.06807v2#page=15) | The quotient in §3 and the normalization in Theorem C and §7.2 identify the phase law. Theorems D and E supply regularity in Theorem 7.6 and the estimate for Corollary 7.7. |
+| [2](https://hexagonmath.org/pdf/2612.06807v2#page=19) | [Exceptional](#exceptional) · Unversioned | Application | [18](https://hexagonmath.org/pdf/2612.06807v2#page=18) | The closing observation in §7 invokes Theorem 5 for infinite dimensionality of the Lie algebra. The phase law and Corollary 7.7 precede this observation. |
+
+[Back to index](#index)
+
+### Sum-Direct
+
+**Linear relations associated with integer tetration: Polynomial independence and algebraic rigidity**  
+[2612.07299v2](https://hexagonmath.org/2612.07299v2) · `Kato2026Relations`
+
+**Cited by** —  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [4](https://hexagonmath.org/pdf/2612.07299v2#page=13) | [Exceptional](#exceptional) · v2 | Rederived | [1–2,4,10](https://hexagonmath.org/pdf/2612.07299v2#page=1) | Theorem 2 and Proposition 6.1 motivate the question. The paper proves the algebraic independence equivalent to Proposition 4.1 again. |
+
+[Back to index](#index)
+
+### Change-of-Base
+
+**Change of base in tetration defines the integers**  
+[2612.08229v2](https://hexagonmath.org/2612.08229v2) · `Kato2026Integers`
+
+**Cited by** [IterationPairs-C](#iterationpairs-c), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Abel-G4-G7](#abel-g4-g7)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [12](https://hexagonmath.org/pdf/2612.08229v2#page=19) | [Abel](#abel) · v2 | Proof | [3,12,15](https://hexagonmath.org/pdf/2612.08229v2#page=3) | Facts F1–F3 use Theorem A, Proposition 3.1, §7.2 and Theorem F for continuation and definability in Theorems B and C. Appendix A also uses F4–F5. Theorem A of the citing paper is independent. |
+
+[Back to index](#index)
+
+### MomentDepth-A
+
+**Maximum halfspace depth on the moment curve: Uniqueness in every dimension and exact values through dimension seven**  
+[2612.10138v1](https://hexagonmath.org/2612.10138v1) · `Kato2026MomentDepth`
+
+**Cited by** [RobustQuadrature-B](#robustquadrature-b), [Grid-D](#grid-d), [Period-E](#period-e)  
+**Indirect inputs** —
+
+This paper cites no other paper in this collection.
+
+[Back to index](#index)
+
+### RobustQuadrature-B
+
+**Optimal deletion-robust quadrature for arbitrary interior moment targets: Exact sample counts and stability of positive weights**  
+[2612.10199v2](https://hexagonmath.org/2612.10199v2) · `Kato2026RobustQuadrature`
+
+**Cited by** [Grid-D](#grid-d), [Period-E](#period-e)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [4](https://hexagonmath.org/pdf/2612.10199v2#page=17) | [MomentDepth-A](#momentdepth-a) · v1 | Context | [2,8](https://hexagonmath.org/pdf/2612.10199v2#page=2) | The atomless bound recovers the upper estimate of Corollary 6.2 for continuous depth. |
+
+[Back to index](#index)
+
+### IterationPairs-C
+
+**Defining the Integers from Pairs of Individually O-Minimal Iteration Structures**  
+[2612.10176v2](https://hexagonmath.org/2612.10176v2) · `Kato2026IterationPairs`
+
+**Cited by** [Period-E](#period-e), [Abel-G](#abel-g), [Relative-Arithmetic](#relative-arithmetic), [Abel-G4-G7](#abel-g4-g7)  
+**Indirect inputs** [Abel](#abel)
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [11](https://hexagonmath.org/pdf/2612.10176v2#page=19) | [Change-of-Base](#change-of-base) · v2 | Proof | [9,11–13](https://hexagonmath.org/pdf/2612.10176v2#page=9) | The half-line result in Theorem 6.6 supplies asymptotic periodicity and nowhere analyticity for Corollary 3.4, used in Proposition 3.6. |
+
+[Back to index](#index)
+
+### Grid-D
+
+**Deletion robustness on equally spaced moment curves: The cost of prescribing the empirical mean**  
+[2612.10361v2](https://hexagonmath.org/2612.10361v2) · `Kato2026Grid`
+
+**Cited by** [Period-E](#period-e)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [8](https://hexagonmath.org/pdf/2612.10361v2#page=12) | [MomentDepth-A](#momentdepth-a) · v1 | Proof | [6](https://hexagonmath.org/pdf/2612.10361v2#page=6) | Uniqueness in Theorem 1.1 identifies the fixed-degree limit of maximizers. The lower bound in Corollary 6.2 has another justification. |
+| [9](https://hexagonmath.org/pdf/2612.10361v2#page=12) | [RobustQuadrature-B](#robustquadrature-b) · v2 | Proof | [1,5,7](https://hexagonmath.org/pdf/2612.10361v2#page=1) | Theorem 1.1 and Proposition 3.2 yield the low-degree bounds for strict and closed constraints. The product bound in the citing paper also has a direct proof. |
+
+[Back to index](#index)
+
+### Period-E
+
+**Exact period recovery from moving windows under polynomial amplitude distortions**  
+[2612.10393v2](https://hexagonmath.org/2612.10393v2) · `Kato2026Period`
+
+**Cited by** [Frequency-F](#frequency-f), [KL-H](#kl-h)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [1](https://hexagonmath.org/pdf/2612.10393v2#page=11) | [IterationPairs-C](#iterationpairs-c) · v2 | Rederived | [2–3,7](https://hexagonmath.org/pdf/2612.10393v2#page=2) | The representative and common target from the proof of Theorem 4.3 are constructed again, with an explicit completeness argument. |
+| [13](https://hexagonmath.org/pdf/2612.10393v2#page=11) | [MomentDepth-A](#momentdepth-a) · v1 | Context | [5](https://hexagonmath.org/pdf/2612.10393v2#page=5) | The continuous depth problem for a uniform parameter provides a comparison with finite sites. |
+| [14](https://hexagonmath.org/pdf/2612.10393v2#page=11) | [RobustQuadrature-B](#robustquadrature-b) · v2 | Context | [5–6](https://hexagonmath.org/pdf/2612.10393v2#page=5) | Theorem 1.1 supplies the free-site benchmark. Section 1 discusses the open-side criterion. |
+| [15](https://hexagonmath.org/pdf/2612.10393v2#page=11) | [Grid-D](#grid-d) · v2 | Rederived | [5–6](https://hexagonmath.org/pdf/2612.10393v2#page=5) | Proposition 3.4 cites Lemma 2.1 for the lower bound and then derives it directly before constructing weights. |
+
+[Back to index](#index)
+
+### Abel-G
+
+**Scales of exponential Abel transitions: Uniform recovery of the unit and criteria for multiplication**  
+[2612.10405v2](https://hexagonmath.org/2612.10405v2) · `Kato2026AbelTransitions`
+
+**Cited by** [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7)  
+**Indirect inputs** [Abel](#abel)
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [8](https://hexagonmath.org/pdf/2612.10405v2#page=12) | [IterationPairs-C](#iterationpairs-c) · v2 | Rederived | [1–4](https://hexagonmath.org/pdf/2612.10405v2#page=1) | The paper extends the halving argument and derives the estimates behind Proposition 3.6 again. |
+| [9](https://hexagonmath.org/pdf/2612.10405v2#page=12) | [Change-of-Base](#change-of-base) · v2 | Hypothesis | [1,7](https://hexagonmath.org/pdf/2612.10405v2#page=1) | Fact 1.1 uses Theorem 6.6 to establish nonconstant drift and exclude flat intervals in the analytic case. The general Theorem 5.1 does not need this input. |
+
+[Back to index](#index)
+
+### Frequency-F
+
+**The cost of short windows in frequency recovery with a polynomial trend**  
+[2612.10553v2](https://hexagonmath.org/2612.10553v2) · `Kato2026Frequency`
+
+**Cited by** —  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [E](https://hexagonmath.org/pdf/2612.10553v2#page=12) | [Period-E](#period-e) · v2 | Context | [4](https://hexagonmath.org/pdf/2612.10553v2#page=4) | The sampling conditions for a continuum of windows are compared with those for one window. |
+
+[Back to index](#index)
+
+### Abel-G2
+
+**Beyond the halving scale of exponential Abel transitions**  
+[2612.10576v2](https://hexagonmath.org/2612.10576v2) · `Kato2026BeyondHalvingScale`
+
+**Cited by** [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7)  
+**Indirect inputs** [Abel](#abel)
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [G](https://hexagonmath.org/pdf/2612.10576v2#page=15) | [Abel-G](#abel-g) · v2 | Proof | [2,5,8,10–12](https://hexagonmath.org/pdf/2612.10576v2#page=2) | Proposition 1.2, Theorem 2.1 and Lemma 3.1 provide the integer and quotient criteria and rapid decay used for shrinking windows and Theorem 11. |
+| [T](https://hexagonmath.org/pdf/2612.10576v2#page=15) | [Change-of-Base](#change-of-base) · v2 | Hypothesis | [2,11](https://hexagonmath.org/pdf/2612.10576v2#page=2) | Theorem 6.6 establishes nonconstant drift for the analytic applications of Theorems 4 and 11. |
+
+[Back to index](#index)
+
+### KL-H
+
+**Characterizing relative entropy by one fixed three-point moment constraint**  
+[2612.10586v2](https://hexagonmath.org/2612.10586v2) · `Kato2026RelativeEntropy`
+
+**Cited by** [KL-I1](#kl-i1), [KL-J1](#kl-j1), [KL-I2](#kl-i2), [KL-J2](#kl-j2), [KL-I3](#kl-i3)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [K](https://hexagonmath.org/pdf/2612.10586v2#page=14) | [Period-E](#period-e) · v2 | Context | [2](https://hexagonmath.org/pdf/2612.10586v2#page=2) | The projection identity in §4 motivates the characterization problem. |
+
+[Back to index](#index)
+
+### Abel-G3
+
+**Interpreting the real exponential field and recovering parameters from Abel transitions**  
+[2612.10843v2](https://hexagonmath.org/2612.10843v2) · `Kato2026AbelParameterRecovery`
+
+**Cited by** [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7)  
+**Indirect inputs** [Abel](#abel)
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [G](https://hexagonmath.org/pdf/2612.10843v2#page=9) | [Abel-G](#abel-g) · v2 | Proof | [1–2,5–6,8](https://hexagonmath.org/pdf/2612.10843v2#page=1) | Theorem 5.1 recovers the unit. Proposition 1.2 supplies integer and density criteria. Theorem 7.1 is used in the implication from (3) in Proposition 4. |
+| [G2](https://hexagonmath.org/pdf/2612.10843v2#page=9) | [Abel-G2](#abel-g2) · v2 | Context | [2,7](https://hexagonmath.org/pdf/2612.10843v2#page=2) | Theorems 7 and 11 provide comparisons. The paper spells out the normalization and coordinate shift from §1.1. |
+| [T](https://hexagonmath.org/pdf/2612.10843v2#page=9) | [Change-of-Base](#change-of-base) · v2 | Hypothesis | [1](https://hexagonmath.org/pdf/2612.10843v2#page=1) | Theorem 6.6 supplies nonconstant drift for the analytic applications of Theorems 5 and 11. Theorem 6 allows arbitrary drift. |
+
+[Back to index](#index)
+
+### KL-I1
+
+**Identifying rewards and information costs from constrained choice**  
+[2612.10978v2](https://hexagonmath.org/2612.10978v2) · `Kato2026ConstrainedChoice`
+
+**Cited by** [KL-J1](#kl-j1), [KL-I2](#kl-i2), [KL-I3](#kl-i3)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [H](https://hexagonmath.org/pdf/2612.10978v2#page=9) | [KL-H](#kl-h) · v2 | Rederived | [3,5](https://hexagonmath.org/pdf/2612.10978v2#page=3) | Theorem 1 gives a special case. The paper reproduces the one-sided counterexample of Proposition 4. |
+
+[Back to index](#index)
+
+### KL-J1
+
+**Characterizing relative entropy by invariance under likelihood tilts**  
+[2612.11098v2](https://hexagonmath.org/2612.11098v2) · `Kato2026LikelihoodTilts`
+
+**Cited by** [KL-J2](#kl-j2)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [H](https://hexagonmath.org/pdf/2612.11098v2#page=12) | [KL-H](#kl-h) · v2 | Proof | [2–4,9](https://hexagonmath.org/pdf/2612.11098v2#page=2) | Theorem 1 and Corollary 3 support the dense tests in Theorem 1 and global identification. Proposition 4 also supplies a one-sided counterexample. |
+| [I1](https://hexagonmath.org/pdf/2612.11098v2#page=12) | [KL-I1](#kl-i1) · v2 | Context | [2](https://hexagonmath.org/pdf/2612.11098v2#page=2) | The paper compares the problem of recovering rewards and costs on the same three sites. |
+
+[Back to index](#index)
+
+### KL-I2
+
+**Stability of KL choice and finite-design estimation of information costs under a three-point mean constraint**  
+[2612.11147v2](https://hexagonmath.org/2612.11147v2) · `Kato2026KLChoiceStability`
+
+**Cited by** [KL-J2](#kl-j2), [KL-I3](#kl-i3)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [H](https://hexagonmath.org/pdf/2612.11147v2#page=16) | [KL-H](#kl-h) · v2 | Proof | [2–3](https://hexagonmath.org/pdf/2612.11147v2#page=2) | Theorem 1 for ordinary projections uses the stationarity estimate from Lemma 2 and Theorem 5. Rewarded choices have a separate quantitative argument. |
+| [I1](https://hexagonmath.org/pdf/2612.11147v2#page=16) | [KL-I1](#kl-i1) · v2 | Context | [2,5–7](https://hexagonmath.org/pdf/2612.11147v2#page=2) | Theorems 1 and 3 provide the exact benchmark and test sets. Corollary 4.1 uses the test conditions, and the paper develops the smooth version of the local argument in Lemma A. |
+
+[Back to index](#index)
+
+### KL-J2
+
+**Likelihood-tilt sensitivity of moment-constrained divergence projections on three points**  
+[2612.11284v2](https://hexagonmath.org/2612.11284v2) · `Kato2026LikelihoodTiltSensitivity`
+
+**Cited by** —  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [J](https://hexagonmath.org/pdf/2612.11284v2#page=13) | [KL-J1](#kl-j1) · v2 | Context | [2,8](https://hexagonmath.org/pdf/2612.11284v2#page=2) | Theorem 1 provides a comparison with exact invariance. Theorem 3 of the citing paper uses a separate orbit argument. |
+| [K](https://hexagonmath.org/pdf/2612.11284v2#page=13) | [KL-H](#kl-h) · v2 | Proof | [2–4](https://hexagonmath.org/pdf/2612.11284v2#page=2) | Proposition 2 uses the stationarity estimate from Lemma 2 and Theorem 5. Theorem 3 is independent of this estimate. |
+| [KI2](https://hexagonmath.org/pdf/2612.11284v2#page=13) | [KL-I2](#kl-i2) · v2 | Rederived | [2–3](https://hexagonmath.org/pdf/2612.11284v2#page=2) | Proposition 2 follows from Theorem 1 and (3)–(4). The paper also derives it from the stationarity bound in KL-H. |
+
+[Back to index](#index)
+
+### KL-I3
+
+**From a three-action calibration to reward recovery in regularized control**  
+[2612.11320v2](https://hexagonmath.org/2612.11320v2) · `Kato2026RewardRecovery`
+
+**Cited by** —  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [H](https://hexagonmath.org/pdf/2612.11320v2#page=10) | [KL-H](#kl-h) · v2 | Proof | [3](https://hexagonmath.org/pdf/2612.11320v2#page=3) | Theorem 1 on dynamic calibration applies the all-priors case of the projection result in Theorem 1. |
+| [I1](https://hexagonmath.org/pdf/2612.11320v2#page=10) | [KL-I1](#kl-i1) · v2 | Proof | [3–4](https://hexagonmath.org/pdf/2612.11320v2#page=3) | Section 2.2 uses Theorems 1 and 3 for one-sided tests and nonzero contrast. Basic dynamic calibration also follows from KL-H. |
+| [I2](https://hexagonmath.org/pdf/2612.11320v2#page=10) | [KL-I2](#kl-i2) · v2 | Context | [9](https://hexagonmath.org/pdf/2612.11320v2#page=9) | Static stability estimates provide a comparison with dynamic observation design. |
+
+[Back to index](#index)
+
+### Abel-G6
+
+**Definable families of slopes and centralizers of Abel time changes**  
+[2612.12010v2](https://hexagonmath.org/2612.12010v2) · `Kato2026AbelCentralizers`
+
+**Cited by** [Abel-G4-G7](#abel-g4-g7)  
+**Indirect inputs** [Abel](#abel), [Change-of-Base](#change-of-base)
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [G](https://hexagonmath.org/pdf/2612.12010v2#page=9) | [Abel-G](#abel-g) · v2 | Proof | [5–6](https://hexagonmath.org/pdf/2612.12010v2#page=5) | Proposition 1.2 supplies the integers, a local field and a density criterion in the Abel application. The stronger Theorem 7.1 is unnecessary. |
+| [G2](https://hexagonmath.org/pdf/2612.12010v2#page=9) | [Abel-G2](#abel-g2) · v2 | Proof | [1–4](https://hexagonmath.org/pdf/2612.12010v2#page=1) | Proposition 8 and the first part of Theorem 9 give sequence asymptotics and periodic approximation for Theorem 1 and the rigidity arguments. |
+| [G3](https://hexagonmath.org/pdf/2612.12010v2#page=9) | [Abel-G3](#abel-g3) · v2 | Proof | [1,5–6](https://hexagonmath.org/pdf/2612.12010v2#page=1) | Lemma 1 and Theorems 2–3 give the interpreted field and coordinates. Theorem 12 supplies rational time dilations for the centralizer argument. |
+
+[Back to index](#index)
+
+### Relative-Invariants
+
+**Two exponential maps determine the scale of Abel differences**  
+[2612.12050v2](https://hexagonmath.org/2612.12050v2) · `Kato2026RelativeInvariants`
+
+**Cited by** [Abel-G4-G7](#abel-g4-g7)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [3](https://hexagonmath.org/pdf/2612.12050v2#page=12) | [Abel](#abel) · v2 | Application | [10](https://hexagonmath.org/pdf/2612.12050v2#page=10) | Normalized Kneser coordinates illustrate the choice of one coordinate per base. |
+| [4](https://hexagonmath.org/pdf/2612.12050v2#page=12) | [Change-of-Base](#change-of-base) · v2 | Rederived | [2,5](https://hexagonmath.org/pdf/2612.12050v2#page=2) | Proposition 3.1 gives a stronger bound on a smaller domain. Lemma 10 proves the required estimate directly for all bases above one. |
+| [5](https://hexagonmath.org/pdf/2612.12050v2#page=12) | [Abel-G](#abel-g) · v2 | Context | [2](https://hexagonmath.org/pdf/2612.12050v2#page=2) | The citation points to related work on transitions and definability. |
+| [6](https://hexagonmath.org/pdf/2612.12050v2#page=12) | [Abel-G3](#abel-g3) · v2 | Context | [2,5](https://hexagonmath.org/pdf/2612.12050v2#page=2) | Theorem 7 and Corollary 9 provide another route to identification. The present argument uses simultaneous semiconjugacy. |
+| [7](https://hexagonmath.org/pdf/2612.12050v2#page=12) | [Abel-G2](#abel-g2) · v2 | Context | [2–3](https://hexagonmath.org/pdf/2612.12050v2#page=2) | The normalization of the parameter agrees with §1.1. |
+
+[Back to index](#index)
+
+### Relative-Arithmetic
+
+**Arithmetic from ratios on a common domain**  
+[2612.12152v2](https://hexagonmath.org/2612.12152v2) · `Kato2026RelativeArithmetic`
+
+**Cited by** —  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [3](https://hexagonmath.org/pdf/2612.12152v2#page=16) | [Abel](#abel) · v2 | Context | [2,14](https://hexagonmath.org/pdf/2612.12152v2#page=2) | The paper compares local multiplication and inversion in §9.2 and the normalized coordinates in §9.5. |
+| [15](https://hexagonmath.org/pdf/2612.12152v2#page=16) | [Change-of-Base](#change-of-base) · v2 | Context | [3,11,13](https://hexagonmath.org/pdf/2612.12152v2#page=3) | The comparisons concern periods in Lemma 6.1, coding in Lemma 7.1 and real parameters in Theorem C. |
+| [16](https://hexagonmath.org/pdf/2612.12152v2#page=16) | [IterationPairs-C](#iterationpairs-c) · v2 | Context | [3,13](https://hexagonmath.org/pdf/2612.12152v2#page=3) | Proposition 3.1 and Theorem 1.1 illustrate a dichotomy and another method of recovering the integers. |
+
+[Back to index](#index)
+
+### Iteration-Information
+
+**Named iterates and a variable base: limits of arithmetic recovery**  
+[2612.12195v3](https://hexagonmath.org/2612.12195v3) · `Kato2026IterationInformation`
+
+**Cited by** [Iteration-Successor](#iteration-successor)  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [2](https://hexagonmath.org/pdf/2612.12195v3#page=22) | [Abel](#abel) · v2 | Proof | [1,5,7](https://hexagonmath.org/pdf/2612.12195v3#page=1) | Theorem D and §7 supply analyticity, positive derivatives and range for the named graphs. Theorem F concerns the variable-base comparison. |
+| [3](https://hexagonmath.org/pdf/2612.12195v3#page=22) | [Change-of-Base](#change-of-base) · v2 | Proof | [6,11,13,16–17](https://hexagonmath.org/pdf/2612.12195v3#page=6) | Section 6 and later arguments use Theorem A for asymptotic periodicity and nowhere analyticity and Proposition 3.1 for approximation. The bounded drift on page 6 is proved directly. |
+
+[Back to index](#index)
+
+### Iteration-Successor
+
+**Free generation by Kneser tetrations and the exclusion of successor**  
+[2612.12397v3](https://hexagonmath.org/2612.12397v3) · `Kato2026IterationSuccessor`
+
+**Cited by** —  
+**Indirect inputs** [Change-of-Base](#change-of-base)
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [1](https://hexagonmath.org/pdf/2612.12397v3#page=14) | [Iteration-Information](#iteration-information) · v3 | Proof | [2,13](https://hexagonmath.org/pdf/2612.12397v3#page=2) | Proposition 6 reduces definability to a single word for the second assertion of Corollary 1.2. Theorem 1.1 on freeness does not require this reduction. |
+| [2](https://hexagonmath.org/pdf/2612.12397v3#page=14) | [Abel](#abel) · v2 | Hypothesis | [1–2,13](https://hexagonmath.org/pdf/2612.12397v3#page=1) | The analytic Kneser branches have positive derivatives and the required global range for the definability application. The germ argument has weaker hypotheses. |
+| [3](https://hexagonmath.org/pdf/2612.12397v3#page=14) | [Change-of-Base](#change-of-base) · v2 | Context | [2](https://hexagonmath.org/pdf/2612.12397v3#page=2) | The detection argument refines the propagation of smallness in Theorem 4.1. |
+
+[Back to index](#index)
+
+### Abel-G4-G7
+
+**Recovering multiplication from Abel transitions via invariant sets and difference relations**  
+[2612.13354v1](https://hexagonmath.org/2612.13354v1) · `Kato2026AbelInvariantSets`
+
+**Cited by** —  
+**Indirect inputs** [Abel](#abel)
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [6](https://hexagonmath.org/pdf/2612.13354v1#page=10) | [Abel-G2](#abel-g2) · Unversioned | Context | [3](https://hexagonmath.org/pdf/2612.13354v1#page=3) | The paper compares its invariant-set test with the slow clocks of Theorem 11. |
+| [7](https://hexagonmath.org/pdf/2612.13354v1#page=10) | [Change-of-Base](#change-of-base) · Unversioned | Proof | [1,3](https://hexagonmath.org/pdf/2612.13354v1#page=1) | Theorem 6.6 supplies a nonconstant periodic drift in §1, enabling recovery of the time integers. |
+| [8](https://hexagonmath.org/pdf/2612.13354v1#page=10) | [Abel-G6](#abel-g6) · Unversioned | Context | [3](https://hexagonmath.org/pdf/2612.13354v1#page=3) | The comparison concerns centralizers of rational time dilations and invariance under variable displacement. |
+| [9](https://hexagonmath.org/pdf/2612.13354v1#page=10) | [IterationPairs-C](#iterationpairs-c) · Unversioned | Context | [3](https://hexagonmath.org/pdf/2612.13354v1#page=3) | The paper contrasts observed asymptotic data with recovery of an unknown horizontal coordinate. |
+| [10](https://hexagonmath.org/pdf/2612.13354v1#page=10) | [Abel-G3](#abel-g3) · Unversioned | Proof | [1–8](https://hexagonmath.org/pdf/2612.13354v1#page=1) | Lemma 1 and Theorems 2, 3 and 7 supply the interpreted field, approximate coordinates and time map. Proposition 4 and Corollary 10 connect multiplication and coordinate recovery in Theorems A and 5.1. |
+| [11](https://hexagonmath.org/pdf/2612.13354v1#page=10) | [Abel-G](#abel-g) · Unversioned | Proof | [1,3](https://hexagonmath.org/pdf/2612.13354v1#page=1) | Proposition 1.2 recovers the time integers. Theorem 7.1 supplies multiplication from a dense and codense time set. |
+| [12](https://hexagonmath.org/pdf/2612.13354v1#page=10) | [Relative-Invariants](#relative-invariants) · Unversioned | Context | [3](https://hexagonmath.org/pdf/2612.13354v1#page=3) | Theorem 11 and Corollary 12(ii) concern rigidity of difference relations. Lemma 4.1 of the citing paper constructs a definable correspondence. |
+
+[Back to index](#index)
