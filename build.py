@@ -1,5 +1,6 @@
 """Build the GitHub catalogue and a static GitHub Pages preview."""
 import argparse
+from collections import Counter
 from html import escape
 from pathlib import Path
 import re
@@ -63,10 +64,14 @@ for p in papers:
             or not re.fullmatch("[A-Za-z0-9_-]+", p["key"]) or not isinstance(p["year"], int)):
         raise ValueError(p["key"])
 
+versions = Counter(int(p["hexagon"].split("v")[1]) for p in papers)
+version_counts = " · ".join(f"v{v} ({versions[v]})" for v in sorted(versions))
+
 home = [f"# Mathematics · {name}",
         f"[ORCID {data['orcid']}]({orcid}) · [{contact}](mailto:{contact})",
         f"**{len(papers)} preprints** in **{len(topics)} areas**. Each topic includes a reading guide and links to versioned Hexagon records and PDFs. For source files, open the record and select **Download source**.",
         "[All papers](PAPERS.md) · [BibTeX](references.bib) · [AI use](AI-DISCLOSURE.md) · [Research map](RESEARCH-MAP.md)",
+        f"**Hexagon versions in this catalogue** · {version_counts}",
         "## Browse by topic", "| Topic | Papers |\n| --- | ---: |"]
 index = ["# All preprints", "[Home](README.md) · [BibTeX](references.bib) · [AI disclosures](AI-DISCLOSURE.md)"]
 ai = ["# AI use disclosures", "[Home](README.md) · [All papers](PAPERS.md)",

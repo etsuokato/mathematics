@@ -6,6 +6,8 @@
 
 [All papers](PAPERS.md) · [BibTeX](references.bib) · [AI use](AI-DISCLOSURE.md) · [Research map](RESEARCH-MAP.md)
 
+**Hexagon versions in this catalogue** · v1 (1) · v2 (22) · v3 (2)
+
 ## Browse by topic
 
 | Topic | Papers |

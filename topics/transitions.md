@@ -8,28 +8,28 @@ Read in order to follow the recovery of the unit, criteria for defining multipli
 
 For exponential Abel coordinates with positive derivatives, $C^2$ regularity and unequal exponential parameters, a single parameter-free formula recovers the number one from order, addition and the transition map.
 
-[2612.10405v1](https://hexagonmath.org/2612.10405v1) · [PDF](https://hexagonmath.org/pdf/2612.10405v1) · BibTeX `Kato2026AbelTransitions` · [AI use](../AI-DISCLOSURE.md#kato2026abeltransitions)
+[2612.10405v2](https://hexagonmath.org/2612.10405v2) · [PDF](https://hexagonmath.org/pdf/2612.10405v2) · BibTeX `Kato2026AbelTransitions` · [AI use](../AI-DISCLOSURE.md#kato2026abeltransitions)
 
 ## Beyond the halving scale of exponential Abel transitions
 
 When the limiting drift is nonconstant, the structure defines ordinary multiplication if and only if it defines a function $F$ with $F(t)\to\infty$ and $F(t+1)-F(t)\to 0$ as $t\to\infty$.
 
-[2612.10576v1](https://hexagonmath.org/2612.10576v1) · [PDF](https://hexagonmath.org/pdf/2612.10576v1) · BibTeX `Kato2026BeyondHalvingScale` · [AI use](../AI-DISCLOSURE.md#kato2026beyondhalvingscale)
+[2612.10576v2](https://hexagonmath.org/2612.10576v2) · [PDF](https://hexagonmath.org/pdf/2612.10576v2) · BibTeX `Kato2026BeyondHalvingScale` · [AI use](../AI-DISCLOSURE.md#kato2026beyondhalvingscale)
 
 ## Interpreting the real exponential field and recovering parameters from Abel transitions
 
 For unequal parameters, order, addition and the transition map suffice to interpret the real exponential field. Two limits in that field recover the ordered pair of parameters.
 
-[2612.10843v1](https://hexagonmath.org/2612.10843v1) · [PDF](https://hexagonmath.org/pdf/2612.10843v1) · BibTeX `Kato2026AbelParameterRecovery` · [AI use](../AI-DISCLOSURE.md#kato2026abelparameterrecovery)
+[2612.10843v2](https://hexagonmath.org/2612.10843v2) · [PDF](https://hexagonmath.org/pdf/2612.10843v2) · BibTeX `Kato2026AbelParameterRecovery` · [AI use](../AI-DISCLOSURE.md#kato2026abelparameterrecovery)
 
 ## Definable families of slopes and centralizers of Abel time changes
 
 For unequal exponential Abel transitions with nonconstant limiting drift, ordinary multiplication is definable if and only if a single definable family contains infinitely many distinct rational time changes. When multiplication is undefinable, the positive rational time changes are exactly the definable differentiable germs tending to infinity that commute with a fixed rational dilation of factor greater than one in Abel time.
 
-[2612.12010v1](https://hexagonmath.org/2612.12010v1) · [PDF](https://hexagonmath.org/pdf/2612.12010v1) · BibTeX `Kato2026AbelCentralizers` · [AI use](../AI-DISCLOSURE.md#kato2026abelcentralizers)
+[2612.12010v2](https://hexagonmath.org/2612.12010v2) · [PDF](https://hexagonmath.org/pdf/2612.12010v2) · BibTeX `Kato2026AbelCentralizers` · [AI use](../AI-DISCLOSURE.md#kato2026abelcentralizers)
 
 ## Two exponential maps determine the scale of Abel differences
 
 For two distinct exponential bases above e^(1/e), equality of Abel height differences determines both height scales. A nonconstant self-map of (1, ∞) carrying these relations to those of two target bases above the same threshold must fix both base labels and every point. For bases greater than one, preservation on a common right ray fixes the labels and forces the map to be the identity on a tail.
 
-[2612.12050v1](https://hexagonmath.org/2612.12050v1) · [PDF](https://hexagonmath.org/pdf/2612.12050v1) · BibTeX `Kato2026RelativeInvariants` · [AI use](../AI-DISCLOSURE.md#kato2026relativeinvariants)
+[2612.12050v2](https://hexagonmath.org/2612.12050v2) · [PDF](https://hexagonmath.org/pdf/2612.12050v2) · BibTeX `Kato2026RelativeInvariants` · [AI use](../AI-DISCLOSURE.md#kato2026relativeinvariants)

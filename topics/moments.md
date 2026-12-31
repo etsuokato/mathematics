@@ -14,10 +14,10 @@ For a uniform parameter on $[-1,1]$, the deepest point is unique in every dimens
 
 The minimum number of sites depends on the degree and the number of deletions. Allowing zero weights saves exactly one site.
 
-[2612.10199v1](https://hexagonmath.org/2612.10199v1) · [PDF](https://hexagonmath.org/pdf/2612.10199v1) · BibTeX `Kato2026RobustQuadrature` · [AI use](../AI-DISCLOSURE.md#kato2026robustquadrature)
+[2612.10199v2](https://hexagonmath.org/2612.10199v2) · [PDF](https://hexagonmath.org/pdf/2612.10199v2) · BibTeX `Kato2026RobustQuadrature` · [AI use](../AI-DISCLOSURE.md#kato2026robustquadrature)
 
 ## Deletion robustness on equally spaced moment curves: The cost of prescribing the empirical mean
 
 Theorem 1.1 shows that for degree $m$ and $r$ deletions, an equally spaced grid needs $\Theta(mr)$ sites for an optimal target and $\Theta(m^2r)$ for the original empirical mean.
 
-[2612.10361v1](https://hexagonmath.org/2612.10361v1) · [PDF](https://hexagonmath.org/pdf/2612.10361v1) · BibTeX `Kato2026Grid` · [AI use](../AI-DISCLOSURE.md#kato2026grid)
+[2612.10361v2](https://hexagonmath.org/2612.10361v2) · [PDF](https://hexagonmath.org/pdf/2612.10361v2) · BibTeX `Kato2026Grid` · [AI use](../AI-DISCLOSURE.md#kato2026grid)
