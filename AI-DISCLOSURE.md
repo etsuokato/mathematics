@@ -220,6 +220,15 @@ OpenAI Codex (GPT-6) evaluated the reviews, rechecked proofs and original source
 ChatGPT 6.3 Astra (including work in Codex) developed the interpolation and growth strategy, regular-system and orbit proofs, ordered-group application, logarithmic growth estimate and compatibility criterion. It researched the literature, wrote and revised the manuscript, checked the arguments and prepared the TeX and PDF. Claude Opus 5.6 proposed a separate coordinate for the negative logarithm of the derivative, the fixed-point example, the consecutive-ratio lemma, the iterated growth comparison, the common-expansion question and the use of periodic perturbations. It reviewed the arguments, references and formatting and clarified the scope of prior work. Gemini 3.1 Pro reviewed successive drafts, including the growth and compatibility results and the family of counterexamples. These reviews were performed by AI.
 [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00083v1#page=19)
 
+### Kato2027DefinableAbelTransitions
+
+[Definable sets and multiplication for exponential Abel transitions](https://hexagonmath.org/2701.00111v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT 6.3 Astra (including work in Codex) and Claude Opus 5.6 developed the initial interpolation and orbit strategy. ChatGPT 6.3 Astra wrote and revised the paper, derived the finite analytic factorization and signed shift formula, checked rank, joint definability and citations, expanded proofs on approximation, period groups and growth, clarified Remark 5.5 and prepared the TeX and PDF. Claude Opus 5.6 proposed the conjugacy-jet construction, d-minimality and invariant-set arguments, smooth examples, interdefinability and local o-minimality questions and the joint definability observation in Corollary 5.4. Claude Opus 5.6 and Gemini 3.1 Pro reviewed drafts and checked formatting. Claude Opus 5.6 also checked references to Hexagon 2701.00083 and reviewed the proof of Corollary 5.4, which it had proposed. These reviews and checks were performed by AI.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00111v1#page=14)
+
 ## Information theory and probability
 
 ### Kato2026RelativeEntropy

@@ -81,6 +81,9 @@
 **Finite Abel shifts and the o-minimal two-group question**  
 [2701.00083v1](https://hexagonmath.org/2701.00083v1) · [PDF](https://hexagonmath.org/pdf/2701.00083v1) · BibTeX `Kato2027FiniteAbelShifts`
 
+**Definable sets and multiplication for exponential Abel transitions**  
+[2701.00111v1](https://hexagonmath.org/2701.00111v1) · [PDF](https://hexagonmath.org/pdf/2701.00111v1) · BibTeX `Kato2027DefinableAbelTransitions`
+
 ## [Information theory and probability](topics/information.md)
 
 **Characterizing relative entropy by one fixed three-point moment constraint**  

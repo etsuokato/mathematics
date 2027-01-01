@@ -64,6 +64,7 @@ papers:
     - Abel-G4-G7
     - Abel-G9
     - Abel-G8
+    - Abel-G11
     indirect_inputs: []
   MomentDepth-A:
     key: Kato2026MomentDepth
@@ -123,6 +124,7 @@ papers:
     - Abel-G4-G7
     - Abel-G9
     - Abel-G8
+    - Abel-G11
     indirect_inputs:
     - Abel
   Frequency-F:
@@ -163,6 +165,7 @@ papers:
     - Abel-G4-G7
     - Abel-G9
     - Abel-G8
+    - Abel-G11
     indirect_inputs:
     - Abel
   KL-I1:
@@ -252,21 +255,33 @@ papers:
     title: Sparse interpolation of Abel transitions and the o-minimal two-group question
     cited_by:
     - Abel-G10
+    - Abel-G11
     indirect_inputs:
     - Abel
   Abel-G8:
     key: Kato2026QuasianalyticAbel
     hexagon: 2612.13434v1
     title: Quasianalytic phases and uniform level bounds for translates of Abel transitions
-    cited_by: []
+    cited_by:
+    - Abel-G11
     indirect_inputs:
     - Abel
   Abel-G10:
     key: Kato2027FiniteAbelShifts
     hexagon: 2701.00083v1
     title: Finite Abel shifts and the o-minimal two-group question
-    cited_by: []
+    cited_by:
+    - Abel-G11
     indirect_inputs: []
+  Abel-G11:
+    key: Kato2027DefinableAbelTransitions
+    hexagon: 2701.00111v1
+    title: Definable sets and multiplication for exponential Abel transitions
+    cited_by: []
+    indirect_inputs:
+    - Abel
+    - Abel-G3
+    - Abel-G4-G7
 citations:
 - source: Abel
   target: Exceptional
@@ -922,3 +937,65 @@ citations:
   note: Section 5 answers the question in §5 of the cited paper about exponential boundedness of the standard
     interpolant. It adapts the half-shift argument of Proposition 3.3 and gives the orbit coding and group
     construction of Proposition 3.1 and Corollary 3.4 explicitly in the new setting.
+- source: Abel-G11
+  target: Abel-G
+  role: proof
+  reference: '[7]'
+  cited_id: '2612.10405'
+  pages: 2,11,12
+  passage: https://hexagonmath.org/pdf/2701.00111v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00111v1#page=13
+  note: Proposition 5.2 uses the null-sequence criterion of Theorem 2.1 to recover multiplication for
+    a smooth example. Proposition 5.1 repeats the period argument of Proposition 1.2. Remark 5.3 explains
+    why Theorem 1.1 does not need the criterion.
+- source: Abel-G11
+  target: Abel-G3
+  role: context
+  reference: '[8]'
+  cited_id: '2612.10843'
+  pages: '2'
+  passage: https://hexagonmath.org/pdf/2701.00111v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00111v1#page=13
+  note: Section 1 contrasts interpretation of the real exponential field with defining ordinary multiplication
+    on the time line. Theorem 1.1 answers the latter question for analytic pairs.
+- source: Abel-G11
+  target: Abel-G8
+  role: proof
+  reference: '[9]'
+  cited_id: '2612.13434'
+  pages: 2,3
+  passage: https://hexagonmath.org/pdf/2701.00111v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00111v1#page=13
+  note: Lemma 2.1 and Theorem 1 supply the smooth conjugacy and derivative estimates in §2. The weight
+    bounds for the restricted Denjoy–Carleman class enter the construction of the base structure.
+- source: Abel-G11
+  target: Abel-G9
+  role: proof
+  reference: '[10]'
+  cited_id: '2612.13465'
+  pages: 2,10
+  passage: https://hexagonmath.org/pdf/2701.00111v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00111v1#page=13
+  note: Section 2 uses Lemma 1.1 for the conjugacy estimates (1a)–(1c). The discussion of Proposition
+    2.2 and the invariance criterion explains which earlier conclusions no longer require sparse interpolation.
+- source: Abel-G11
+  target: Abel-G10
+  role: proof
+  reference: '[11]'
+  cited_id: '2701.00083'
+  pages: 2,3,5,7,8,9,12,13
+  passage: https://hexagonmath.org/pdf/2701.00111v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00111v1#page=13
+  note: Fact 2.A uses Lemmas 2.3, 2.5 and 2.6. The proof of Theorem 2.1 adapts §2.3 and Lemmas 2.7–2.8.
+    Section 3 adapts the proof of Theorem 3.1. Section 4 applies the iteration result of Theorem 4.1 via
+    Fact 2.B. Corollary 5.4 and Remark 5.5 compare the smooth and analytic settings.
+- source: Abel-G11
+  target: Change-of-Base
+  role: proof
+  reference: '[19]'
+  cited_id: '2612.08229'
+  pages: 2,11
+  passage: https://hexagonmath.org/pdf/2701.00111v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00111v1#page=14
+  note: Theorem 6.6 supplies the periodic limiting drift on half-lines for Proposition 5.1. Distinct parameters
+    give a nonconstant limit, allowing the period argument to recover the time integers.

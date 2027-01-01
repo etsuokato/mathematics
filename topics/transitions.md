@@ -57,3 +57,9 @@ For Abel coordinates of two distinct exponential maps, the unit profiles and the
 Finite shifts in an analytic Abel coordinate give an exponentially bounded o-minimal expansion of the real exponential field. Equality of coordinate differences defines a continuous ordered group on the line with no definable isomorphism to addition. This answers the two-group question of Miller and Starchenko negatively. For each fixed parameter, continuum many such expansions are pairwise incompatible with a common o-minimal expansion.
 
 [2701.00083v1](https://hexagonmath.org/2701.00083v1) · [PDF](https://hexagonmath.org/pdf/2701.00083v1) · BibTeX `Kato2027FiniteAbelShifts` · [AI use](../AI-DISCLOSURE.md#kato2027finiteabelshifts)
+
+## Definable sets and multiplication for exponential Abel transitions
+
+For two distinct exponential maps with increasing analytic Abel coordinates, the ordered additive real group with the coordinate transition remains d-minimal even after adding all restricted analytic functions and all relations on the integers. It cannot define ordinary multiplication on the time line. With one coordinate merely smooth, a transition can define multiplication.
+
+[2701.00111v1](https://hexagonmath.org/2701.00111v1) · [PDF](https://hexagonmath.org/pdf/2701.00111v1) · BibTeX `Kato2027DefinableAbelTransitions` · [AI use](../AI-DISCLOSURE.md#kato2027definableabeltransitions)
