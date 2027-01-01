@@ -78,6 +78,9 @@
 **Quasianalytic phases and uniform level bounds for translates of Abel transitions**  
 [2612.13434v1](https://hexagonmath.org/2612.13434v1) · [PDF](https://hexagonmath.org/pdf/2612.13434v1) · BibTeX `Kato2026QuasianalyticAbel`
 
+**Finite Abel shifts and the o-minimal two-group question**  
+[2701.00083v1](https://hexagonmath.org/2701.00083v1) · [PDF](https://hexagonmath.org/pdf/2701.00083v1) · BibTeX `Kato2027FiniteAbelShifts`
+
 ## [Information theory and probability](topics/information.md)
 
 **Characterizing relative entropy by one fixed three-point moment constraint**  

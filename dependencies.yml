@@ -250,7 +250,8 @@ papers:
     key: Kato2026SparseAbel
     hexagon: 2612.13465v1
     title: Sparse interpolation of Abel transitions and the o-minimal two-group question
-    cited_by: []
+    cited_by:
+    - Abel-G10
     indirect_inputs:
     - Abel
   Abel-G8:
@@ -260,6 +261,12 @@ papers:
     cited_by: []
     indirect_inputs:
     - Abel
+  Abel-G10:
+    key: Kato2027FiniteAbelShifts
+    hexagon: 2701.00083v1
+    title: Finite Abel shifts and the o-minimal two-group question
+    cited_by: []
+    indirect_inputs: []
 citations:
 - source: Abel
   target: Exceptional
@@ -904,3 +911,14 @@ citations:
   note: Lemma 1 and Theorems 2, 3 and 7 supply the numerical exponential field, the coordinate Y and the
     ordered parameters. Proposition 4 transfers integer definability. The derivative estimates in §2 of
     the cited paper control orbit gaps and the growth of Y.
+- source: Abel-G10
+  target: Abel-G9
+  role: rederived
+  reference: '[8]'
+  cited_id: '2612.13465'
+  pages: 2,14,15
+  passage: https://hexagonmath.org/pdf/2701.00083v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00083v1#page=19
+  note: Section 5 answers the question in §5 of the cited paper about exponential boundedness of the standard
+    interpolant. It adapts the half-shift argument of Proposition 3.3 and gives the orbit coding and group
+    construction of Proposition 3.1 and Corollary 3.4 explicitly in the new setting.

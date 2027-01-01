@@ -636,3 +636,19 @@ papers:
     also prepared the LaTeX source and checked the typeset document.
 
     [AI disclosure in the PDF](https://hexagonmath.org/pdf/2612.13434v1#page=16)
+- key: Kato2027FiniteAbelShifts
+  hexagon: 2701.00083v1
+  year: 2027
+  topic: transitions
+  title: Finite Abel shifts and the o-minimal two-group question
+  summary: Finite shifts in an analytic Abel coordinate give an exponentially bounded o-minimal expansion
+    of the real exponential field. Equality of coordinate differences defines a continuous ordered group
+    on the line with no definable isomorphism to addition. This answers the two-group question of Miller
+    and Starchenko negatively. For each fixed parameter, continuum many such expansions are pairwise
+    incompatible with a common o-minimal expansion.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: >-
+    ChatGPT 6.3 Astra (including work in Codex) developed the interpolation and growth strategy, regular-system and orbit proofs, ordered-group application, logarithmic growth estimate and compatibility criterion. It researched the literature, wrote and revised the manuscript, checked the arguments and prepared the TeX and PDF. Claude Opus 5.6 proposed a separate coordinate for the negative logarithm of the derivative, the fixed-point example, the consecutive-ratio lemma, the iterated growth comparison, the common-expansion question and the use of periodic perturbations. It reviewed the arguments, references and formatting and clarified the scope of prior work. Gemini 3.1 Pro reviewed successive drafts, including the growth and compatibility results and the family of counterexamples. These reviews were performed by AI.
+
+    [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00083v1#page=19)

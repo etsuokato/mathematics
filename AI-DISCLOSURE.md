@@ -211,6 +211,15 @@ Claude Opus 5.6 and Gemini 3.1 Pro provided AI reviews of earlier versions of th
 OpenAI Codex (GPT-6) evaluated the reviews, rechecked proofs and original sources, and revised the manuscript. This work included checking the relative error for the residual derivative, deriving the affine comparison with the base-change limit and updating the references. Codex also prepared the LaTeX source and checked the typeset document.
 [AI disclosure in the PDF](https://hexagonmath.org/pdf/2612.13434v1#page=16)
 
+### Kato2027FiniteAbelShifts
+
+[Finite Abel shifts and the o-minimal two-group question](https://hexagonmath.org/2701.00083v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT 6.3 Astra (including work in Codex) developed the interpolation and growth strategy, regular-system and orbit proofs, ordered-group application, logarithmic growth estimate and compatibility criterion. It researched the literature, wrote and revised the manuscript, checked the arguments and prepared the TeX and PDF. Claude Opus 5.6 proposed a separate coordinate for the negative logarithm of the derivative, the fixed-point example, the consecutive-ratio lemma, the iterated growth comparison, the common-expansion question and the use of periodic perturbations. It reviewed the arguments, references and formatting and clarified the scope of prior work. Gemini 3.1 Pro reviewed successive drafts, including the growth and compatibility results and the family of counterexamples. These reviews were performed by AI.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00083v1#page=19)
+
 ## Information theory and probability
 
 ### Kato2026RelativeEntropy

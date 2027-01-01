@@ -51,3 +51,9 @@ Two conditional criteria use sparse interpolation to rule out definability of mu
 For Abel coordinates of two distinct exponential maps, the unit profiles and their periodic limit share a quasianalytic derivative bound. For each fixed number of distinct nonnegative shifts, nontrivial linear combinations of translates of the displacement have uniformly bounded level counts on late unit intervals, even when shifts coalesce. A width criterion characterizes definability of multiplication on the time line.
 
 [2612.13434v1](https://hexagonmath.org/2612.13434v1) · [PDF](https://hexagonmath.org/pdf/2612.13434v1) · BibTeX `Kato2026QuasianalyticAbel` · [AI use](../AI-DISCLOSURE.md#kato2026quasianalyticabel)
+
+## Finite Abel shifts and the o-minimal two-group question
+
+Finite shifts in an analytic Abel coordinate give an exponentially bounded o-minimal expansion of the real exponential field. Equality of coordinate differences defines a continuous ordered group on the line with no definable isomorphism to addition. This answers the two-group question of Miller and Starchenko negatively. For each fixed parameter, continuum many such expansions are pairwise incompatible with a common o-minimal expansion.
+
+[2701.00083v1](https://hexagonmath.org/2701.00083v1) · [PDF](https://hexagonmath.org/pdf/2701.00083v1) · BibTeX `Kato2027FiniteAbelShifts` · [AI use](../AI-DISCLOSURE.md#kato2027finiteabelshifts)

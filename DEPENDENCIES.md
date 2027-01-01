@@ -2,7 +2,7 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**28 papers · 66 citation pairs · 1 January 2027**
+**29 papers · 67 citation pairs · 1 January 2027**
 
 To find the results a paper uses, start with its **Proof** and **Hypothesis** columns. Follow the paper name for the cited results and links to the relevant PDF pages. The reverse index under each paper lists all papers that cite it.
 
@@ -14,7 +14,7 @@ Each row in the index starts with the citing paper. Each pair has one primary ro
 |---|---:|---|
 | Proof | 29 | A proof or derivation uses a cited result. |
 | Hypothesis | 4 | A cited result verifies a hypothesis for a particular case. |
-| Rederived | 7 | The paper also derives the result or the part it needs. |
+| Rederived | 8 | The paper also derives the result or the part it needs. |
 | Application | 5 | An example, interpretation or follow-up observation uses or illustrates the result. |
 | Context | 21 | The citation identifies background, a comparison, notation or a method. |
 
@@ -54,6 +54,7 @@ The 29 proof links and 4 hypothesis links form an acyclic graph. For example, [A
 | [Abel-G4-G7](#abel-g4-g7) | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G](#abel-g) | — | 7 |
 | [Abel-G9](#abel-g9) | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G](#abel-g), [Abel-G4-G7](#abel-g4-g7) | — | 4 |
 | [Abel-G8](#abel-g8) | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | — | 3 |
+| [Abel-G10](#abel-g10) | — | — | 1 |
 
 ## Evidence by paper
 
@@ -460,7 +461,7 @@ This paper cites no other paper in this collection.
 **Sparse interpolation of Abel transitions and the o-minimal two-group question**  
 [2612.13465v1](https://hexagonmath.org/2612.13465v1) · `Kato2026SparseAbel`
 
-**Cited by** —  
+**Cited by** [Abel-G10](#abel-g10)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -485,5 +486,19 @@ This paper cites no other paper in this collection.
 | [5](https://hexagonmath.org/pdf/2612.13434v1#page=15) | [Change-of-Base](#change-of-base) · Unversioned | Proof | [2,4,6](https://hexagonmath.org/pdf/2612.13434v1#page=2) | Theorem 6.6 gives the periodic limit and shows it is nowhere real analytic for distinct parameters. Nonconstancy is used with quasianalyticity to bound the orders of vanishing in §2. |
 | [6](https://hexagonmath.org/pdf/2612.13434v1#page=16) | [Abel-G](#abel-g) · Unversioned | Proof | [2,3,7](https://hexagonmath.org/pdf/2612.13434v1#page=2) | Proposition 1.2 defines the time integers. Lemma 4.2 gives smooth convergence, and its proof supplies derivative estimates used in §3.1. Section 2 proves quantitative bounds separately. |
 | [7](https://hexagonmath.org/pdf/2612.13434v1#page=16) | [Abel-G3](#abel-g3) · Unversioned | Proof | [1,2,3,6,12,13](https://hexagonmath.org/pdf/2612.13434v1#page=1) | Lemma 1 and Theorems 2, 3 and 7 supply the numerical exponential field, the coordinate Y and the ordered parameters. Proposition 4 transfers integer definability. The derivative estimates in §2 of the cited paper control orbit gaps and the growth of Y. |
+
+[Back to index](#index)
+
+### Abel-G10
+
+**Finite Abel shifts and the o-minimal two-group question**  
+[2701.00083v1](https://hexagonmath.org/2701.00083v1) · `Kato2027FiniteAbelShifts`
+
+**Cited by** —  
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [8](https://hexagonmath.org/pdf/2701.00083v1#page=19) | [Abel-G9](#abel-g9) · Unversioned | Rederived | [2,14,15](https://hexagonmath.org/pdf/2701.00083v1#page=2) | Section 5 answers the question in §5 of the cited paper about exponential boundedness of the standard interpolant. It adapts the half-shift argument of Proposition 3.3 and gives the orbit coding and group construction of Proposition 3.1 and Corollary 3.4 explicitly in the new setting. |
 
 [Back to index](#index)
