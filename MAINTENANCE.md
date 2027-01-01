@@ -1,12 +1,22 @@
 # Maintaining the catalogue
 
-[Home](README.md) · [Source data](papers.yml)
+[Home](README.md) · [Catalogue data](papers.yml) · [Citation and dependency map](DEPENDENCIES.md)
 
-Edit papers.yml for all bibliographic updates. It uses UTF-8 and a shared BibTeX author, contact and ORCID. Topic order and paper order within each topic follow the YAML. Each paper has one primary topic. Use RESEARCH-MAP.md for editorial connections between topics.
+Hexagon is the publication record. This repository helps readers find, compare and cite the published papers.
 
-1. Copy a paper entry and set a unique stable BibTeX key, full versioned Hexagon ID, year, title, topic slug, summary and AI disclosures. Use an optional note for the manuscript version. Copy the labels from the actual record and describe AI work without adding human contribution narratives.
-2. For a revision, retain the citation key and replace the versioned ID. Review any links embedded in the AI text, the year, statement of results and version note.
-3. Run the following commands from the repository root with Python 3.10 or newer.
+## Check the Hexagon release
+
+For each new paper or revision, open the public record and PDF. Check the title, author, year, version, abstract, licence and AI disclosures. Expand all references and compare their number, order, bibliographic details and version labels with the PDF. Follow the links and compare any downloadable supplementary files with the submitted copies. For a batch of revisions, verify every release before updating the catalogue together.
+
+## Update the catalogue
+
+Edit [papers.yml](papers.yml) in UTF-8. It supplies the shared author, public research contact and ORCID. Its ordering determines the order of topics and papers. Use [RESEARCH-MAP.md](RESEARCH-MAP.md) for connections between topics.
+
+1. Assign each new paper a unique, stable BibTeX key and one primary topic. Keep the key on revision. Record the latest public Hexagon ID including its version suffix, the publication year, title and a concise summary of the results and their scope.
+2. Match the text-origin and human-understanding labels to the public record. Name the AI models, their versions and their actual tasks. Identify AI review and verification explicitly. Omit narratives about human contributions. Check the disclosure against the PDF and update any page links.
+3. Keep internal manuscript numbers and draft labels out of all public files, including BibTeX notes and AI summaries. Retain public Hexagon versions, version-specific citations and AI model versions.
+
+Run the following commands from the repository root with Python 3.10 or newer.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -14,7 +24,26 @@ python build.py
 python build.py --check
 ```
 
-Review the diff and commit the YAML and regenerated files together. The generator writes README.md, PAPERS.md, AI-DISCLOSURE.md, references.bib, the topic pages and docs/index.html. Remove obsolete topic files manually if a slug changes. The check compares local output with the YAML and template. Verify external links and claims separately.
+The generator writes `README.md`, `PAPERS.md`, `AI-DISCLOSURE.md`, `references.bib`, the topic pages and `docs/index.html`. Remove obsolete topic files if a slug changes. The check compares these outputs with the YAML and template. Verify external links and claims separately.
+
+## Update citations and proof dependencies
+
+For every release, regenerate [dependencies.yml](dependencies.yml) and [DEPENDENCIES.md](DEPENDENCIES.md) separately from the catalogue build. Both files belong in the repository root.
+
+1. Update the private citation records first. Record the version actually checked. Preserve the citing paper’s reference as printed, including whether it specifies a version. An unversioned citation stays unversioned even when the catalogue links to the latest release.
+2. Classify each citation pair as proof, hypothesis, rederived, application or context. Only proof and hypothesis links enter the dependency graph. Recompute reverse citations and direct and indirect dependencies when links change.
+3. Export only public fields for published papers, in English. Keep the private source outside the repository. Exclude unpublished work, revision plans, internal review lists and submission or verification status.
+4. Match titles, Hexagon IDs, current versions and BibTeX keys to `papers.yml`. Check that both exports agree on roles, results used, reference labels and links to the relevant PDF passages and bibliography. Correct discrepancies in the source and regenerate both files.
+
+## Check before and after publishing
+
+Before pushing, review the commit message, diff, public files and any PDF metadata for personal email addresses, local paths and private working information. Use only the public research address for contact. Verify that both the commit author and committer use GitHub noreply addresses. Commit the catalogue data, generated pages, bibliography and both dependency files together when they change.
+
+After pushing, check the public GitHub pages.
+
+- Follow the Hexagon and PDF links. Compare the version, citation details and AI disclosures with the published paper.
+- Compare paper and citation counts, classifications, reverse citations and direct and indirect dependencies with the public subset of the source records. Check the rendered tables, heading links and PDF page targets.
+- Recheck both email addresses on the published commit. Record the verification results privately.
 
 ## Pages preview
 
