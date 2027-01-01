@@ -133,7 +133,8 @@ papers:
     key: Kato2026Frequency
     hexagon: 2612.10553v2
     title: The cost of short windows in frequency recovery with a polynomial trend
-    cited_by: []
+    cited_by:
+    - Frequency-Erasures
     indirect_inputs: []
   Abel-G2:
     key: Kato2026BeyondHalvingScale
@@ -310,6 +311,12 @@ papers:
     key: Kato2027IterationRadicals
     hexagon: 2701.00783v1
     title: Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures
+    cited_by: []
+    indirect_inputs: []
+  Frequency-Erasures:
+    key: Kato2027FrequencyErasures
+    hexagon: 2701.00909v1
+    title: Frequency identification after arbitrary erasures in a polynomial trend
     cited_by: []
     indirect_inputs: []
 citations:
@@ -1131,3 +1138,13 @@ citations:
   note: Theorem 2.2 uses Proposition 7.1 for the equivalence of rational realizability and finite generation of
     the iterate field. Section 1 recalls Theorem 2.1 on minimal semialgebraic dimension. Section 2 also cites Section
     7 on scalar recurrences.
+- source: Frequency-Erasures
+  target: Frequency-F
+  role: rederived
+  reference: '[7]'
+  cited_id: '2612.10553'
+  pages: 2,3
+  passage: https://hexagonmath.org/pdf/2701.00909v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00909v1#page=11
+  note: Section 1.1 cites the complete-window threshold. Lemma 2.1 independently proves that m + 5 consecutive samples
+    are necessary and sufficient without erasures.

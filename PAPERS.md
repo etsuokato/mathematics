@@ -52,6 +52,9 @@
 **The cost of short windows in frequency recovery with a polynomial trend**  
 [2612.10553v2](https://hexagonmath.org/2612.10553v2) · [PDF](https://hexagonmath.org/pdf/2612.10553v2) · BibTeX `Kato2026Frequency`
 
+**Frequency identification after arbitrary erasures in a polynomial trend**  
+[2701.00909v1](https://hexagonmath.org/2701.00909v1) · [PDF](https://hexagonmath.org/pdf/2701.00909v1) · BibTeX `Kato2027FrequencyErasures`
+
 ## [Abel transitions and parameter recovery](topics/transitions.md)
 
 **Scales of exponential Abel transitions: Uniform recovery of the unit and criteria for multiplication**  

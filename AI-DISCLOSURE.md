@@ -128,6 +128,16 @@ OpenAI ChatGPT (GPT-6.3 Astra) developed the arguments and drafted the manuscrip
 
 [AI disclosure in the PDF](https://hexagonmath.org/pdf/2612.10553v2#page=13)
 
+### Kato2027FrequencyErasures
+
+[Frequency identification after arbitrary erasures in a polynomial trend](https://hexagonmath.org/2701.00909v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+OpenAI ChatGPT (GPT-6.3 Astra), including Codex, assisted with mathematical investigation, literature searches, proof development and checking, symbolic computation, drafting, revision, and preparation and checking of the LaTeX source and PDF. ChatGPT developed the inner-coefficient argument and the general one-erasure construction, checked the proposed extensions and implemented the exact verification in Python 3.12 with SymPy 1.14, including gap enumeration and elimination after factoring out known roots. In reviewing an earlier survey, Anthropic Claude Opus 5.6 suggested the period-five example, the empty-window count, a linear sufficient condition and a numerical quartic example. Its reviews of this paper proposed the parity refinement, the antisymmetric construction, the minor-ideal test, the initial finite cases in Section 6, the third-derivative argument, linear elimination, the extensions through degrees six and seven, the constraint count and the comparison with reference [1]. It also identified clarifications concerning parallel execution and the rank question. Google Gemini 3.1 Pro reviewed both the survey and this paper.
+
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00909v1#page=10)
+
 ## Abel transitions and parameter recovery
 
 ### Kato2026AbelTransitions
