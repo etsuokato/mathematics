@@ -31,6 +31,9 @@ topics:
       of reference suffice to identify relative entropy. The second asks when further tilts have
       a vanishing effect on fitted log odds under a fixed mean constraint. The Bayesian paper in the tetration section gives
       another characterization via consistency.
+  realizations:
+    name: Realizations of analytic orbits
+    guide: How many state coordinates are needed to reproduce a convergent orbit? Compare semialgebraic and rational updates and see how the coefficient field affects the answer.
 papers:
 - key: Kato2026Abel
   hexagon: 2612.06091v2
@@ -683,3 +686,18 @@ papers:
     ChatGPT (GPT-6.3 Astra), including the use of Codex, was used to develop and verify mathematical arguments, draft and revise the manuscript, investigate prior work, and prepare and check the LaTeX source and PDF. Codex was used for proof revisions, reference checks and typesetting. Claude Opus 5.6 provided AI reviews and proposed the normal form and the commutation argument leading to exact composition. Gemini 3.1 Pro provided AI reviews and contributed cancellation calculations and separation results. The AI assistance section of the paper details the contributions.
 
     [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00227v1#page=48)
+- key: Kato2027IterationDimension
+  hexagon: 2701.00740v1
+  year: 2027
+  topic: realizations
+  title: Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits
+  summary: For a convergent analytic orbit, the minimum number of real semialgebraic state coordinates
+    equals the transcendence degree of the iterate field. A rational realization exists exactly when
+    this degree is finite and the limit degree is one. In that case one coordinate suffices in
+    transcendence degree one, and the sharp general bound in higher degrees is one more than the degree.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: >-
+    ChatGPT (GPT-6.3 Astra), including the use of Codex, was used throughout the initial research, proof development and verification, literature review, drafting and revision of this manuscript. Codex was also used to prepare and check the LaTeX source and PDF. ChatGPT's contributions include the eigenform argument in Section 8.1 and the real-period density argument in Section 8.2. Claude Opus 5.6 reviewed successive drafts and checked the typesetting. It proposed the rational realization criterion and the main argument of Proposition 7.1, the sharpness statement and elliptic example in Theorem 8.1, the extension of the curve case to subfields, the criteria in Lemma 8.2, and the application of the analytic subgroup theorem in Corollary 8.3. It also suggested the comparison of coefficient fields and the clarification about initialization in Section 8. Gemini 3.1 Pro reviewed the initial manuscript and subsequent revisions, including the proofs in Sections 7 and 8.
+
+    [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00740v1#page=12)

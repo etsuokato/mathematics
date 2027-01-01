@@ -106,3 +106,8 @@
 
 **From a three-action calibration to reward recovery in regularized control**  
 [2612.11320v2](https://hexagonmath.org/2612.11320v2) · [PDF](https://hexagonmath.org/pdf/2612.11320v2) · BibTeX `Kato2026RewardRecovery`
+
+## [Realizations of analytic orbits](topics/realizations.md)
+
+**Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits**  
+[2701.00740v1](https://hexagonmath.org/2701.00740v1) · [PDF](https://hexagonmath.org/pdf/2701.00740v1) · BibTeX `Kato2027IterationDimension`

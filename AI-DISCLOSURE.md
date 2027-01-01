@@ -289,3 +289,14 @@ OpenAI ChatGPT (GPT-6.3 Astra) developed the initial arguments, drafted and revi
 **Primarily AI-generated text** · **Human understanding: no parts**
 
 OpenAI ChatGPT (GPT-6.3 Astra) developed the arguments, drafted and revised the manuscript, and performed numerical and symbolic checks. Google Gemini 3.1 Pro and Anthropic Claude Opus 5.6 reviewed five successive drafts. Claude Opus 5.6 also proposed the bonus measurement, the action-independent kernel criterion, the two-discount construction, the cycle conditioning calculation and the local recurrent obstruction. The second review by Claude Opus 5.6 suggested the finite-size comparison, the dense-test argument, the two-discount formula and the differentiability argument at 1. ChatGPT extended the latter argument to the full convex classification in Proposition 6. In the third review Claude Opus 5.6 identified the one-sided sufficiency of negative-mean references in that proof. The fourth review by Claude Opus 5.6 suggested the connections to one-sided tests and nonzero contrasts in Sections 2.2 and 2.3.
+
+## Realizations of analytic orbits
+
+### Kato2027IterationDimension
+
+[Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits](https://hexagonmath.org/2701.00740v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT (GPT-6.3 Astra), including the use of Codex, was used throughout the initial research, proof development and verification, literature review, drafting and revision of this manuscript. Codex was also used to prepare and check the LaTeX source and PDF. ChatGPT's contributions include the eigenform argument in Section 8.1 and the real-period density argument in Section 8.2. Claude Opus 5.6 reviewed successive drafts and checked the typesetting. It proposed the rational realization criterion and the main argument of Proposition 7.1, the sharpness statement and elliptic example in Theorem 8.1, the extension of the curve case to subfields, the criteria in Lemma 8.2, and the application of the analytic subgroup theorem in Corollary 8.3. It also suggested the comparison of coefficient fields and the clarification about initialization in Section 8. Gemini 3.1 Pro reviewed the initial manuscript and subsequent revisions, including the proofs in Sections 7 and 8.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00740v1#page=12)

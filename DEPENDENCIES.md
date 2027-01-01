@@ -2,7 +2,7 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**31 papers · 82 citation pairs · 1 January 2027**
+**32 papers · 82 citation pairs · 2 January 2027**
 
 To find the results a paper uses, start with its **Proof** and **Hypothesis** columns. Follow the paper name for the cited results and links to the relevant PDF pages. The reverse index under each paper lists all papers that cite it.
 
@@ -57,6 +57,7 @@ The 42 proof links and 4 hypothesis links form an acyclic graph. For example, [A
 | [Abel-G10](#abel-g10) | — | — | 1 |
 | [Abel-G11](#abel-g11) | [Abel-G](#abel-g), [Abel-G8](#abel-g8), [Abel-G9](#abel-g9), [Abel-G10](#abel-g10), [Change-of-Base](#change-of-base) | — | 6 |
 | [Abel-G5](#abel-g5) | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G8](#abel-g8), [Abel-G9](#abel-g9), [Abel-G10](#abel-g10), [Abel-G11](#abel-g11) | — | 9 |
+| [Iteration-Dimension](#iteration-dimension) | — | — | 0 |
 
 ## Evidence by paper
 
@@ -543,5 +544,19 @@ This paper cites no other paper in this collection.
 | [17](https://hexagonmath.org/pdf/2701.00227v1#page=47) | [Abel-G9](#abel-g9) · Unversioned | Proof | [7,30,31,32,33](https://hexagonmath.org/pdf/2701.00227v1#page=7) | Appendix A uses Lemma 1.1 to control the nonzero conjugacy error and its decay. Appendix B follows the construction in Propositions 2.6 and 2.7. |
 | [18](https://hexagonmath.org/pdf/2701.00227v1#page=47) | [Abel-G10](#abel-g10) · Unversioned | Proof | [2,21,23,24,32](https://hexagonmath.org/pdf/2701.00227v1#page=2) | Theorem 3.1 and Corollary 3.2 control finite shifts and speeds in Section 9. Theorem 4.1 gives the discrete orbit bounds in Section 10. |
 | [19](https://hexagonmath.org/pdf/2701.00227v1#page=47) | [Abel-G11](#abel-g11) · Unversioned | Proof | [2,7,24,27,28,29,30,32,45,46](https://hexagonmath.org/pdf/2701.00227v1#page=2) | Theorem 1.1 supplies d-minimality in Section 12 for Corollary 12.1 and the uniform lower bound in Theorem 12.2. Proposition 5.2 provides a comparison with the smooth example. |
+
+[Back to index](#index)
+
+### Iteration-Dimension
+
+**Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits**
+
+[2701.00740v1](https://hexagonmath.org/2701.00740v1) · `Kato2027IterationDimension`
+
+**Cited by** —
+
+**Indirect inputs** —
+
+This paper cites no other paper in this collection.
 
 [Back to index](#index)

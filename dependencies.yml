@@ -1,5 +1,5 @@
 schema_version: 1
-as_of: '2027-01-01'
+as_of: '2027-01-02'
 direction: Citing paper to cited paper
 roles:
   proof: A proof or derivation uses a cited result.
@@ -299,6 +299,12 @@ papers:
     indirect_inputs:
     - Abel
     - Abel-G4-G7
+  Iteration-Dimension:
+    key: Kato2027IterationDimension
+    hexagon: 2701.00740v1
+    title: Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits
+    cited_by: []
+    indirect_inputs: []
 citations:
 - source: Abel
   target: Exceptional
