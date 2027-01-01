@@ -303,6 +303,13 @@ papers:
     key: Kato2027IterationDimension
     hexagon: 2701.00740v1
     title: Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits
+    cited_by:
+    - Iteration-Radicals
+    indirect_inputs: []
+  Iteration-Radicals:
+    key: Kato2027IterationRadicals
+    hexagon: 2701.00783v1
+    title: Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures
     cited_by: []
     indirect_inputs: []
 citations:
@@ -1113,3 +1120,14 @@ citations:
   bibliography: https://hexagonmath.org/pdf/2701.00227v1#page=47
   note: Theorem 1.1 supplies d-minimality in Section 12 for Corollary 12.1 and the uniform lower bound
     in Theorem 12.2. Proposition 5.2 provides a comparison with the smooth example.
+- source: Iteration-Radicals
+  target: Iteration-Dimension
+  role: proof
+  reference: '[1]'
+  cited_id: '2701.00740'
+  pages: '2'
+  passage: https://hexagonmath.org/pdf/2701.00783v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00783v1#page=16
+  note: Theorem 2.2 uses Proposition 7.1 for the equivalence of rational realizability and finite generation of
+    the iterate field. Section 1 recalls Theorem 2.1 on minimal semialgebraic dimension. Section 2 also cites Section
+    7 on scalar recurrences.

@@ -111,3 +111,6 @@
 
 **Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits**  
 [2701.00740v1](https://hexagonmath.org/2701.00740v1) · [PDF](https://hexagonmath.org/pdf/2701.00740v1) · BibTeX `Kato2027IterationDimension`
+
+**Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures**  
+[2701.00783v1](https://hexagonmath.org/2701.00783v1) · [PDF](https://hexagonmath.org/pdf/2701.00783v1) · BibTeX `Kato2027IterationRadicals`

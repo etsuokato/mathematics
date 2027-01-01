@@ -2,7 +2,7 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**32 papers · 82 citation pairs · 2 January 2027**
+**33 papers · 83 citation pairs · 2 January 2027**
 
 To find the results a paper uses, start with its **Proof** and **Hypothesis** columns. Follow the paper name for the cited results and links to the relevant PDF pages. The reverse index under each paper lists all papers that cite it.
 
@@ -12,13 +12,13 @@ Each row in the index starts with the citing paper. Each pair has one primary ro
 
 | Role | Pairs | Meaning |
 |---|---:|---|
-| Proof | 42 | A proof or derivation uses a cited result. |
+| Proof | 43 | A proof or derivation uses a cited result. |
 | Hypothesis | 4 | A cited result verifies a hypothesis for a particular case. |
 | Rederived | 8 | The paper also derives the result or the part it needs. |
 | Application | 6 | An example, interpretation or follow-up observation uses or illustrates the result. |
 | Context | 22 | The citation identifies background, a comparison, notation or a method. |
 
-The 42 proof links and 4 hypothesis links form an acyclic graph. For example, [Abel](#abel), [Exceptional](#exceptional) and [Bayesian](#bayesian) cite one another. Exceptional and Bayesian both use results from Abel. Exceptional gives a probabilistic interpretation after proving Theorem 5, and Bayesian cites that theorem in a closing observation about Lie algebras.
+The 43 proof links and 4 hypothesis links form an acyclic graph. For example, [Abel](#abel), [Exceptional](#exceptional) and [Bayesian](#bayesian) cite one another. Exceptional and Bayesian both use results from Abel. Exceptional gives a probabilistic interpretation after proving Theorem 5, and Bayesian cites that theorem in a closing observation about Lie algebras.
 
 **Indirect inputs** are papers reachable through two or more proof or hypothesis links, excluding direct inputs. A path alone does not establish that the same theorem is needed at every step.
 
@@ -58,6 +58,7 @@ The 42 proof links and 4 hypothesis links form an acyclic graph. For example, [A
 | [Abel-G11](#abel-g11) | [Abel-G](#abel-g), [Abel-G8](#abel-g8), [Abel-G9](#abel-g9), [Abel-G10](#abel-g10), [Change-of-Base](#change-of-base) | — | 6 |
 | [Abel-G5](#abel-g5) | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G8](#abel-g8), [Abel-G9](#abel-g9), [Abel-G10](#abel-g10), [Abel-G11](#abel-g11) | — | 9 |
 | [Iteration-Dimension](#iteration-dimension) | — | — | 0 |
+| [Iteration-Radicals](#iteration-radicals) | [Iteration-Dimension](#iteration-dimension) | — | 1 |
 
 ## Evidence by paper
 
@@ -553,10 +554,26 @@ This paper cites no other paper in this collection.
 
 [2701.00740v1](https://hexagonmath.org/2701.00740v1) · `Kato2027IterationDimension`
 
-**Cited by** —
+**Cited by** [Iteration-Radicals](#iteration-radicals)
 
 **Indirect inputs** —
 
 This paper cites no other paper in this collection.
+
+[Back to index](#index)
+
+### Iteration-Radicals
+
+**Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures**
+
+[2701.00783v1](https://hexagonmath.org/2701.00783v1) · `Kato2027IterationRadicals`
+
+**Cited by** —
+
+**Indirect inputs** —
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [1](https://hexagonmath.org/pdf/2701.00783v1#page=16) | [Iteration-Dimension](#iteration-dimension) · Unversioned | Proof | [2](https://hexagonmath.org/pdf/2701.00783v1#page=2) | Theorem 2.2 uses Proposition 7.1 for the equivalence of rational realizability and finite generation of the iterate field. Section 1 recalls Theorem 2.1 on minimal semialgebraic dimension. Section 2 also cites Section 7 on scalar recurrences. |
 
 [Back to index](#index)

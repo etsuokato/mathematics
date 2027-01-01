@@ -2,10 +2,16 @@
 
 [Home](../README.md) · [Research map](../RESEARCH-MAP.md) · [BibTeX](../references.bib)
 
-How many state coordinates are needed to reproduce a convergent orbit? Compare semialgebraic and rational updates and see how the coefficient field affects the answer.
+How many state coordinates are needed to reproduce a convergent orbit? Compare semialgebraic and rational updates and see how the coefficient field affects the answer. Then ask which orbits can be reproduced using square roots or more general radicals.
 
 ## Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits
 
 For a convergent analytic orbit, the minimum number of real semialgebraic state coordinates equals the transcendence degree of the iterate field. A rational realization exists exactly when this degree is finite and the limit degree is one. In that case one coordinate suffices in transcendence degree one, and the sharp general bound in higher degrees is one more than the degree.
 
 [2701.00740v1](https://hexagonmath.org/2701.00740v1) · [PDF](https://hexagonmath.org/pdf/2701.00740v1) · BibTeX `Kato2027IterationDimension` · [AI use](../AI-DISCLOSURE.md#kato2027iterationdimension)
+
+## Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures
+
+Which radical operations suffice to reproduce a convergent analytic orbit with algebraic initial data? Successive Galois groups of normal closures characterize realizations by square roots and by complex radicals of prescribed prime degrees. For real radicals, a separate criterion uses a shift by one period in a field of real Puiseux germs. Examples separate six classes of operations.
+
+[2701.00783v1](https://hexagonmath.org/2701.00783v1) · [PDF](https://hexagonmath.org/pdf/2701.00783v1) · BibTeX `Kato2027IterationRadicals` · [AI use](../AI-DISCLOSURE.md#kato2027iterationradicals)

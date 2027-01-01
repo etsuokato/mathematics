@@ -300,3 +300,12 @@ OpenAI ChatGPT (GPT-6.3 Astra) developed the arguments, drafted and revised the 
 
 ChatGPT (GPT-6.3 Astra), including the use of Codex, was used throughout the initial research, proof development and verification, literature review, drafting and revision of this manuscript. Codex was also used to prepare and check the LaTeX source and PDF. ChatGPT's contributions include the eigenform argument in Section 8.1 and the real-period density argument in Section 8.2. Claude Opus 5.6 reviewed successive drafts and checked the typesetting. It proposed the rational realization criterion and the main argument of Proposition 7.1, the sharpness statement and elliptic example in Theorem 8.1, the extension of the curve case to subfields, the criteria in Lemma 8.2, and the application of the analytic subgroup theorem in Corollary 8.3. It also suggested the comparison of coefficient fields and the clarification about initialization in Section 8. Gemini 3.1 Pro reviewed the initial manuscript and subsequent revisions, including the proofs in Sections 7 and 8.
 [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00740v1#page=12)
+
+### Kato2027IterationRadicals
+
+[Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures](https://hexagonmath.org/2701.00783v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT (GPT-6.3 Astra) was used for the initial research, proof development and verification, literature checks, drafting and revision. Work in Codex included preparing and checking the LaTeX source and PDF. ChatGPT developed the descent and recurrence arguments in Lemma 8.4 and Theorem 8.5 and checked and incorporated the proposals described below. Claude Opus 5.6 and Gemini 3.1 Pro provided AI reviews. Claude Opus 5.6 proposed the base-independence argument, the square-root converse, the quartic formula and its use in Section 8.2, the tree-dimension interpretation, the box dimension calculation, the basilica and superattracting examples, the paired cubic examples and the use of ordered real closures. Claude Opus 5.6 subsequently reviewed the descent and recurrence arguments and proposed the reduction to one period.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00783v1#page=16)
