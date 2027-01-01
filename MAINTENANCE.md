@@ -32,12 +32,30 @@ For every release, regenerate [dependencies.yml](dependencies.yml) and [DEPENDEN
 
 1. Update the private citation records first. Record the version actually checked. Preserve the citing paper’s reference as printed, including whether it specifies a version. An unversioned citation stays unversioned even when the catalogue links to the latest release.
 2. Classify each citation pair as proof, hypothesis, rederived, application or context. Only proof and hypothesis links enter the dependency graph. Recompute reverse citations and direct and indirect dependencies when links change.
-3. Export only public fields for published papers, in English. Keep the private source outside the repository. Exclude unpublished work, revision plans, internal review lists and submission or verification status.
+3. Export only public fields for published papers, in English. Keep the private source outside the repository. Exclude work awaiting publication, revision plans, internal review lists and submission or verification status.
 4. Match titles, Hexagon IDs, current versions and BibTeX keys to `papers.yml`. Check that both exports agree on roles, results used, reference labels and links to the relevant PDF passages and bibliography. Correct discrepancies in the source and regenerate both files.
 
 ## Check before and after publishing
 
-Before pushing, review the commit message, diff, public files and any PDF metadata for personal email addresses, local paths and private working information. Use only the public research address for contact. Verify that both the commit author and committer use GitHub noreply addresses. Commit the catalogue data, generated pages, bibliography and both dependency files together when they change.
+Run these checks from a clean checkout with the Python environment outside the repository. The normal build checks working files and proposed outputs before writing generated files. The following checks do not regenerate anything.
+
+```sh
+python build.py --check-privacy
+python build.py --check
+python -B -m unittest -v test_build
+```
+
+- `--check-privacy` scans tracked working files and non-ignored additions. In a source copy without Git it scans the directory. Keep unrelated files outside the checkout.
+- `--check` also compares generated outputs with the catalogue. Both checks cover the separate dependency files for privacy. Verify their bibliographic and mathematical content separately.
+- Errors stop the check. Review warnings about wording or unfamiliar links before publishing. The checks flag unexpected paths and YAML fields, unapproved addresses, draft labels and common private references. Review any change to the public file list, schema or approved research address in `build.py` along with the tests.
+
+Stage only intended files. Include the catalogue, generated pages, bibliography and both dependency files together when they change. Review the message, diff, public files and any PDF metadata manually. Use only the research address for public contact and GitHub noreply addresses for both Git identities.
+
+1. Before committing, run `python build.py --check-commit`. This reads the Git index and proposed author and committer identities. Unstaged edits cannot hide a staged value.
+2. After committing, run `python build.py --check-commit HEAD` before pushing. This checks the recorded identities, message and complete file snapshot. Check each outgoing commit by revision if there are several. A later deletion leaves earlier commits visible.
+3. For API updates, check the proposed snapshot locally before uploading. Verify the resulting tree, message and both identities before updating the public branch. Repeat the checks after any change.
+
+These commands run on demand. They cannot detect every disclosure or block a push made without running them.
 
 After pushing, check the public GitHub pages.
 
