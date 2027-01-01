@@ -61,6 +61,24 @@ class CatalogueChecks(unittest.TestCase):
                 log = self.run_cli("--check-privacy", error="draft label")
                 self.assertNotIn(value, log)
 
+    def test_wrapped_draft_labels(self):
+        for value in ("Manuscript version\n2.3.4", "Revision:\r\n  2.3",
+                      "Draft\n#3", "reviewed versions\n  0.2–0.9",
+                      "NumPy version " + "2.1 and manuscript version\n2.3"):
+            with self.subTest(value=value):
+                (self.root / "AI-DISCLOSURE.md").write_text("Heading\n" + value)
+                log = self.run_cli("--check-privacy", error="draft label")
+                self.assertIn("AI-DISCLOSURE.md:2:", log)
+                self.assertNotIn("2.3", log)
+
+    def test_software_version_labels(self):
+        for value in ("NumPy version 2.1", "SciPy VERSION: 1.14.1",
+                      "Python\nversion 3.12", "SymPy version\n1.14",
+                      "python-flint version v0.9.0", "FLINT version 3.1"):
+            with self.subTest(value=value):
+                (self.root / "AI-DISCLOSURE.md").write_text(value)
+                self.run_cli("--check-privacy")
+
     def test_public_numbers(self):
         (self.root / "README.md").write_text(
             "GPT-6.3 Astra, Claude Opus 5.6, Python version " + "3.12.16, python-flint 0.9.0, "

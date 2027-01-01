@@ -25,10 +25,15 @@ requirements.txt template.html
 """.split())
 EMAIL = re.compile(r"[\w.+%'-]+@[\w.-]+\.\w+")
 NOREPLY = re.compile(r"(?:[\w+-]+@users\.noreply\.github\.com|noreply@github\.com)")
+# Consume only the software release itself. A later draft on the same line
+# must still be checked, even when both labels wrap across lines.
+SOFTWARE = r"(?:python-flint|python|sympy|flint|numpy|scipy|pandas|matplotlib|sagemath|mpmath)"
+RELEASE = r"[\s:=-]+v?\d+(?:\.\d+)+\b"
+VERSION_LABEL = re.compile(
+    rf"(?P<software>\b{SOFTWARE}(?:\s+versions?)?{RELEASE})"
+    rf"|\b(?:drafts?|manuscripts?|revisions?|versions?){RELEASE}"
+    r"|\bdraft\s*#?\s*\d+\b|\bv0\.\d+\b", re.I)
 BLOCK = {
-    "draft label": re.compile(
-        r"\b(?:drafts?|manuscripts?|revisions?|(?<!python )(?<!sympy )(?<!flint )versions?)[\s:=-]+v?\d+\.\d+"
-        r"|\bdraft\s*#?\s*\d+\b|\bv0\.\d+\b", re.I),
     "local path": re.compile(r"(?:file:/{2}|/(?:mnt/data|home|users|workspace|tmp)/|\b[a-z]:[\\/])", re.I),
     "private reference": re.compile(
         r"(?:sandbox[:]|libfile[_]|(?:chatgpt\.com|chat\.openai\.com)/(?:g/[^/]+/)?(?:c|share|library)/?"
@@ -47,6 +52,10 @@ def fail(label, reason):
 
 def inspect_text(label, text):
     decoded = unicodedata.normalize("NFKC", unescape(unquote(text)))
+    for match in VERSION_LABEL.finditer(decoded):
+        if not match.group("software"):
+            number = len(decoded[:match.start() + 1].splitlines())
+            fail(f"{label}:{number}", "draft label")
     for number, line in enumerate(decoded.splitlines(), 1):
         if any(address != CONTACT for address in EMAIL.findall(line)):
             fail(f"{label}:{number}", "unapproved email")
