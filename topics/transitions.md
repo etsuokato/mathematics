@@ -63,3 +63,9 @@ Finite shifts in an analytic Abel coordinate give an exponentially bounded o-min
 For two distinct exponential maps with increasing analytic Abel coordinates, the ordered additive real group with the coordinate transition remains d-minimal even after adding all restricted analytic functions and all relations on the integers. It cannot define ordinary multiplication on the time line. With one coordinate merely smooth, a transition can define multiplication.
 
 [2701.00111v1](https://hexagonmath.org/2701.00111v1) · [PDF](https://hexagonmath.org/pdf/2701.00111v1) · BibTeX `Kato2027DefinableAbelTransitions` · [AI use](../AI-DISCLOSURE.md#kato2027definableabeltransitions)
+
+## Growth tests on finite intervals and rigidity of interpolation for Abel transitions
+
+For exponential Abel transitions with nonconstant limiting drift, a finite-interval growth test characterizes definability of multiplication on the time line. The paper excludes continuous algebraic combinations of clock samples, gives a smooth example that passes the test and proves that bounded composition errors for analytic unit-profile interpolations force exact composition on a common tail.
+
+[2701.00227v1](https://hexagonmath.org/2701.00227v1) · [PDF](https://hexagonmath.org/pdf/2701.00227v1) · BibTeX `Kato2027AbelGrowthTests` · [AI use](../AI-DISCLOSURE.md#kato2027abelgrowthtests)

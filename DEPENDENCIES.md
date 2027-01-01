@@ -2,7 +2,7 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**30 papers · 73 citation pairs · 1 January 2027**
+**31 papers · 82 citation pairs · 1 January 2027**
 
 To find the results a paper uses, start with its **Proof** and **Hypothesis** columns. Follow the paper name for the cited results and links to the relevant PDF pages. The reverse index under each paper lists all papers that cite it.
 
@@ -12,13 +12,13 @@ Each row in the index starts with the citing paper. Each pair has one primary ro
 
 | Role | Pairs | Meaning |
 |---|---:|---|
-| Proof | 34 | A proof or derivation uses a cited result. |
+| Proof | 42 | A proof or derivation uses a cited result. |
 | Hypothesis | 4 | A cited result verifies a hypothesis for a particular case. |
 | Rederived | 8 | The paper also derives the result or the part it needs. |
-| Application | 5 | An example, interpretation or follow-up observation uses or illustrates the result. |
+| Application | 6 | An example, interpretation or follow-up observation uses or illustrates the result. |
 | Context | 22 | The citation identifies background, a comparison, notation or a method. |
 
-The 34 proof links and 4 hypothesis links form an acyclic graph. For example, [Abel](#abel), [Exceptional](#exceptional) and [Bayesian](#bayesian) cite one another. Exceptional and Bayesian both use results from Abel. Exceptional gives a probabilistic interpretation after proving Theorem 5, and Bayesian cites that theorem in a closing observation about Lie algebras.
+The 42 proof links and 4 hypothesis links form an acyclic graph. For example, [Abel](#abel), [Exceptional](#exceptional) and [Bayesian](#bayesian) cite one another. Exceptional and Bayesian both use results from Abel. Exceptional gives a probabilistic interpretation after proving Theorem 5, and Bayesian cites that theorem in a closing observation about Lie algebras.
 
 **Indirect inputs** are papers reachable through two or more proof or hypothesis links, excluding direct inputs. A path alone does not establish that the same theorem is needed at every step.
 
@@ -56,6 +56,7 @@ The 34 proof links and 4 hypothesis links form an acyclic graph. For example, [A
 | [Abel-G8](#abel-g8) | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | — | 3 |
 | [Abel-G10](#abel-g10) | — | — | 1 |
 | [Abel-G11](#abel-g11) | [Abel-G](#abel-g), [Abel-G8](#abel-g8), [Abel-G9](#abel-g9), [Abel-G10](#abel-g10), [Change-of-Base](#change-of-base) | — | 6 |
+| [Abel-G5](#abel-g5) | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G8](#abel-g8), [Abel-G9](#abel-g9), [Abel-G10](#abel-g10), [Abel-G11](#abel-g11) | — | 9 |
 
 ## Evidence by paper
 
@@ -125,7 +126,7 @@ The heading links in the index lead to the versions examined. Reference labels l
 **Change of base in tetration defines the integers**  
 [2612.08229v2](https://hexagonmath.org/2612.08229v2) · `Kato2026Integers`
 
-**Cited by** [IterationPairs-C](#iterationpairs-c), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11)  
+**Cited by** [IterationPairs-C](#iterationpairs-c), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5)  
 **Indirect inputs** —
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -211,7 +212,7 @@ This paper cites no other paper in this collection.
 **Scales of exponential Abel transitions: Uniform recovery of the unit and criteria for multiplication**  
 [2612.10405v2](https://hexagonmath.org/2612.10405v2) · `Kato2026AbelTransitions`
 
-**Cited by** [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11)  
+**Cited by** [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -240,7 +241,7 @@ This paper cites no other paper in this collection.
 **Beyond the halving scale of exponential Abel transitions**  
 [2612.10576v2](https://hexagonmath.org/2612.10576v2) · `Kato2026BeyondHalvingScale`
 
-**Cited by** [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7)  
+**Cited by** [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G5](#abel-g5)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -269,7 +270,7 @@ This paper cites no other paper in this collection.
 **Interpreting the real exponential field and recovering parameters from Abel transitions**  
 [2612.10843v2](https://hexagonmath.org/2612.10843v2) · `Kato2026AbelParameterRecovery`
 
-**Cited by** [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11)  
+**Cited by** [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -361,7 +362,7 @@ This paper cites no other paper in this collection.
 **Definable families of slopes and centralizers of Abel time changes**  
 [2612.12010v2](https://hexagonmath.org/2612.12010v2) · `Kato2026AbelCentralizers`
 
-**Cited by** [Abel-G4-G7](#abel-g4-g7)  
+**Cited by** [Abel-G4-G7](#abel-g4-g7), [Abel-G5](#abel-g5)  
 **Indirect inputs** [Abel](#abel), [Change-of-Base](#change-of-base)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -462,7 +463,7 @@ This paper cites no other paper in this collection.
 **Sparse interpolation of Abel transitions and the o-minimal two-group question**  
 [2612.13465v1](https://hexagonmath.org/2612.13465v1) · `Kato2026SparseAbel`
 
-**Cited by** [Abel-G10](#abel-g10), [Abel-G11](#abel-g11)  
+**Cited by** [Abel-G10](#abel-g10), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -479,7 +480,7 @@ This paper cites no other paper in this collection.
 **Quasianalytic phases and uniform level bounds for translates of Abel transitions**  
 [2612.13434v1](https://hexagonmath.org/2612.13434v1) · `Kato2026QuasianalyticAbel`
 
-**Cited by** [Abel-G11](#abel-g11)  
+**Cited by** [Abel-G11](#abel-g11), [Abel-G5](#abel-g5)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -495,7 +496,7 @@ This paper cites no other paper in this collection.
 **Finite Abel shifts and the o-minimal two-group question**  
 [2701.00083v1](https://hexagonmath.org/2701.00083v1) · `Kato2027FiniteAbelShifts`
 
-**Cited by** [Abel-G11](#abel-g11)  
+**Cited by** [Abel-G11](#abel-g11), [Abel-G5](#abel-g5)  
 **Indirect inputs** —
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -509,7 +510,7 @@ This paper cites no other paper in this collection.
 **Definable sets and multiplication for exponential Abel transitions**  
 [2701.00111v1](https://hexagonmath.org/2701.00111v1) · `Kato2027DefinableAbelTransitions`
 
-**Cited by** —  
+**Cited by** [Abel-G5](#abel-g5)  
 **Indirect inputs** [Abel](#abel), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -520,5 +521,27 @@ This paper cites no other paper in this collection.
 | [10](https://hexagonmath.org/pdf/2701.00111v1#page=13) | [Abel-G9](#abel-g9) · Unversioned | Proof | [2,10](https://hexagonmath.org/pdf/2701.00111v1#page=2) | Section 2 uses Lemma 1.1 for the conjugacy estimates (1a)–(1c). The discussion of Proposition 2.2 and the invariance criterion explains which earlier conclusions no longer require sparse interpolation. |
 | [11](https://hexagonmath.org/pdf/2701.00111v1#page=13) | [Abel-G10](#abel-g10) · Unversioned | Proof | [2,3,5,7,8,9,12,13](https://hexagonmath.org/pdf/2701.00111v1#page=2) | Fact 2.A uses Lemmas 2.3, 2.5 and 2.6. The proof of Theorem 2.1 adapts §2.3 and Lemmas 2.7–2.8. Section 3 adapts the proof of Theorem 3.1. Section 4 applies the iteration result of Theorem 4.1 via Fact 2.B. Corollary 5.4 and Remark 5.5 compare the smooth and analytic settings. |
 | [19](https://hexagonmath.org/pdf/2701.00111v1#page=14) | [Change-of-Base](#change-of-base) · Unversioned | Proof | [2,11](https://hexagonmath.org/pdf/2701.00111v1#page=2) | Theorem 6.6 supplies the periodic limiting drift on half-lines for Proposition 5.1. Distinct parameters give a nonconstant limit, allowing the period argument to recover the time integers. |
+
+[Back to index](#index)
+
+### Abel-G5
+
+**Growth tests on finite intervals and rigidity of interpolation for Abel transitions**  
+[2701.00227v1](https://hexagonmath.org/2701.00227v1) · `Kato2027AbelGrowthTests`
+
+**Cited by** —  
+**Indirect inputs** [Abel](#abel), [Abel-G4-G7](#abel-g4-g7)
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [11](https://hexagonmath.org/pdf/2701.00227v1#page=47) | [Change-of-Base](#change-of-base) · Unversioned | Proof | [1,42,43,45,46](https://hexagonmath.org/pdf/2701.00227v1#page=1) | Theorem 6.6 gives nonconstant drift for analytic pairs. Appendix B uses it to exclude simultaneous analyticity of the two coordinates and local analyticity of the normalized lift. |
+| [12](https://hexagonmath.org/pdf/2701.00227v1#page=47) | [Abel-G](#abel-g) · Unversioned | Proof | [1,2,5,22](https://hexagonmath.org/pdf/2701.00227v1#page=1) | Lemma 3.1 supplies the limiting drift. Proposition 1.2 yields multiplication from a definable ordering of type ω on a bounded interval. The paper compares its criterion with the null-sequence test of Theorem 2.1. |
+| [13](https://hexagonmath.org/pdf/2701.00227v1#page=47) | [Abel-G2](#abel-g2) · Unversioned | Proof | [2,4,10,22](https://hexagonmath.org/pdf/2701.00227v1#page=2) | Section 9 uses Theorem 11(iii) for zero speed and Proposition 8 for the rational affine asymptote at finite positive speed. |
+| [14](https://hexagonmath.org/pdf/2701.00227v1#page=47) | [Abel-G3](#abel-g3) · Unversioned | Proof | [1,2,3,4,5,6,7,9,10,11,23](https://hexagonmath.org/pdf/2701.00227v1#page=1) | Lemma 1 and Theorems 2 and 3 supply the interpreted exponential field, the clock and its derivative estimates. The time change in Theorem 7 provides an example. |
+| [15](https://hexagonmath.org/pdf/2701.00227v1#page=47) | [Abel-G6](#abel-g6) · Unversioned | Application | [7](https://hexagonmath.org/pdf/2701.00227v1#page=7) | Corollary 5 explains when a definable family contains the dilation germs for infinitely many positive rational slopes. This observation accompanies the examples on page 7. |
+| [16](https://hexagonmath.org/pdf/2701.00227v1#page=47) | [Abel-G8](#abel-g8) · Unversioned | Proof | [7,26,27,42](https://hexagonmath.org/pdf/2701.00227v1#page=7) | Theorem 1 rules out flat contact for a nonconstant analytic-coordinate profile via local quasianalyticity in Section 11. |
+| [17](https://hexagonmath.org/pdf/2701.00227v1#page=47) | [Abel-G9](#abel-g9) · Unversioned | Proof | [7,30,31,32,33](https://hexagonmath.org/pdf/2701.00227v1#page=7) | Appendix A uses Lemma 1.1 to control the nonzero conjugacy error and its decay. Appendix B follows the construction in Propositions 2.6 and 2.7. |
+| [18](https://hexagonmath.org/pdf/2701.00227v1#page=47) | [Abel-G10](#abel-g10) · Unversioned | Proof | [2,21,23,24,32](https://hexagonmath.org/pdf/2701.00227v1#page=2) | Theorem 3.1 and Corollary 3.2 control finite shifts and speeds in Section 9. Theorem 4.1 gives the discrete orbit bounds in Section 10. |
+| [19](https://hexagonmath.org/pdf/2701.00227v1#page=47) | [Abel-G11](#abel-g11) · Unversioned | Proof | [2,7,24,27,28,29,30,32,45,46](https://hexagonmath.org/pdf/2701.00227v1#page=2) | Theorem 1.1 supplies d-minimality in Section 12 for Corollary 12.1 and the uniform lower bound in Theorem 12.2. Proposition 5.2 provides a comparison with the smooth example. |
 
 [Back to index](#index)

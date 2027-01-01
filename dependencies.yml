@@ -65,6 +65,7 @@ papers:
     - Abel-G9
     - Abel-G8
     - Abel-G11
+    - Abel-G5
     indirect_inputs: []
   MomentDepth-A:
     key: Kato2026MomentDepth
@@ -125,6 +126,7 @@ papers:
     - Abel-G9
     - Abel-G8
     - Abel-G11
+    - Abel-G5
     indirect_inputs:
     - Abel
   Frequency-F:
@@ -142,6 +144,7 @@ papers:
     - Abel-G6
     - Relative-Invariants
     - Abel-G4-G7
+    - Abel-G5
     indirect_inputs:
     - Abel
   KL-H:
@@ -166,6 +169,7 @@ papers:
     - Abel-G9
     - Abel-G8
     - Abel-G11
+    - Abel-G5
     indirect_inputs:
     - Abel
   KL-I1:
@@ -211,6 +215,7 @@ papers:
     title: Definable families of slopes and centralizers of Abel time changes
     cited_by:
     - Abel-G4-G7
+    - Abel-G5
     indirect_inputs:
     - Abel
     - Change-of-Base
@@ -256,6 +261,7 @@ papers:
     cited_by:
     - Abel-G10
     - Abel-G11
+    - Abel-G5
     indirect_inputs:
     - Abel
   Abel-G8:
@@ -264,6 +270,7 @@ papers:
     title: Quasianalytic phases and uniform level bounds for translates of Abel transitions
     cited_by:
     - Abel-G11
+    - Abel-G5
     indirect_inputs:
     - Abel
   Abel-G10:
@@ -272,15 +279,25 @@ papers:
     title: Finite Abel shifts and the o-minimal two-group question
     cited_by:
     - Abel-G11
+    - Abel-G5
     indirect_inputs: []
   Abel-G11:
     key: Kato2027DefinableAbelTransitions
     hexagon: 2701.00111v1
     title: Definable sets and multiplication for exponential Abel transitions
-    cited_by: []
+    cited_by:
+    - Abel-G5
     indirect_inputs:
     - Abel
     - Abel-G3
+    - Abel-G4-G7
+  Abel-G5:
+    key: Kato2027AbelGrowthTests
+    hexagon: 2701.00227v1
+    title: Growth tests on finite intervals and rigidity of interpolation for Abel transitions
+    cited_by: []
+    indirect_inputs:
+    - Abel
     - Abel-G4-G7
 citations:
 - source: Abel
@@ -999,3 +1016,94 @@ citations:
   bibliography: https://hexagonmath.org/pdf/2701.00111v1#page=14
   note: Theorem 6.6 supplies the periodic limiting drift on half-lines for Proposition 5.1. Distinct parameters
     give a nonconstant limit, allowing the period argument to recover the time integers.
+- source: Abel-G5
+  target: Change-of-Base
+  role: proof
+  reference: '[11]'
+  cited_id: '2612.08229'
+  pages: 1,42,43,45,46
+  passage: https://hexagonmath.org/pdf/2701.00227v1#page=1
+  bibliography: https://hexagonmath.org/pdf/2701.00227v1#page=47
+  note: Theorem 6.6 gives nonconstant drift for analytic pairs. Appendix B uses it to exclude simultaneous
+    analyticity of the two coordinates and local analyticity of the normalized lift.
+- source: Abel-G5
+  target: Abel-G
+  role: proof
+  reference: '[12]'
+  cited_id: '2612.10405'
+  pages: 1,2,5,22
+  passage: https://hexagonmath.org/pdf/2701.00227v1#page=1
+  bibliography: https://hexagonmath.org/pdf/2701.00227v1#page=47
+  note: Lemma 3.1 supplies the limiting drift. Proposition 1.2 yields multiplication from a definable
+    ordering of type ω on a bounded interval. The paper compares its criterion with the null-sequence
+    test of Theorem 2.1.
+- source: Abel-G5
+  target: Abel-G2
+  role: proof
+  reference: '[13]'
+  cited_id: '2612.10576'
+  pages: 2,4,10,22
+  passage: https://hexagonmath.org/pdf/2701.00227v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00227v1#page=47
+  note: Section 9 uses Theorem 11(iii) for zero speed and Proposition 8 for the rational affine asymptote
+    at finite positive speed.
+- source: Abel-G5
+  target: Abel-G3
+  role: proof
+  reference: '[14]'
+  cited_id: '2612.10843'
+  pages: 1,2,3,4,5,6,7,9,10,11,23
+  passage: https://hexagonmath.org/pdf/2701.00227v1#page=1
+  bibliography: https://hexagonmath.org/pdf/2701.00227v1#page=47
+  note: Lemma 1 and Theorems 2 and 3 supply the interpreted exponential field, the clock and its derivative
+    estimates. The time change in Theorem 7 provides an example.
+- source: Abel-G5
+  target: Abel-G6
+  role: application
+  reference: '[15]'
+  cited_id: '2612.12010'
+  pages: '7'
+  passage: https://hexagonmath.org/pdf/2701.00227v1#page=7
+  bibliography: https://hexagonmath.org/pdf/2701.00227v1#page=47
+  note: Corollary 5 explains when a definable family contains the dilation germs for infinitely many positive
+    rational slopes. This observation accompanies the examples on page 7.
+- source: Abel-G5
+  target: Abel-G8
+  role: proof
+  reference: '[16]'
+  cited_id: '2612.13434'
+  pages: 7,26,27,42
+  passage: https://hexagonmath.org/pdf/2701.00227v1#page=7
+  bibliography: https://hexagonmath.org/pdf/2701.00227v1#page=47
+  note: Theorem 1 rules out flat contact for a nonconstant analytic-coordinate profile via local quasianalyticity
+    in Section 11.
+- source: Abel-G5
+  target: Abel-G9
+  role: proof
+  reference: '[17]'
+  cited_id: '2612.13465'
+  pages: 7,30,31,32,33
+  passage: https://hexagonmath.org/pdf/2701.00227v1#page=7
+  bibliography: https://hexagonmath.org/pdf/2701.00227v1#page=47
+  note: Appendix A uses Lemma 1.1 to control the nonzero conjugacy error and its decay. Appendix B follows
+    the construction in Propositions 2.6 and 2.7.
+- source: Abel-G5
+  target: Abel-G10
+  role: proof
+  reference: '[18]'
+  cited_id: '2701.00083'
+  pages: 2,21,23,24,32
+  passage: https://hexagonmath.org/pdf/2701.00227v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00227v1#page=47
+  note: Theorem 3.1 and Corollary 3.2 control finite shifts and speeds in Section 9. Theorem 4.1 gives
+    the discrete orbit bounds in Section 10.
+- source: Abel-G5
+  target: Abel-G11
+  role: proof
+  reference: '[19]'
+  cited_id: '2701.00111'
+  pages: 2,7,24,27,28,29,30,32,45,46
+  passage: https://hexagonmath.org/pdf/2701.00227v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00227v1#page=47
+  note: Theorem 1.1 supplies d-minimality in Section 12 for Corollary 12.1 and the uniform lower bound
+    in Theorem 12.2. Proposition 5.2 provides a comparison with the smooth example.

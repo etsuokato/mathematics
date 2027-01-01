@@ -229,6 +229,15 @@ ChatGPT 6.3 Astra (including work in Codex) developed the interpolation and grow
 ChatGPT 6.3 Astra (including work in Codex) and Claude Opus 5.6 developed the initial interpolation and orbit strategy. ChatGPT 6.3 Astra wrote and revised the paper, derived the finite analytic factorization and signed shift formula, checked rank, joint definability and citations, expanded proofs on approximation, period groups and growth, clarified Remark 5.5 and prepared the TeX and PDF. Claude Opus 5.6 proposed the conjugacy-jet construction, d-minimality and invariant-set arguments, smooth examples, interdefinability and local o-minimality questions and the joint definability observation in Corollary 5.4. Claude Opus 5.6 and Gemini 3.1 Pro reviewed drafts and checked formatting. Claude Opus 5.6 also checked references to Hexagon 2701.00083 and reviewed the proof of Corollary 5.4, which it had proposed. These reviews and checks were performed by AI.
 [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00111v1#page=14)
 
+### Kato2027AbelGrowthTests
+
+[Growth tests on finite intervals and rigidity of interpolation for Abel transitions](https://hexagonmath.org/2701.00227v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT (GPT-6.3 Astra), including the use of Codex, was used to develop and verify mathematical arguments, draft and revise the manuscript, investigate prior work, and prepare and check the LaTeX source and PDF. Codex was used for proof revisions, reference checks and typesetting. Claude Opus 5.6 provided AI reviews and proposed the normal form and the commutation argument leading to exact composition. Gemini 3.1 Pro provided AI reviews and contributed cancellation calculations and separation results. The AI assistance section of the paper details the contributions.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00227v1#page=48)
+
 ## Information theory and probability
 
 ### Kato2026RelativeEntropy
