@@ -4,6 +4,17 @@
 
 These summaries refer to the linked Hexagon versions. “Human understanding: no parts” means that no part of the mathematical contribution was reported as both checked and understood by a human at submission. See the individual records for full disclosures.
 
+## Surveys
+
+### Kato2027RecoveringMathematicalStructure
+
+[Recovering Mathematical Structure from Partial Information: Relative quantities, iteration, rigidity, and statistical identification](https://hexagonmath.org/2701.00948v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT (GPT-6.3 Astra), including Codex, helped organize the survey, compare sources, develop illustrative arguments and questions, draft and revise the text, prepare the TeX source and PDF, and check the bibliography. Claude Opus 5.6 and Gemini 3.1 Pro reviewed the manuscript and checked the formatting. The frequency erasure problem arose while preparing the survey. Claude Opus 5.6 suggested the period-five example and the count of empty windows. The [frequency erasures paper](https://hexagonmath.org/2701.00909v1) gives the proofs and details of that investigation.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00948v1#page=21)
+
 ## Kneser tetration and its applications
 
 ### Kato2026Abel

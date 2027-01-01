@@ -23,6 +23,7 @@ papers:
     - Relative-Arithmetic
     - Iteration-Information
     - Iteration-Successor
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Exceptional:
     key: Kato2026Pairs
@@ -32,6 +33,7 @@ papers:
     - Abel
     - Bayesian
     - Sum-Direct
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Bayesian:
     key: Kato2026Bayes
@@ -40,13 +42,15 @@ papers:
     cited_by:
     - Abel
     - Exceptional
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Sum-Direct:
     key: Kato2026Relations
     hexagon: 2612.07299v2
     title: 'Linear relations associated with integer tetration: Polynomial independence and algebraic
       rigidity'
-    cited_by: []
+    cited_by:
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Change-of-Base:
     key: Kato2026Integers
@@ -66,6 +70,7 @@ papers:
     - Abel-G8
     - Abel-G11
     - Abel-G5
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   MomentDepth-A:
     key: Kato2026MomentDepth
@@ -76,6 +81,7 @@ papers:
     - RobustQuadrature-B
     - Grid-D
     - Period-E
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   RobustQuadrature-B:
     key: Kato2026RobustQuadrature
@@ -85,6 +91,7 @@ papers:
     cited_by:
     - Grid-D
     - Period-E
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   IterationPairs-C:
     key: Kato2026IterationPairs
@@ -95,6 +102,7 @@ papers:
     - Abel-G
     - Relative-Arithmetic
     - Abel-G4-G7
+    - Recovering-Mathematical-Structure
     indirect_inputs:
     - Abel
   Grid-D:
@@ -104,6 +112,7 @@ papers:
       mean'
     cited_by:
     - Period-E
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Period-E:
     key: Kato2026Period
@@ -112,6 +121,7 @@ papers:
     cited_by:
     - Frequency-F
     - KL-H
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Abel-G:
     key: Kato2026AbelTransitions
@@ -127,6 +137,7 @@ papers:
     - Abel-G8
     - Abel-G11
     - Abel-G5
+    - Recovering-Mathematical-Structure
     indirect_inputs:
     - Abel
   Frequency-F:
@@ -135,6 +146,7 @@ papers:
     title: The cost of short windows in frequency recovery with a polynomial trend
     cited_by:
     - Frequency-Erasures
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Abel-G2:
     key: Kato2026BeyondHalvingScale
@@ -146,6 +158,7 @@ papers:
     - Relative-Invariants
     - Abel-G4-G7
     - Abel-G5
+    - Recovering-Mathematical-Structure
     indirect_inputs:
     - Abel
   KL-H:
@@ -158,6 +171,7 @@ papers:
     - KL-I2
     - KL-J2
     - KL-I3
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Abel-G3:
     key: Kato2026AbelParameterRecovery
@@ -171,6 +185,7 @@ papers:
     - Abel-G8
     - Abel-G11
     - Abel-G5
+    - Recovering-Mathematical-Structure
     indirect_inputs:
     - Abel
   KL-I1:
@@ -181,6 +196,7 @@ papers:
     - KL-J1
     - KL-I2
     - KL-I3
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   KL-J1:
     key: Kato2026LikelihoodTilts
@@ -188,6 +204,7 @@ papers:
     title: Characterizing relative entropy by invariance under likelihood tilts
     cited_by:
     - KL-J2
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   KL-I2:
     key: Kato2026KLChoiceStability
@@ -197,18 +214,21 @@ papers:
     cited_by:
     - KL-J2
     - KL-I3
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   KL-J2:
     key: Kato2026LikelihoodTiltSensitivity
     hexagon: 2612.11284v2
     title: Likelihood-tilt sensitivity of moment-constrained divergence projections on three points
-    cited_by: []
+    cited_by:
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   KL-I3:
     key: Kato2026RewardRecovery
     hexagon: 2612.11320v2
     title: From a three-action calibration to reward recovery in regularized control
-    cited_by: []
+    cited_by:
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Abel-G6:
     key: Kato2026AbelCentralizers
@@ -217,6 +237,7 @@ papers:
     cited_by:
     - Abel-G4-G7
     - Abel-G5
+    - Recovering-Mathematical-Structure
     indirect_inputs:
     - Abel
     - Change-of-Base
@@ -226,12 +247,14 @@ papers:
     title: Two exponential maps determine the scale of Abel differences
     cited_by:
     - Abel-G4-G7
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Relative-Arithmetic:
     key: Kato2026RelativeArithmetic
     hexagon: 2612.12152v2
     title: Arithmetic from ratios on a common domain
-    cited_by: []
+    cited_by:
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Iteration-Information:
     key: Kato2026IterationInformation
@@ -239,12 +262,14 @@ papers:
     title: 'Named iterates and a variable base: limits of arithmetic recovery'
     cited_by:
     - Iteration-Successor
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Iteration-Successor:
     key: Kato2026IterationSuccessor
     hexagon: 2612.12397v3
     title: Free generation by Kneser tetrations and the exclusion of successor
-    cited_by: []
+    cited_by:
+    - Recovering-Mathematical-Structure
     indirect_inputs:
     - Change-of-Base
   Abel-G4-G7:
@@ -253,6 +278,7 @@ papers:
     title: Recovering multiplication from Abel transitions via invariant sets and difference relations
     cited_by:
     - Abel-G9
+    - Recovering-Mathematical-Structure
     indirect_inputs:
     - Abel
   Abel-G9:
@@ -263,6 +289,7 @@ papers:
     - Abel-G10
     - Abel-G11
     - Abel-G5
+    - Recovering-Mathematical-Structure
     indirect_inputs:
     - Abel
   Abel-G8:
@@ -272,6 +299,7 @@ papers:
     cited_by:
     - Abel-G11
     - Abel-G5
+    - Recovering-Mathematical-Structure
     indirect_inputs:
     - Abel
   Abel-G10:
@@ -281,6 +309,7 @@ papers:
     cited_by:
     - Abel-G11
     - Abel-G5
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Abel-G11:
     key: Kato2027DefinableAbelTransitions
@@ -288,6 +317,7 @@ papers:
     title: Definable sets and multiplication for exponential Abel transitions
     cited_by:
     - Abel-G5
+    - Recovering-Mathematical-Structure
     indirect_inputs:
     - Abel
     - Abel-G3
@@ -296,7 +326,8 @@ papers:
     key: Kato2027AbelGrowthTests
     hexagon: 2701.00227v1
     title: Growth tests on finite intervals and rigidity of interpolation for Abel transitions
-    cited_by: []
+    cited_by:
+    - Recovering-Mathematical-Structure
     indirect_inputs:
     - Abel
     - Abel-G4-G7
@@ -306,19 +337,37 @@ papers:
     title: Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits
     cited_by:
     - Iteration-Radicals
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Iteration-Radicals:
     key: Kato2027IterationRadicals
     hexagon: 2701.00783v1
     title: Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures
-    cited_by: []
+    cited_by:
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
   Frequency-Erasures:
     key: Kato2027FrequencyErasures
     hexagon: 2701.00909v1
     title: Frequency identification after arbitrary erasures in a polynomial trend
-    cited_by: []
+    cited_by:
+    - Recovering-Mathematical-Structure
     indirect_inputs: []
+  Recovering-Mathematical-Structure:
+    key: Kato2027RecoveringMathematicalStructure
+    hexagon: 2701.00948v1
+    title: 'Recovering Mathematical Structure from Partial Information: Relative quantities, iteration,
+      rigidity, and statistical identification'
+    cited_by: []
+    indirect_inputs:
+    - Abel
+    - Change-of-Base
+    - Abel-G
+    - Abel-G3
+    - Abel-G4-G7
+    - Abel-G9
+    - Abel-G8
+    - Abel-G10
 citations:
 - source: Abel
   target: Exceptional
@@ -1135,9 +1184,9 @@ citations:
   pages: '2'
   passage: https://hexagonmath.org/pdf/2701.00783v1#page=2
   bibliography: https://hexagonmath.org/pdf/2701.00783v1#page=16
-  note: Theorem 2.2 uses Proposition 7.1 for the equivalence of rational realizability and finite generation of
-    the iterate field. Section 1 recalls Theorem 2.1 on minimal semialgebraic dimension. Section 2 also cites Section
-    7 on scalar recurrences.
+  note: Theorem 2.2 uses Proposition 7.1 for the equivalence of rational realizability and finite generation
+    of the iterate field. Section 1 recalls Theorem 2.1 on minimal semialgebraic dimension. Section 2
+    also cites Section 7 on scalar recurrences.
 - source: Frequency-Erasures
   target: Frequency-F
   role: rederived
@@ -1146,5 +1195,312 @@ citations:
   pages: 2,3
   passage: https://hexagonmath.org/pdf/2701.00909v1#page=2
   bibliography: https://hexagonmath.org/pdf/2701.00909v1#page=11
-  note: Section 1.1 cites the complete-window threshold. Lemma 2.1 independently proves that m + 5 consecutive samples
-    are necessary and sufficient without erasures.
+  note: Section 1.1 cites the complete-window threshold. Lemma 2.1 independently proves that m + 5 consecutive
+    samples are necessary and sufficient without erasures.
+- source: Recovering-Mathematical-Structure
+  target: Abel
+  role: context
+  reference: '[1]'
+  cited_id: '2612.06091'
+  pages: 2,4,5,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of Abel coordinates and arithmetic in Sections 3.2, 4.1, 5.4.
+- source: Recovering-Mathematical-Structure
+  target: Exceptional
+  role: context
+  reference: '[2]'
+  cited_id: '2612.06796'
+  pages: 5,6,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=5
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of exceptional pairs and Lie algebras in Sections 4.2, 4.3.
+- source: Recovering-Mathematical-Structure
+  target: Bayesian
+  role: context
+  reference: '[3]'
+  cited_id: '2612.06807'
+  pages: 6,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=6
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of the Cauchy family in Section 4.3.
+- source: Recovering-Mathematical-Structure
+  target: Sum-Direct
+  role: context
+  reference: '[4]'
+  cited_id: '2612.07299'
+  pages: 5,6,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=5
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of direct sums in Section 4.2.
+- source: Recovering-Mathematical-Structure
+  target: Change-of-Base
+  role: context
+  reference: '[5]'
+  cited_id: '2612.08229'
+  pages: 4,7,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=4
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of base change and the integers in Sections 3.2, 5.1, 5.2.
+- source: Recovering-Mathematical-Structure
+  target: MomentDepth-A
+  role: context
+  reference: '[6]'
+  cited_id: '2612.10138'
+  pages: 15,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=15
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of moment depth in Section 8.2.
+- source: Recovering-Mathematical-Structure
+  target: RobustQuadrature-B
+  role: context
+  reference: '[7]'
+  cited_id: '2612.10199'
+  pages: 16,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=16
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of quadrature after deletion in Sections 8.2, 8.3.
+- source: Recovering-Mathematical-Structure
+  target: IterationPairs-C
+  role: context
+  reference: '[8]'
+  cited_id: '2612.10176'
+  pages: 4,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=4
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of iteration pairs in Section 3.2.
+- source: Recovering-Mathematical-Structure
+  target: Grid-D
+  role: context
+  reference: '[9]'
+  cited_id: '2612.10361'
+  pages: 16,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=16
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of deletion on grids in Section 8.2.
+- source: Recovering-Mathematical-Structure
+  target: Period-E
+  role: context
+  reference: '[10]'
+  cited_id: '2612.10393'
+  pages: 16,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=16
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of period recovery in Section 9.1.
+- source: Recovering-Mathematical-Structure
+  target: Abel-G
+  role: context
+  reference: '[11]'
+  cited_id: '2612.10405'
+  pages: 6,7,10,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=6
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of definability of multiplication in Sections 5.1, 5.5.
+- source: Recovering-Mathematical-Structure
+  target: Frequency-F
+  role: rederived
+  reference: '[12]'
+  cited_id: '2612.10553'
+  pages: 17,18,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=17
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Section 9.2 independently proves the sharp complete-window threshold by finite differences.
+- source: Recovering-Mathematical-Structure
+  target: Abel-G2
+  role: context
+  reference: '[13]'
+  cited_id: '2612.10576'
+  pages: 8,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=8
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of transition scales in Section 5.3.
+- source: Recovering-Mathematical-Structure
+  target: KL-H
+  role: context
+  reference: '[14]'
+  cited_id: '2612.10586'
+  pages: 13,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=13
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of characterization of relative entropy in Section 7.2.
+- source: Recovering-Mathematical-Structure
+  target: Abel-G3
+  role: context
+  reference: '[15]'
+  cited_id: '2612.10843'
+  pages: 6,8,9,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=6
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of interpreted fields in Sections 5.1, 5.3, 5.4.
+- source: Recovering-Mathematical-Structure
+  target: KL-I1
+  role: context
+  reference: '[16]'
+  cited_id: '2612.10978'
+  pages: 14,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=14
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of identifiability of costs and rewards in Section 7.3.
+- source: Recovering-Mathematical-Structure
+  target: KL-J1
+  role: context
+  reference: '[17]'
+  cited_id: '2612.11098'
+  pages: 13,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=13
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of single-step constraints in Section 7.2.
+- source: Recovering-Mathematical-Structure
+  target: KL-I2
+  role: context
+  reference: '[18]'
+  cited_id: '2612.11147'
+  pages: 14,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=14
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of approximate identification in Section 7.4.
+- source: Recovering-Mathematical-Structure
+  target: KL-J2
+  role: context
+  reference: '[19]'
+  cited_id: '2612.11284'
+  pages: 14,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=14
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of approximate tests in Section 7.4.
+- source: Recovering-Mathematical-Structure
+  target: KL-I3
+  role: context
+  reference: '[20]'
+  cited_id: '2612.11320'
+  pages: 15,20,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=15
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=22
+  note: Survey discussion of feedback in Sections 7.4, 10.3.
+- source: Recovering-Mathematical-Structure
+  target: Abel-G6
+  role: context
+  reference: '[21]'
+  cited_id: '2612.12010'
+  pages: 8,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=8
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Survey discussion of asymptotic slopes in Section 5.3.
+- source: Recovering-Mathematical-Structure
+  target: Relative-Invariants
+  role: context
+  reference: '[22]'
+  cited_id: '2612.12050'
+  pages: 3,4,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=3
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Survey discussion of difference relations in Sections 2.3, 3.3.
+- source: Recovering-Mathematical-Structure
+  target: Iteration-Information
+  role: context
+  reference: '[23]'
+  cited_id: '2612.12195'
+  pages: 4,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=4
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Survey discussion of iteration data in Section 3.2.
+- source: Recovering-Mathematical-Structure
+  target: Iteration-Successor
+  role: context
+  reference: '[24]'
+  cited_id: '2612.12397'
+  pages: 4,20,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=4
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Survey discussion of successor recovery in Sections 3.2, 10.3.
+- source: Recovering-Mathematical-Structure
+  target: Relative-Arithmetic
+  role: context
+  reference: '[25]'
+  cited_id: '2612.12152'
+  pages: 3,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=3
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Survey discussion of relative arithmetic in Section 3.1.
+- source: Recovering-Mathematical-Structure
+  target: Abel-G4-G7
+  role: context
+  reference: '[26]'
+  cited_id: '2612.13354'
+  pages: 8,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=8
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Survey discussion of criteria for multiplication in Section 5.3.
+- source: Recovering-Mathematical-Structure
+  target: Abel-G9
+  role: context
+  reference: '[27]'
+  cited_id: '2612.13465'
+  pages: 10,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=10
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Survey discussion of sparse interpolation in Section 5.5.
+- source: Recovering-Mathematical-Structure
+  target: Abel-G8
+  role: context
+  reference: '[28]'
+  cited_id: '2612.13434'
+  pages: 7,8,9,20,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=7
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Survey discussion of quasianalyticity in Sections 5.1, 5.3, 5.5, 10.3.
+- source: Recovering-Mathematical-Structure
+  target: Abel-G10
+  role: context
+  reference: '[29]'
+  cited_id: '2701.00083'
+  pages: 7,8,9,10,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=7
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Survey discussion of bounded shifts in Sections 5.1, 5.4, 5.5.
+- source: Recovering-Mathematical-Structure
+  target: Abel-G11
+  role: proof
+  reference: '[30]'
+  cited_id: '2701.00111'
+  pages: 6,7,8,9,10,20,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=6
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Corollary 5.2 uses the uniform finite rank of unary boundaries from Theorem 1.1 to exclude multiplication.
+- source: Recovering-Mathematical-Structure
+  target: Abel-G5
+  role: context
+  reference: '[31]'
+  cited_id: '2701.00227'
+  pages: 8,10,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=8
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Survey discussion of growth tests in Sections 5.3, 5.5.
+- source: Recovering-Mathematical-Structure
+  target: Iteration-Dimension
+  role: rederived
+  reference: '[32]'
+  cited_id: '2701.00740'
+  pages: 10,11,12,20,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=10
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Section 6.2 reconstructs the lower bound and the root-selection argument for Theorem 2.1.
+- source: Recovering-Mathematical-Structure
+  target: Iteration-Radicals
+  role: context
+  reference: '[33]'
+  cited_id: '2701.00783'
+  pages: 10,11,12,20,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=10
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Survey discussion of radical realizations in Sections 6.1, 6.3, 6.4, 10.3.
+- source: Recovering-Mathematical-Structure
+  target: Frequency-Erasures
+  role: proof
+  reference: '[34]'
+  cited_id: '2701.00909'
+  pages: 2,18,19,20,21
+  passage: https://hexagonmath.org/pdf/2701.00948v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
+  note: Section 9.4 uses Theorems 1.2 and 1.3 and Proposition 6.1 for the threshold comparison and the
+    quartic example. The outer-window calculation is also explained directly.

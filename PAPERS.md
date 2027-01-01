@@ -2,6 +2,11 @@
 
 [Home](README.md) · [BibTeX](references.bib) · [AI disclosures](AI-DISCLOSURE.md)
 
+## [Surveys](topics/surveys.md)
+
+**Recovering Mathematical Structure from Partial Information: Relative quantities, iteration, rigidity, and statistical identification**  
+[2701.00948v1](https://hexagonmath.org/2701.00948v1) · [PDF](https://hexagonmath.org/pdf/2701.00948v1) · BibTeX `Kato2027RecoveringMathematicalStructure`
+
 ## [Kneser tetration and its applications](topics/tetration.md)
 
 **Abel functions for exponential maps: Kneser's construction, sharp growth and analytic dependence**  

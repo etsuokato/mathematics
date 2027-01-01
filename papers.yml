@@ -2,6 +2,10 @@ author: Kato, Etsuo
 orcid: 0009-0009-4172-0817
 contact: etsuokato.r@gmail.com
 topics:
+  surveys:
+    name: Surveys
+    guide: Start with the reading guide on page 21 to find a section by question, then follow its references
+      to the original proofs.
   tetration:
     name: Kneser tetration and its applications
     guide: Start with the normalized Abel coordinate. The Lie algebra and Bayesian papers use its height derivative
@@ -36,6 +40,21 @@ topics:
     name: Realizations of analytic orbits
     guide: How many state coordinates are needed to reproduce a convergent orbit? Compare semialgebraic and rational updates and see how the coefficient field affects the answer. Then ask which orbits can be reproduced using square roots or more general radicals.
 papers:
+- key: Kato2027RecoveringMathematicalStructure
+  hexagon: 2701.00948v1
+  year: 2027
+  topic: surveys
+  title: 'Recovering Mathematical Structure from Partial Information: Relative quantities, iteration, rigidity, and statistical identification'
+  summary: What can we recover from comparisons, iterates or incomplete observations? This survey of 34 papers
+    explains how a change of coordinates can reveal a real exponential field while leaving multiplication
+    of the original variables undefinable. It also compares the state dimension of analytic orbits,
+    identification of information costs, and the effect of missing samples on moment and frequency recovery.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: >-
+    ChatGPT (GPT-6.3 Astra), including Codex, helped organize the survey, compare sources, develop illustrative arguments and questions, draft and revise the text, prepare the TeX source and PDF, and check the bibliography. Claude Opus 5.6 and Gemini 3.1 Pro reviewed the manuscript and checked the formatting. The frequency erasure problem arose while preparing the survey. Claude Opus 5.6 suggested the period-five example and the count of empty windows. The [frequency erasures paper](https://hexagonmath.org/2701.00909v1) gives the proofs and details of that investigation.
+
+    [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00948v1#page=21)
 - key: Kato2026Abel
   hexagon: 2612.06091v2
   year: 2026

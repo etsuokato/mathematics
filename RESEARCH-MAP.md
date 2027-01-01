@@ -2,6 +2,8 @@
 
 [Catalogue](README.md) · [All papers](PAPERS.md)
 
+The [survey](https://hexagonmath.org/2701.00948v1) connects all seven research areas. Its [reading guide](https://hexagonmath.org/pdf/2701.00948v1#page=21) pairs each question with the relevant sections and papers. The [citation and dependency map](DEPENDENCIES.md#recovering-mathematical-structure) identifies which results the survey uses in its arguments.
+
 These reading routes follow mathematical questions. A link indicates a connection in subject matter and need not indicate a proof dependency.
 
 ## What does a change of coordinate reveal?
