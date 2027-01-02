@@ -2,7 +2,7 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**36 papers · 125 citation pairs · 2 January 2027**
+**37 papers · 138 citation pairs · 2 January 2027**
 
 To find the results a paper uses, start with its **Proof** and **Hypothesis** columns. Follow the paper name for the cited results and links to the relevant PDF pages. The reverse index under each paper lists all papers that cite it.
 
@@ -12,13 +12,13 @@ Each row in the index starts with the citing paper. Each pair has one primary ro
 
 | Role | Pairs | Meaning |
 |---|---:|---|
-| Proof | 46 | A proof or derivation uses a cited result. |
+| Proof | 52 | A proof or derivation uses a cited result. |
 | Hypothesis | 4 | A cited result verifies a hypothesis for a particular case. |
-| Rederived | 16 | The paper also derives the result or the part it needs. |
+| Rederived | 21 | The paper also derives the result or the part it needs. |
 | Application | 6 | An example, interpretation or follow-up observation uses or illustrates the result. |
-| Context | 53 | The citation identifies background, a comparison, notation or a method. |
+| Context | 55 | The citation identifies background, a comparison, notation or a method. |
 
-The 46 proof links and 4 hypothesis links form an acyclic graph. For example, [Abel](#abel), [Exceptional](#exceptional) and [Bayesian](#bayesian) cite one another. Exceptional and Bayesian both use results from Abel. Exceptional gives a probabilistic interpretation after proving Theorem 5, and Bayesian cites that theorem in a closing observation about Lie algebras.
+The 52 proof links and 4 hypothesis links form an acyclic graph. For example, [Abel](#abel), [Exceptional](#exceptional) and [Bayesian](#bayesian) cite one another. Exceptional and Bayesian both use results from Abel. Exceptional gives a probabilistic interpretation after proving Theorem 5, and Bayesian cites that theorem in a closing observation about Lie algebras.
 
 **Indirect inputs** are papers reachable through two or more proof or hypothesis links, excluding direct inputs. A path alone does not establish that the same theorem is needed at every step.
 
@@ -62,6 +62,7 @@ The 46 proof links and 4 hypothesis links form an acyclic graph. For example, [A
 | [Frequency-Erasures](#frequency-erasures) | — | — | 1 |
 | [Recovering-Mathematical-Structure](#recovering-mathematical-structure) | [Abel-G11](#abel-g11), [Frequency-Erasures](#frequency-erasures) | — | 34 |
 | [Relative-Entropy-Survey](#relative-entropy-survey) | [KL-I2](#kl-i2) | — | 7 |
+| [Abel-Transitions-Survey](#abel-transitions-survey) | [Abel-G6](#abel-g6), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5) | — | 13 |
 
 ## Evidence by paper
 
@@ -72,7 +73,7 @@ The heading links in the index lead to the versions examined. Reference labels l
 **Abel functions for exponential maps: Kneser's construction, sharp growth and analytic dependence**  
 [2612.06091v2](https://hexagonmath.org/2612.06091v2) · `Kato2026Abel`
 
-**Cited by** [Exceptional](#exceptional), [Bayesian](#bayesian), [Change-of-Base](#change-of-base), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Exceptional](#exceptional), [Bayesian](#bayesian), [Change-of-Base](#change-of-base), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** —
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -131,7 +132,7 @@ The heading links in the index lead to the versions examined. Reference labels l
 **Change of base in tetration defines the integers**  
 [2612.08229v2](https://hexagonmath.org/2612.08229v2) · `Kato2026Integers`
 
-**Cited by** [IterationPairs-C](#iterationpairs-c), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [IterationPairs-C](#iterationpairs-c), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** —
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -217,7 +218,7 @@ This paper cites no other paper in this collection.
 **Scales of exponential Abel transitions: Uniform recovery of the unit and criteria for multiplication**  
 [2612.10405v2](https://hexagonmath.org/2612.10405v2) · `Kato2026AbelTransitions`
 
-**Cited by** [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -246,7 +247,7 @@ This paper cites no other paper in this collection.
 **Beyond the halving scale of exponential Abel transitions**  
 [2612.10576v2](https://hexagonmath.org/2612.10576v2) · `Kato2026BeyondHalvingScale`
 
-**Cited by** [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -275,7 +276,7 @@ This paper cites no other paper in this collection.
 **Interpreting the real exponential field and recovering parameters from Abel transitions**  
 [2612.10843v2](https://hexagonmath.org/2612.10843v2) · `Kato2026AbelParameterRecovery`
 
-**Cited by** [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -367,7 +368,7 @@ This paper cites no other paper in this collection.
 **Definable families of slopes and centralizers of Abel time changes**  
 [2612.12010v2](https://hexagonmath.org/2612.12010v2) · `Kato2026AbelCentralizers`
 
-**Cited by** [Abel-G4-G7](#abel-g4-g7), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Abel-G4-G7](#abel-g4-g7), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** [Abel](#abel), [Change-of-Base](#change-of-base)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -448,7 +449,7 @@ This paper cites no other paper in this collection.
 **Recovering multiplication from Abel transitions via invariant sets and difference relations**  
 [2612.13354v1](https://hexagonmath.org/2612.13354v1) · `Kato2026AbelInvariantSets`
 
-**Cited by** [Abel-G9](#abel-g9), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Abel-G9](#abel-g9), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -468,7 +469,7 @@ This paper cites no other paper in this collection.
 **Sparse interpolation of Abel transitions and the o-minimal two-group question**  
 [2612.13465v1](https://hexagonmath.org/2612.13465v1) · `Kato2026SparseAbel`
 
-**Cited by** [Abel-G10](#abel-g10), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Abel-G10](#abel-g10), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -485,7 +486,7 @@ This paper cites no other paper in this collection.
 **Quasianalytic phases and uniform level bounds for translates of Abel transitions**  
 [2612.13434v1](https://hexagonmath.org/2612.13434v1) · `Kato2026QuasianalyticAbel`
 
-**Cited by** [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** [Abel](#abel)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -501,7 +502,7 @@ This paper cites no other paper in this collection.
 **Finite Abel shifts and the o-minimal two-group question**  
 [2701.00083v1](https://hexagonmath.org/2701.00083v1) · `Kato2027FiniteAbelShifts`
 
-**Cited by** [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** —
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -515,7 +516,7 @@ This paper cites no other paper in this collection.
 **Definable sets and multiplication for exponential Abel transitions**  
 [2701.00111v1](https://hexagonmath.org/2701.00111v1) · `Kato2027DefinableAbelTransitions`
 
-**Cited by** [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** [Abel](#abel), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -534,7 +535,7 @@ This paper cites no other paper in this collection.
 **Growth tests on finite intervals and rigidity of interpolation for Abel transitions**  
 [2701.00227v1](https://hexagonmath.org/2701.00227v1) · `Kato2027AbelGrowthTests`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** [Abel](#abel), [Abel-G4-G7](#abel-g4-g7)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -596,7 +597,7 @@ This paper cites no other paper in this collection.
 **Recovering Mathematical Structure from Partial Information: Relative quantities, iteration, rigidity, and statistical identification**  
 [2701.00948v1](https://hexagonmath.org/2701.00948v1) · `Kato2027RecoveringMathematicalStructure`
 
-**Cited by** [Relative-Entropy-Survey](#relative-entropy-survey)  
+**Cited by** [Relative-Entropy-Survey](#relative-entropy-survey), [Abel-Transitions-Survey](#abel-transitions-survey)  
 **Indirect inputs** [Abel](#abel), [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -655,5 +656,31 @@ This paper cites no other paper in this collection.
 | [19](https://hexagonmath.org/pdf/2701.01472v1#page=41) | [KL-J2](#kl-j2) · Unversioned | Rederived | [1,27,28,31,39,40](https://hexagonmath.org/pdf/2701.01472v1#page=27) | Section 10 rederives the characterization of vanishing sensitivity on distant tilt intervals and the directional example (Theorem 3 and Proposition 4). |
 | [20](https://hexagonmath.org/pdf/2701.01472v1#page=41) | [KL-I3](#kl-i3) · Unversioned | Rederived | [1,8,35,36,37,38,39](https://hexagonmath.org/pdf/2701.01472v1#page=36) | Section 12 rederives the recurrent calibration criterion and the reward compatibility equations (Proposition 6 and Theorem 2) and compares conditioning as in Proposition 5. |
 | [S](https://hexagonmath.org/pdf/2701.01472v1#page=41) | [Recovering-Mathematical-Structure](#recovering-mathematical-structure) · Unversioned | Context | [1,39](https://hexagonmath.org/pdf/2701.01472v1#page=39) | Section 1 adopts the numbering of the broader overview. Section 13.1 explains its contextual role. |
+
+[Back to index](#index)
+
+### Abel-Transitions-Survey
+
+**Abel Transitions and the Limits of Arithmetic Recovery**  
+[2701.01474v1](https://hexagonmath.org/2701.01474v1) · `Kato2027AbelTransitionsSurvey`
+
+**Cited by** —  
+**Indirect inputs** [Abel](#abel), [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7)
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [1](https://hexagonmath.org/pdf/2701.01474v1#page=36) | [Abel](#abel) · Unversioned | Context | [3,35](https://hexagonmath.org/pdf/2701.01474v1#page=3) | Section 2.1 places the Abel equation in the setting of fractional iteration. The explicit pair is constructed in the survey. |
+| [5](https://hexagonmath.org/pdf/2701.01474v1#page=36) | [Change-of-Base](#change-of-base) · Unversioned | Rederived | [2,4,5,7,32,35](https://hexagonmath.org/pdf/2701.01474v1#page=7) | Theorem 3.4 gives the complex preimage argument for nowhere analyticity of the periodic drift. Section 2.2 compares what two separate tetrations define. |
+| [11](https://hexagonmath.org/pdf/2701.01474v1#page=36) | [Abel-G](#abel-g) · Unversioned | Rederived | [2,5,6,7,8,13,32,35](https://hexagonmath.org/pdf/2701.01474v1#page=6) | Proposition 3.2 derives the periodic limit and residual estimate from the increment bounds. Theorem 3.5 reconstructs the time unit. |
+| [13](https://hexagonmath.org/pdf/2701.01474v1#page=36) | [Abel-G2](#abel-g2) · Unversioned | Rederived | [13,32,35](https://hexagonmath.org/pdf/2701.01474v1#page=13) | Section 6.2 proves the slow-clock criterion of Theorem 11 by ordering the first visits of fractional parts to intervals. |
+| [15](https://hexagonmath.org/pdf/2701.01474v1#page=36) | [Abel-G3](#abel-g3) · Unversioned | Rederived | [2,9,10,11,12,14,32,35](https://hexagonmath.org/pdf/2701.01474v1#page=10) | Sections 4–5 recover the exponential on the slope field and the ordered parameters (Theorems 2 and 7), then establish the primitive criterion (Theorem 6). |
+| [21](https://hexagonmath.org/pdf/2701.01474v1#page=36) | [Abel-G6](#abel-g6) · Unversioned | Proof | [15,32,33,34,35](https://hexagonmath.org/pdf/2701.01474v1#page=15) | Section 6.5 applies the finite-slope bound of Theorem 2 to conjugated dilation germs to derive the criterion of Corollary 5. |
+| [26](https://hexagonmath.org/pdf/2701.01474v1#page=36) | [Abel-G4-G7](#abel-g4-g7) · Unversioned | Rederived | [5,15,29,32,35](https://hexagonmath.org/pdf/2701.01474v1#page=29) | Section 12.2 obtains the constant-error conclusion of Theorem 2.2 by interlacing under the stronger boundary bound. Section 6.5 compares the invariant-set criterion. |
+| [27](https://hexagonmath.org/pdf/2701.01474v1#page=36) | [Abel-G9](#abel-g9) · Unversioned | Proof | [23,25,27,32,35](https://hexagonmath.org/pdf/2701.01474v1#page=27) | Section 11.3 uses Proposition 2.6 to obtain the orbit successor and definability of the exponential in the interpolation base. |
+| [28](https://hexagonmath.org/pdf/2701.01474v1#page=36) | [Abel-G8](#abel-g8) · Unversioned | Proof | [5,15,16,17,32,34,35](https://hexagonmath.org/pdf/2701.01474v1#page=16) | Sections 7.1–7.2 use the inverse-branch conjugacy and the common quasianalytic weight of Theorem 1 in explaining the analytic input. The translate bound of Theorem 3 is quoted for comparison. |
+| [29](https://hexagonmath.org/pdf/2701.01474v1#page=36) | [Abel-G10](#abel-g10) · Unversioned | Proof | [2,16,17,18,19,20,21,23,25,26,31,32,33,35](https://hexagonmath.org/pdf/2701.01474v1#page=16) | Theorem 3.1 supplies the exponentially bounded base for bounded shifts in Input 7.1. Section 11.1 uses this one-coordinate result for the two-group argument. |
+| [30](https://hexagonmath.org/pdf/2701.01474v1#page=36) | [Abel-G11](#abel-g11) · Unversioned | Proof | [2,16,17,18,19,23,24,26,29,30,32,34,35](https://hexagonmath.org/pdf/2701.01474v1#page=16) | Input 7.1 uses Theorem 3.1 for the joint base with conjugacy. Sections 8–10 derive the boundary bound from this input and transfer it to the time line. |
+| [31](https://hexagonmath.org/pdf/2701.01474v1#page=36) | [Abel-G5](#abel-g5) · Unversioned | Proof | [13,14,27,28,29,30,31,32,34,35](https://hexagonmath.org/pdf/2701.01474v1#page=27) | Section 11.3 uses Theorems B.1 and B.5 and Corollary B.7 for the order cut. Section 13 uses the crossing estimate of Proposition 12.3. The boundary proof in Sections 8–10 is independent of these results. |
+| [S](https://hexagonmath.org/pdf/2701.01474v1#page=37) | [Recovering-Mathematical-Structure](#recovering-mathematical-structure) · Unversioned | Context | [32,35](https://hexagonmath.org/pdf/2701.01474v1#page=32) | Section 14.1 relates this survey to Section 5 of the collection overview. The numerical citation labels follow that overview. |
 
 [Back to index](#index)

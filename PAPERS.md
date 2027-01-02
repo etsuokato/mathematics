@@ -10,6 +10,9 @@
 **Identifying Relative Entropy from Constrained Choice**  
 [2701.01472v1](https://hexagonmath.org/2701.01472v1) · [PDF](https://hexagonmath.org/pdf/2701.01472v1) · BibTeX `Kato2027RelativeEntropySurvey`
 
+**Abel Transitions and the Limits of Arithmetic Recovery**  
+[2701.01474v1](https://hexagonmath.org/2701.01474v1) · [PDF](https://hexagonmath.org/pdf/2701.01474v1) · BibTeX `Kato2027AbelTransitionsSurvey`
+
 ## [Kneser tetration and its applications](topics/tetration.md)
 
 **Abel functions for exponential maps: Kneser's construction, sharp growth and analytic dependence**  

@@ -12,6 +12,8 @@ Start with [Kneser tetration](topics/tetration.md). The normalized Abel coordina
 
 [Definability and iteration](topics/definability.md) asks when comparing two descriptions of iteration makes the integers definable. [Abel transitions](topics/transitions.md) separates three further questions. Can one recover the unit, define multiplication or interpret an exponential field and recover its parameters?
 
+The [Abel transitions survey](https://hexagonmath.org/2701.01474v1) explains why [interpreting the real exponential field](https://hexagonmath.org/pdf/2701.01474v1#page=10) still leaves [multiplication of times undefinable](https://hexagonmath.org/pdf/2701.01474v1#page=25) for analytic coordinates. Its [citation map](DEPENDENCIES.md#abel-transitions-survey) identifies the analytic results used in the proof.
+
 ## How much can a finite observation determine?
 
 [Period and frequency recovery](topics/frequency.md) compares sampling at all phases with observing one finite window. The distinction matters when a polynomial trend can obscure the oscillation.

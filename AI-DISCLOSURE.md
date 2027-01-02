@@ -24,6 +24,15 @@ ChatGPT (GPT-6.3 Astra), including Codex, helped organize the survey, compare so
 ChatGPT (GPT-6.3 Astra), including the use of Codex, was used to investigate prior work, rederive and check arguments, develop examples, draft and revise this survey, and prepare and check the LaTeX source and PDF. Anthropic Claude Opus 5.6 and Google Gemini 3.1 Pro supplied AI reviews of three successive drafts and checked the formatting of three later drafts. The revision draws on their comments, including the comparison with the normalized least-squares bound in [18], the clarification of the half-line estimate in §8, the comparison with inertial updating, the hypotheses of the spline estimate, and the orientation of KL in the comparison table. The uniform-prior example in §2.3 was suggested by Claude Opus 5.6. The proof checks are AI-assisted mathematical derivations. They do not constitute independent human peer review or formal verification.
 [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01472v1#page=41)
 
+### Kato2027AbelTransitionsSurvey
+
+[Abel Transitions and the Limits of Arithmetic Recovery](https://hexagonmath.org/2701.01474v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT (GPT-6.3 Astra) was used for literature comparison, mathematical derivations, proof checks, examples, drafting and revision. Codex was used to prepare and check the LaTeX source and PDF. Claude Opus 5.6 and Gemini 3.1 Pro reviewed three successive drafts and checked the typography and formatting of three subsequent drafts. Their comments informed corrections to cross-references and revisions of the historical discussion, notation and proof details. The manuscript is primarily AI-generated.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01474v1#page=35)
+
 ## Kneser tetration and its applications
 
 ### Kato2026Abel
