@@ -7,13 +7,15 @@ import sys
 import tempfile
 import unittest
 
+import yaml
+
 ROOT = Path(__file__).resolve().parent
 OTHER = "sample" + "@" + "example.invalid"
-PUBLIC = "etsuokato.r@gmail.com"
+PUBLIC = yaml.safe_load((ROOT / "papers.yml").read_text(encoding="utf-8"))["contact"]
 BOT = "sample" + "@users.noreply.github.com"
 
 
-class CatalogueChecks(unittest.TestCase):
+class BuildCase(unittest.TestCase):
     def setUp(self):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
@@ -41,6 +43,8 @@ class CatalogueChecks(unittest.TestCase):
         subprocess.run(["git", *args], cwd=self.root, env=self.env,
                        capture_output=True, check=True)
 
+
+class CatalogueChecks(BuildCase):
     def test_build_and_stale_output(self):
         self.run_cli()
         self.run_cli("--check")
@@ -140,6 +144,119 @@ class CatalogueChecks(unittest.TestCase):
             self.git("commit", "--allow-empty", "-qm", "Test identity")
             self.env[key] = BOT
             self.run_cli("--check-commit", "HEAD", error="noreply")
+
+
+class DependencyChecks(BuildCase):
+    """A cites B. B uses C, D and E, but A needs only C and a condition from D."""
+
+    def setUp(self):
+        super().setUp()
+        self.path = self.root / "dependencies.yml"
+        catalogue = yaml.safe_load((self.root / "papers.yml").read_text(encoding="utf-8"))
+        self.dep = yaml.safe_load(self.path.read_text(encoding="utf-8"))
+
+        # Retain catalogue metadata, replacing the publication graph in the copy.
+        nodes = {}
+        catalogue["papers"] = []
+        for i, name in enumerate("ABCDE", 1):
+            record = dict(key=name, hexagon=f"2501.{i:05d}v2", title=f"Example {name}")
+            catalogue["papers"].append(dict(
+                record, topic=next(iter(catalogue["topics"])), year=2025,
+                summary="Example", text_origin="Example", human_understanding="Example",
+                ai="Example"))
+            nodes[name] = dict(record, cited_by=[], indirect_candidates=[],
+                               confirmed_proof=[], confirmed_hypothesis=[], excluded=[])
+        self.write_yaml(self.root / "papers.yml", catalogue)
+        nodes["A"].update(indirect_candidates=["C", "D", "E"], confirmed_proof=["C"],
+                          confirmed_hypothesis=["D"], excluded=["E"])
+        self.review = dict(chain=["A", "B"], proof=["C"], hypothesis=["D"], stop=["E"],
+                           reason="Theorem 1 uses C under a condition from D. Only Theorem 2 uses E.")
+        self.dep.update(papers=nodes, citations=[], reviews=[self.review],
+                        reviewed_versions={n: p["hexagon"] for n, p in nodes.items()})
+        self.add_citation("A", "B")
+        for target in "CDE":
+            self.add_citation("B", target)
+        self.reverse = self.add_citation("B", "A", role="context")
+        self.write_yaml(self.path, self.dep)
+        self.run_cli()
+
+    @staticmethod
+    def write_yaml(path, data):
+        path.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True), encoding="utf-8")
+
+    def add_citation(self, source, target, role="proof"):
+        nodes = self.dep["papers"]
+        pdf = f"https://hexagonmath.org/pdf/{nodes[source]['hexagon']}#page="
+        entry = dict(source=source, target=target, role=role, reference=f"[{target}]",
+                     cited_id=nodes[target]["hexagon"], pages="1", passage=pdf + "1",
+                     bibliography=pdf + "2", note="Example citation")
+        nodes[target]["cited_by"].append(source)
+        self.dep["citations"].append(entry)
+        return entry
+
+    def reject(self, error):
+        self.write_yaml(self.path, self.dep)
+        self.run_cli("--check", error=error)
+
+    def test_missing_review(self):
+        self.dep["reviews"].clear()
+        self.reject("missing theorem review")
+
+    def test_duplicate_review(self):
+        self.dep["reviews"].append(self.review.copy())
+        self.reject("duplicate or incomplete theorem review")
+
+    def test_empty_reason(self):
+        self.review["reason"] = ""
+        self.reject("duplicate or incomplete theorem review")
+
+    def test_conflicting_branch_decisions(self):
+        self.review["proof"].append("E")
+        self.reject("inconsistent dependency list")
+
+    def test_missing_branch_decision(self):
+        self.review["stop"].clear()
+        self.reject("inconsistent dependency list")
+
+    def test_excluded_candidate_as_proof(self):
+        self.dep["papers"]["A"]["confirmed_proof"].append("E")
+        self.reject("inconsistent dependency list")
+
+    def test_missing_hypothesis_input(self):
+        self.dep["papers"]["A"]["confirmed_hypothesis"].clear()
+        self.reject("inconsistent dependency list")
+
+    def test_stale_reviewed_version(self):
+        self.dep["reviewed_versions"]["B"] = "2501.00002v1"
+        self.reject("release changed")
+
+    def test_missing_reverse_citation(self):
+        self.dep["papers"]["A"]["cited_by"].clear()
+        self.reject("inconsistent dependency list")
+
+    def test_dependency_cycle(self):
+        self.reverse["role"] = "proof"
+        self.reject("dependency cycle")
+
+    def test_incorrect_pdf_source(self):
+        self.reverse["passage"] = self.dep["citations"][0]["passage"]
+        self.reject("incorrect PDF source")
+
+    def test_unexpected_review_field(self):
+        self.review["secret"] = "example"
+        self.reject("unexpected fields")
+
+    def test_unapproved_email_in_reason(self):
+        self.review["reason"] = OTHER
+        self.reject("unapproved email")
+
+    def test_stale_dependency_markdown(self):
+        self.run_cli("--check")
+        output = self.root / "DEPENDENCIES.md"
+        self.assertIn(self.review["reason"], output.read_text(encoding="utf-8"))
+        output.write_text("old", encoding="utf-8")
+        self.run_cli("--check", error="Regenerate DEPENDENCIES.md")
+        self.assertEqual(output.read_text(encoding="utf-8"), "old")
 
 
 if __name__ == "__main__":
