@@ -2,7 +2,7 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**41 papers · 157 citation pairs · 2027-01-02**
+**42 papers · 159 citation pairs · 2027-01-02**
 
 Across 321 paths, the paper graph gives **37 indirect candidates**. The theorem review found **10 proof inputs**, **1 hypothesis-only input** and **26 exclusions**.
 
@@ -20,7 +20,7 @@ For a new release, update the citation data and review each affected chain in [d
 
 | Role | Pairs | Meaning |
 |---|---:|---|
-| Proof | 57 | A proof or derivation uses a cited result. |
+| Proof | 59 | A proof or derivation uses a cited result. |
 | Hypothesis | 4 | A cited result verifies a hypothesis for a particular case. |
 | Rederived | 29 | The paper also derives the result or the part it needs. |
 | Application | 6 | An example, interpretation or follow-up observation uses or illustrates the result. |
@@ -71,6 +71,7 @@ For a new release, update the citation data and review each affected chain in [d
 | [Relative-Arithmetic-Survey](#relative-arithmetic-survey) | [Abel](#abel), [Change-of-Base](#change-of-base), [IterationPairs-C](#iterationpairs-c), [Iteration-Successor](#iteration-successor), [Abel-G11](#abel-g11) | — | 7 | [Abel-G](#abel-g), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10) | — | 10 |
 | [Iteration-Delays](#iteration-delays) | — | — | 0 | — | — | 0 |
 | [Iteration-Reconstruction](#iteration-reconstruction) | — | — | 0 | — | — | 3 |
+| [Iteration-RealRoots](#iteration-realroots) | [Iteration-Dimension](#iteration-dimension), [Iteration-Radicals](#iteration-radicals) | — | 0 | — | — | 2 |
 
 ## Evidence by paper
 
@@ -710,7 +711,7 @@ No indirect candidates.
 **Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits**  
 [2701.00740v1](https://hexagonmath.org/2701.00740v1) · `Kato2027IterationDimension`
 
-**Cited by** [Iteration-Radicals](#iteration-radicals), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)
+**Cited by** [Iteration-Radicals](#iteration-radicals), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Iteration-RealRoots](#iteration-realroots)
 
 No indirect candidates.
 
@@ -723,7 +724,7 @@ This paper cites no other paper in this collection.
 **Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures**  
 [2701.00783v1](https://hexagonmath.org/2701.00783v1) · `Kato2027IterationRadicals`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure)
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Iteration-RealRoots](#iteration-realroots)
 
 No indirect candidates.
 
@@ -964,5 +965,21 @@ No indirect candidates.
 | [1](https://hexagonmath.org/pdf/2701.01621v1#page=10) | [Iteration-Information](#iteration-information) · Unversioned | Context | [1](https://hexagonmath.org/pdf/2701.01621v1#page=1) | Section 1 compares separately named graphs and variable bases with iteration tables. No proof uses the earlier results. |
 | [2](https://hexagonmath.org/pdf/2701.01621v1#page=10) | [Relative-Arithmetic](#relative-arithmetic) · Unversioned | Context | [1](https://hexagonmath.org/pdf/2701.01621v1#page=1) | Section 1 cites Propositions 1 and 16 on reusable outputs. Section 3 gives its own composition test for a faithful action. |
 | [7](https://hexagonmath.org/pdf/2701.01621v1#page=10) | [Iteration-Delays](#iteration-delays) · Unversioned | Rederived | [2, 6, 8–9](https://hexagonmath.org/pdf/2701.01621v1#page=6) | Theorem 5.4 adapts the chain argument of Theorem 6.1 and proves the parameter count for more general offsets. Section 7 compares Theorems 1.1, 6.1 and 9.2. It derives the needed direction of the chain comparison directly and proves Corollary 7.2 via Proposition 7.1. |
+
+[Back to index](#index)
+
+### Iteration-RealRoots
+
+**Bounded-Degree Real Root Selection in Analytic Orbit Realization**  
+[2701.01640v1](https://hexagonmath.org/2701.01640v1) · `Kato2027IterationRealRoots`
+
+**Cited by** —
+
+No indirect candidates.
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [1](https://hexagonmath.org/pdf/2701.01640v1#page=8) | [Iteration-Dimension](#iteration-dimension) · Unversioned | Proof | [1, 4](https://hexagonmath.org/pdf/2701.01640v1#page=4) | Proposition 3.3 uses Theorem 2.1 to deduce finite transcendence degree from a semialgebraic realization. Section 1 states the same necessity for bounded-degree root selection. |
+| [2](https://hexagonmath.org/pdf/2701.01640v1#page=8) | [Iteration-Radicals](#iteration-radicals) · Unversioned | Proof | [1–7](https://hexagonmath.org/pdf/2701.01640v1#page=4) | Corollary 3.2 uses Lemma 8.4 and its proof to preserve the allowed radical primes. Lemma 5.1 invokes Proposition 3.1 for the shift inclusion and group embedding used in Theorem 5.2. Theorem 3.1 adapts Theorem 8.5. Theorem 4.2 extends the examples in Lemma 6.3 and Proposition 6.5. Section 5 compares Theorems 4.1 and 8.2. |
 
 [Back to index](#index)

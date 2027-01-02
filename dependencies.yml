@@ -475,6 +475,7 @@ papers:
     cited_by:
     - Iteration-Radicals
     - Recovering-Mathematical-Structure
+    - Iteration-RealRoots
     indirect_candidates: []
     confirmed_proof: []
     confirmed_hypothesis: []
@@ -485,6 +486,7 @@ papers:
     title: Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures
     cited_by:
     - Recovering-Mathematical-Structure
+    - Iteration-RealRoots
     indirect_candidates: []
     confirmed_proof: []
     confirmed_hypothesis: []
@@ -606,6 +608,15 @@ papers:
     key: Kato2027IterationReconstruction
     hexagon: 2701.01621v1
     title: What Can an Iteration Table Recover? Time, Updates and Arithmetic
+    cited_by: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
+  Iteration-RealRoots:
+    key: Kato2027IterationRealRoots
+    hexagon: 2701.01640v1
+    title: Bounded-Degree Real Root Selection in Analytic Orbit Realization
     cited_by: []
     indirect_candidates: []
     confirmed_proof: []
@@ -2136,6 +2147,24 @@ citations:
   passage: https://hexagonmath.org/pdf/2701.01621v1#page=6
   bibliography: https://hexagonmath.org/pdf/2701.01621v1#page=10
   note: Theorem 5.4 adapts the chain argument of Theorem 6.1 and proves the parameter count for more general offsets. Section 7 compares Theorems 1.1, 6.1 and 9.2. It derives the needed direction of the chain comparison directly and proves Corollary 7.2 via Proposition 7.1.
+- source: Iteration-RealRoots
+  target: Iteration-Dimension
+  role: proof
+  reference: '[1]'
+  cited_id: '2701.00740'
+  pages: 1, 4
+  passage: https://hexagonmath.org/pdf/2701.01640v1#page=4
+  bibliography: https://hexagonmath.org/pdf/2701.01640v1#page=8
+  note: Proposition 3.3 uses Theorem 2.1 to deduce finite transcendence degree from a semialgebraic realization. Section 1 states the same necessity for bounded-degree root selection.
+- source: Iteration-RealRoots
+  target: Iteration-Radicals
+  role: proof
+  reference: '[2]'
+  cited_id: '2701.00783'
+  pages: 1–7
+  passage: https://hexagonmath.org/pdf/2701.01640v1#page=4
+  bibliography: https://hexagonmath.org/pdf/2701.01640v1#page=8
+  note: Corollary 3.2 uses Lemma 8.4 and its proof to preserve the allowed radical primes. Lemma 5.1 invokes Proposition 3.1 for the shift inclusion and group embedding used in Theorem 5.2. Theorem 3.1 adapts Theorem 8.5. Theorem 4.2 extends the examples in Lemma 6.3 and Proposition 6.5. Section 5 compares Theorems 4.1 and 8.2.
 reviewed_versions:
   Abel: 2612.06091v2
   Exceptional: 2612.06796v2
@@ -2178,6 +2207,7 @@ reviewed_versions:
   Relative-Arithmetic-Survey: 2701.01490v1
   Iteration-Delays: 2701.01584v1
   Iteration-Reconstruction: 2701.01621v1
+  Iteration-RealRoots: 2701.01640v1
 reviews:
 - chain:
   - IterationPairs-C

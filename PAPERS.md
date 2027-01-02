@@ -140,3 +140,6 @@
 
 **Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures**  
 [2701.00783v1](https://hexagonmath.org/2701.00783v1) · [PDF](https://hexagonmath.org/pdf/2701.00783v1) · BibTeX `Kato2027IterationRadicals`
+
+**Bounded-Degree Real Root Selection in Analytic Orbit Realization**  
+[2701.01640v1](https://hexagonmath.org/2701.01640v1) · [PDF](https://hexagonmath.org/pdf/2701.01640v1) · BibTeX `Kato2027IterationRealRoots`

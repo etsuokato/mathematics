@@ -2,11 +2,11 @@
 
 [ORCID 0009-0009-4172-0817](https://orcid.org/0009-0009-4172-0817) · [etsuokato.r@gmail.com](mailto:etsuokato.r@gmail.com)
 
-**41 preprints** in **8 areas**. Each topic includes a reading guide and links to versioned Hexagon records and PDFs. For source files, open the record and select **Download source**.
+**42 preprints** in **8 areas**. Each topic includes a reading guide and links to versioned Hexagon records and PDFs. For source files, open the record and select **Download source**.
 
 [All papers](PAPERS.md) · [BibTeX](references.bib) · [AI use](AI-DISCLOSURE.md) · [Research map](RESEARCH-MAP.md)
 
-**Hexagon versions in this catalogue** · v1 (17) · v2 (22) · v3 (2)
+**Hexagon versions in this catalogue** · v1 (18) · v2 (22) · v3 (2)
 
 ## Browse by topic
 
@@ -19,7 +19,7 @@
 | [Period and frequency recovery](topics/frequency.md) | 3 |
 | [Abel transitions and parameter recovery](topics/transitions.md) | 11 |
 | [Information theory and probability](topics/information.md) | 6 |
-| [Realizations of analytic orbits](topics/realizations.md) | 2 |
+| [Realizations of analytic orbits](topics/realizations.md) | 3 |
 
 ## Sources and maintenance
 

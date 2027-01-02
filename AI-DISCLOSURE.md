@@ -382,3 +382,12 @@ ChatGPT (GPT-6.3 Astra), including the use of Codex, was used throughout the ini
 
 ChatGPT (GPT-6.3 Astra) was used for the initial research, proof development and verification, literature checks, drafting and revision. Work in Codex included preparing and checking the LaTeX source and PDF. ChatGPT developed the descent and recurrence arguments in Lemma 8.4 and Theorem 8.5 and checked and incorporated the proposals described below. Claude Opus 5.6 and Gemini 3.1 Pro provided AI reviews. Claude Opus 5.6 proposed the base-independence argument, the square-root converse, the quartic formula and its use in Section 8.2, the tree-dimension interpretation, the box dimension calculation, the basilica and superattracting examples, the paired cubic examples and the use of ordered real closures. Claude Opus 5.6 subsequently reviewed the descent and recurrence arguments and proposed the reduction to one period.
 [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00783v1#page=16)
+
+### Kato2027IterationRealRoots
+
+[Bounded-Degree Real Root Selection in Analytic Orbit Realization](https://hexagonmath.org/2701.01640v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT (GPT-6.3 Astra) was used throughout the initial research, development and verification of proofs, literature review, drafting and revision. Work in Codex with the same model included checking the ordered tower argument and the solvable case, verifying the examples, checking references, and preparing the LaTeX source and PDF. Claude Opus 5.6 provided AI review of successive drafts, checked the manuscript's formatting, identified related literature, and proposed the refinement using simple sections in Lemma 4.1 and the formula and proof in Theorem 5.2.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01640v1#page=8)

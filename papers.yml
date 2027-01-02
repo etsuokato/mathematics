@@ -44,7 +44,7 @@ topics:
       another characterization via consistency.
   realizations:
     name: Realizations of analytic orbits
-    guide: How many state coordinates are needed to reproduce a convergent orbit? Compare semialgebraic and rational updates and see how the coefficient field affects the answer. Then ask which orbits can be reproduced using square roots or more general radicals.
+    guide: How many state coordinates are needed to reproduce a convergent orbit? Compare semialgebraic and rational updates and see how the coefficient field affects the answer. Then ask which orbits can be reproduced using square roots or more general radicals. For ordered real roots, compare the least polynomial degree with the prime divisors of the successive Galois group orders.
 papers:
 - key: Kato2027RecoveringMathematicalStructure
   hexagon: 2701.00948v1
@@ -889,3 +889,19 @@ papers:
     Google Gemini 3.1 Pro reviewed the first two drafts and suggested clarifications and references.
     ChatGPT verified the proposals, developed elimination for arbitrary offsets and proved the
     density equivalence and the strict loss of definability under projection.
+- key: Kato2027IterationRealRoots
+  hexagon: 2701.01640v1
+  year: 2027
+  topic: realizations
+  title: Bounded-Degree Real Root Selection in Analytic Orbit Realization
+  summary: >-
+    What is the least degree needed to select ordered real roots when reproducing an analytic orbit?
+    The possible finite minima are 1, 2, 3 and every integer from 5 onward.
+    For eventually solvable successive Galois groups, the minimum equals the eventual largest prime
+    divisor of their orders, with value 1 for trivial groups.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: >-
+    ChatGPT (GPT-6.3 Astra) was used throughout the initial research, development and verification of proofs, literature review, drafting and revision. Work in Codex with the same model included checking the ordered tower argument and the solvable case, verifying the examples, checking references, and preparing the LaTeX source and PDF. Claude Opus 5.6 provided AI review of successive drafts, checked the manuscript's formatting, identified related literature, and proposed the refinement using simple sections in Lemma 4.1 and the formula and proof in Theorem 5.2.
+
+    [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01640v1#page=8)
