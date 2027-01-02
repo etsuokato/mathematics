@@ -866,3 +866,26 @@ papers:
     delay sets, isomorphism argument, gcd–lcm reduction, rank bounds, full-table comparison and
     factorial-interval argument. ChatGPT checked these proposals and developed the parameter count,
     the necessity proof for the joint classification, the exact rank proof and the finite game argument.
+- key: Kato2027IterationReconstruction
+  hexagon: 2701.01621v1
+  year: 2027
+  topic: definability
+  title: What Can an Iteration Table Recover? Time, Updates and Arithmetic
+  summary: >-
+    When the rows of an iteration table are translates of one injective sequence, which
+    relations on time can the table define? The greatest common divisor d of the offsets
+    determines the positive shifts definable without parameters. With finitely many parameters,
+    order and addition are recoverable exactly when the normalized offsets have finite arithmetic
+    diameter. In that case, successor, order and addition each require exactly d − 1 parameters.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: >-
+    OpenAI ChatGPT (GPT-6.3 Astra) was used throughout the initial research, proof development
+    and verification, literature review, drafting and revision. OpenAI Codex edited the manuscript,
+    prepared the LaTeX source, compiled the PDF and checked consistency. Anthropic Claude Opus 5.6
+    reviewed four drafts and checked formatting and consistency. It proposed the bounded-difference
+    criterion, coset interchange, extensions beyond monoids, the finite-parameter classification
+    and extensions of the sharp count, a density test and a comparison with projected delays.
+    Google Gemini 3.1 Pro reviewed the first two drafts and suggested clarifications and references.
+    ChatGPT verified the proposals, developed elimination for arbitrary offsets and proved the
+    density equivalence and the strict loss of definability under projection.

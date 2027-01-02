@@ -135,6 +135,14 @@ OpenAI ChatGPT (GPT-6.3 Astra) assisted with mathematical research, proof develo
 
 OpenAI ChatGPT (GPT-6.3 Astra) was used throughout the initial research, proof development and verification, literature checks, drafting and revision. OpenAI Codex was used for manuscript editing, LaTeX preparation, PDF compilation and consistency checks. Anthropic Claude Opus 5.6 and Google Gemini 3.1 Pro reviewed the manuscript, checked proofs and suggested literature. Claude Opus 5.6 also proposed the two-copy encoding, direct order test, extensions to cofinite delay sets, isomorphism argument, gcd–lcm reduction, rank bounds, full-table comparison and factorial-interval argument. ChatGPT checked these proposals and developed the parameter count, the necessity proof for the joint classification, the exact rank proof and the finite game argument.
 
+### Kato2027IterationReconstruction
+
+[What Can an Iteration Table Recover? Time, Updates and Arithmetic](https://hexagonmath.org/2701.01621v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+OpenAI ChatGPT (GPT-6.3 Astra) was used throughout the initial research, proof development and verification, literature review, drafting and revision. OpenAI Codex edited the manuscript, prepared the LaTeX source, compiled the PDF and checked consistency. Anthropic Claude Opus 5.6 reviewed four drafts and checked formatting and consistency. It proposed the bounded-difference criterion, coset interchange, extensions beyond monoids, the finite-parameter classification and extensions of the sharp count, a density test and a comparison with projected delays. Google Gemini 3.1 Pro reviewed the first two drafts and suggested clarifications and references. ChatGPT verified the proposals, developed elimination for arbitrary offsets and proved the density equivalence and the strict loss of definability under projection.
+
 ## Moment problems and quadrature
 
 ### Kato2026MomentDepth

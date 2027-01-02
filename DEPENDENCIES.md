@@ -2,7 +2,7 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**40 papers · 154 citation pairs · 2027-01-02**
+**41 papers · 157 citation pairs · 2027-01-02**
 
 Across 321 paths, the paper graph gives **37 indirect candidates**. The theorem review found **10 proof inputs**, **1 hypothesis-only input** and **26 exclusions**.
 
@@ -22,9 +22,9 @@ For a new release, update the citation data and review each affected chain in [d
 |---|---:|---|
 | Proof | 57 | A proof or derivation uses a cited result. |
 | Hypothesis | 4 | A cited result verifies a hypothesis for a particular case. |
-| Rederived | 28 | The paper also derives the result or the part it needs. |
+| Rederived | 29 | The paper also derives the result or the part it needs. |
 | Application | 6 | An example, interpretation or follow-up observation uses or illustrates the result. |
-| Context | 59 | The citation identifies background, a comparison, notation or a method. |
+| Context | 61 | The citation identifies background, a comparison, notation or a method. |
 
 ## Index
 
@@ -70,6 +70,7 @@ For a new release, update the citation data and review each affected chain in [d
 | [Tetration-Rigidity-Survey](#tetration-rigidity-survey) | — | — | 0 | — | — | 6 |
 | [Relative-Arithmetic-Survey](#relative-arithmetic-survey) | [Abel](#abel), [Change-of-Base](#change-of-base), [IterationPairs-C](#iterationpairs-c), [Iteration-Successor](#iteration-successor), [Abel-G11](#abel-g11) | — | 7 | [Abel-G](#abel-g), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10) | — | 10 |
 | [Iteration-Delays](#iteration-delays) | — | — | 0 | — | — | 0 |
+| [Iteration-Reconstruction](#iteration-reconstruction) | — | — | 0 | — | — | 3 |
 
 ## Evidence by paper
 
@@ -473,7 +474,7 @@ No indirect candidates.
 **Arithmetic from ratios on a common domain**  
 [2612.12152v2](https://hexagonmath.org/2612.12152v2) · `Kato2026RelativeArithmetic`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey), [Iteration-Reconstruction](#iteration-reconstruction)
 
 No indirect candidates.
 
@@ -490,7 +491,7 @@ No indirect candidates.
 **Named iterates and a variable base: limits of arithmetic recovery**  
 [2612.12195v3](https://hexagonmath.org/2612.12195v3) · `Kato2026IterationInformation`
 
-**Cited by** [Iteration-Successor](#iteration-successor), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)
+**Cited by** [Iteration-Successor](#iteration-successor), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey), [Iteration-Reconstruction](#iteration-reconstruction)
 
 No indirect candidates.
 
@@ -941,10 +942,27 @@ No indirect candidates.
 **Recovering Successor from Unlabelled Additive Delays**  
 [2701.01584v1](https://hexagonmath.org/2701.01584v1) · `Kato2027IterationDelays`
 
-**Cited by** —
+**Cited by** [Iteration-Reconstruction](#iteration-reconstruction)
 
 No indirect candidates.
 
 This paper cites no other paper in this collection.
+
+[Back to index](#index)
+
+### Iteration-Reconstruction
+
+**What Can an Iteration Table Recover? Time, Updates and Arithmetic**  
+[2701.01621v1](https://hexagonmath.org/2701.01621v1) · `Kato2027IterationReconstruction`
+
+**Cited by** —
+
+No indirect candidates.
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [1](https://hexagonmath.org/pdf/2701.01621v1#page=10) | [Iteration-Information](#iteration-information) · Unversioned | Context | [1](https://hexagonmath.org/pdf/2701.01621v1#page=1) | Section 1 compares separately named graphs and variable bases with iteration tables. No proof uses the earlier results. |
+| [2](https://hexagonmath.org/pdf/2701.01621v1#page=10) | [Relative-Arithmetic](#relative-arithmetic) · Unversioned | Context | [1](https://hexagonmath.org/pdf/2701.01621v1#page=1) | Section 1 cites Propositions 1 and 16 on reusable outputs. Section 3 gives its own composition test for a faithful action. |
+| [7](https://hexagonmath.org/pdf/2701.01621v1#page=10) | [Iteration-Delays](#iteration-delays) · Unversioned | Rederived | [2, 6, 8–9](https://hexagonmath.org/pdf/2701.01621v1#page=6) | Theorem 5.4 adapts the chain argument of Theorem 6.1 and proves the parameter count for more general offsets. Section 7 compares Theorems 1.1, 6.1 and 9.2. It derives the needed direction of the chain comparison directly and proves Corollary 7.2 via Proposition 7.1. |
 
 [Back to index](#index)

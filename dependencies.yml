@@ -345,6 +345,7 @@ papers:
     cited_by:
     - Recovering-Mathematical-Structure
     - Relative-Arithmetic-Survey
+    - Iteration-Reconstruction
     indirect_candidates: []
     confirmed_proof: []
     confirmed_hypothesis: []
@@ -357,6 +358,7 @@ papers:
     - Iteration-Successor
     - Recovering-Mathematical-Structure
     - Relative-Arithmetic-Survey
+    - Iteration-Reconstruction
     indirect_candidates: []
     confirmed_proof: []
     confirmed_hypothesis: []
@@ -594,6 +596,16 @@ papers:
     key: Kato2027IterationDelays
     hexagon: 2701.01584v1
     title: Recovering Successor from Unlabelled Additive Delays
+    cited_by:
+    - Iteration-Reconstruction
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
+  Iteration-Reconstruction:
+    key: Kato2027IterationReconstruction
+    hexagon: 2701.01621v1
+    title: What Can an Iteration Table Recover? Time, Updates and Arithmetic
     cited_by: []
     indirect_candidates: []
     confirmed_proof: []
@@ -2096,8 +2108,34 @@ citations:
   pages: '3'
   passage: https://hexagonmath.org/pdf/2701.01490v1#page=3
   bibliography: https://hexagonmath.org/pdf/2701.01490v1#page=43
-  note: The introduction places the survey in the broader reconstruction programme and retains the numerical
-    reference labels of the overview.
+  note: The introduction places the survey in the broader reconstruction programme and retains the numerical reference labels of the overview.
+- source: Iteration-Reconstruction
+  target: Iteration-Information
+  role: context
+  reference: '[1]'
+  cited_id: '2612.12195'
+  pages: '1'
+  passage: https://hexagonmath.org/pdf/2701.01621v1#page=1
+  bibliography: https://hexagonmath.org/pdf/2701.01621v1#page=10
+  note: Section 1 compares separately named graphs and variable bases with iteration tables. No proof uses the earlier results.
+- source: Iteration-Reconstruction
+  target: Relative-Arithmetic
+  role: context
+  reference: '[2]'
+  cited_id: '2612.12152'
+  pages: '1'
+  passage: https://hexagonmath.org/pdf/2701.01621v1#page=1
+  bibliography: https://hexagonmath.org/pdf/2701.01621v1#page=10
+  note: Section 1 cites Propositions 1 and 16 on reusable outputs. Section 3 gives its own composition test for a faithful action.
+- source: Iteration-Reconstruction
+  target: Iteration-Delays
+  role: rederived
+  reference: '[7]'
+  cited_id: '2701.01584'
+  pages: 2, 6, 8–9
+  passage: https://hexagonmath.org/pdf/2701.01621v1#page=6
+  bibliography: https://hexagonmath.org/pdf/2701.01621v1#page=10
+  note: Theorem 5.4 adapts the chain argument of Theorem 6.1 and proves the parameter count for more general offsets. Section 7 compares Theorems 1.1, 6.1 and 9.2. It derives the needed direction of the chain comparison directly and proves Corollary 7.2 via Proposition 7.1.
 reviewed_versions:
   Abel: 2612.06091v2
   Exceptional: 2612.06796v2
@@ -2139,6 +2177,7 @@ reviewed_versions:
   Tetration-Rigidity-Survey: 2701.01493v1
   Relative-Arithmetic-Survey: 2701.01490v1
   Iteration-Delays: 2701.01584v1
+  Iteration-Reconstruction: 2701.01621v1
 reviews:
 - chain:
   - IterationPairs-C

@@ -53,6 +53,9 @@
 **Recovering Successor from Unlabelled Additive Delays**  
 [2701.01584v1](https://hexagonmath.org/2701.01584v1) · [PDF](https://hexagonmath.org/pdf/2701.01584v1) · BibTeX `Kato2027IterationDelays`
 
+**What Can an Iteration Table Recover? Time, Updates and Arithmetic**  
+[2701.01621v1](https://hexagonmath.org/2701.01621v1) · [PDF](https://hexagonmath.org/pdf/2701.01621v1) · BibTeX `Kato2027IterationReconstruction`
+
 ## [Moment problems and quadrature](topics/moments.md)
 
 **Maximum halfspace depth on the moment curve: Uniqueness in every dimension and exact values through dimension seven**  
