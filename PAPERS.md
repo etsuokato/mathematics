@@ -146,3 +146,6 @@
 
 **Bounded-Degree Real Root Selection in Analytic Orbit Realization**  
 [2701.01640v1](https://hexagonmath.org/2701.01640v1) · [PDF](https://hexagonmath.org/pdf/2701.01640v1) · BibTeX `Kato2027IterationRealRoots`
+
+**Normal-Closure Growth of Superattracting Algebraic Correspondences**  
+[2701.01657v2](https://hexagonmath.org/2701.01657v2) · [PDF](https://hexagonmath.org/pdf/2701.01657v2) · BibTeX `Kato2027IterationGrowth`

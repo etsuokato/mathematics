@@ -478,6 +478,7 @@ papers:
     - Iteration-Radicals
     - Recovering-Mathematical-Structure
     - Iteration-RealRoots
+    - Iteration-Growth
     indirect_candidates: []
     confirmed_proof: []
     confirmed_hypothesis: []
@@ -489,6 +490,7 @@ papers:
     cited_by:
     - Recovering-Mathematical-Structure
     - Iteration-RealRoots
+    - Iteration-Growth
     indirect_candidates: []
     confirmed_proof: []
     confirmed_hypothesis: []
@@ -634,6 +636,17 @@ papers:
     confirmed_proof: []
     confirmed_hypothesis: []
     excluded: []
+  Iteration-Growth:
+    key: Kato2027IterationGrowth
+    hexagon: 2701.01657v2
+    title: Normal-Closure Growth of Superattracting Algebraic Correspondences
+    cited_by: []
+    indirect_candidates:
+    - Iteration-Dimension
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded:
+    - Iteration-Dimension
 citations:
 - source: Abel
   target: Exceptional
@@ -2204,6 +2217,24 @@ citations:
   passage: https://hexagonmath.org/pdf/2701.01650v1#page=9
   bibliography: https://hexagonmath.org/pdf/2701.01650v1#page=12
   note: The comparison after Theorem 7.3 contrasts the bounded differences theorem for discrete time with equality of differences on the real line. The proof of Theorem 7.3 is independent.
+- source: Iteration-Growth
+  target: Iteration-Radicals
+  role: proof
+  reference: '[1]'
+  cited_id: '2701.00783'
+  pages: 1–2, 5–6, 13
+  passage: https://hexagonmath.org/pdf/2701.01657v2#page=6
+  bibliography: https://hexagonmath.org/pdf/2701.01657v2#page=14
+  note: Corollary 5.2 applies Theorem 4.1 to rule out complex radical realizations when the successive kernels are nonsolvable. Section 1 invokes Propositions 7.1 and 7.3 and the following remark for the limits and tree dimensions. Corollary 5.1 extends the examples in Section 7.
+- source: Iteration-Growth
+  target: Iteration-Dimension
+  role: context
+  reference: '[9]'
+  cited_id: '2701.00740'
+  pages: '2'
+  passage: https://hexagonmath.org/pdf/2701.01657v2#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.01657v2#page=14
+  note: Section 1 recalls Theorem 2.1 on minimum semialgebraic dimension. Theorem 2.1 of the present paper constructs a scalar update and rules out dimension zero by strict decrease. Corollary 5.1 likewise uses nonconstant tails.
 reviewed_versions:
   Abel: 2612.06091v2
   Exceptional: 2612.06796v2
@@ -2248,6 +2279,7 @@ reviewed_versions:
   Iteration-Reconstruction: 2701.01621v1
   Iteration-RealRoots: 2701.01640v1
   Iteration-Affine: 2701.01650v1
+  Iteration-Growth: 2701.01657v2
 reviews:
 - chain:
   - IterationPairs-C
@@ -2951,3 +2983,11 @@ reviews:
   - Abel-G3
   - Abel-G4-G7
   reason: §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate.
+- chain:
+  - Iteration-Growth
+  - Iteration-Radicals
+  proof: []
+  hypothesis: []
+  stop:
+  - Iteration-Dimension
+  reason: Corollary 5.2 uses the solvability criterion in Theorem 4.1 of Iteration-Radicals. Neither that criterion nor Propositions 7.1 and 7.3 use its Theorem 2.2, where Proposition 7.1 of Iteration-Dimension supplies the rational realization criterion.

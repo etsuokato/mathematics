@@ -2,9 +2,9 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**43 papers · 162 citation pairs · 2027-01-02**
+**44 papers · 164 citation pairs · 2027-01-02**
 
-Across 321 paths, the paper graph gives **37 indirect candidates**. The theorem review found **10 proof inputs**, **1 hypothesis-only input** and **26 exclusions**.
+Across 322 paths, the paper graph gives **38 indirect candidates**. The theorem review found **10 proof inputs**, **1 hypothesis-only input** and **27 exclusions**.
 
 ## Reading the map
 
@@ -20,11 +20,11 @@ For a new release, update the citation data and review each affected chain in [d
 
 | Role | Pairs | Meaning |
 |---|---:|---|
-| Proof | 59 | A proof or derivation uses a cited result. |
+| Proof | 60 | A proof or derivation uses a cited result. |
 | Hypothesis | 4 | A cited result verifies a hypothesis for a particular case. |
 | Rederived | 29 | The paper also derives the result or the part it needs. |
 | Application | 6 | An example, interpretation or follow-up observation uses or illustrates the result. |
-| Context | 64 | The citation identifies background, a comparison, notation or a method. |
+| Context | 65 | The citation identifies background, a comparison, notation or a method. |
 
 ## Index
 
@@ -73,6 +73,7 @@ For a new release, update the citation data and review each affected chain in [d
 | [Iteration-Reconstruction](#iteration-reconstruction) | — | — | 0 | — | — | 3 |
 | [Iteration-RealRoots](#iteration-realroots) | [Iteration-Dimension](#iteration-dimension), [Iteration-Radicals](#iteration-radicals) | — | 0 | — | — | 2 |
 | [Iteration-Affine](#iteration-affine) | — | — | 0 | — | — | 3 |
+| [Iteration-Growth](#iteration-growth) | [Iteration-Radicals](#iteration-radicals) | — | 1 | — | — | 2 |
 
 ## Evidence by paper
 
@@ -712,7 +713,7 @@ No indirect candidates.
 **Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits**  
 [2701.00740v1](https://hexagonmath.org/2701.00740v1) · `Kato2027IterationDimension`
 
-**Cited by** [Iteration-Radicals](#iteration-radicals), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Iteration-RealRoots](#iteration-realroots)
+**Cited by** [Iteration-Radicals](#iteration-radicals), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Iteration-RealRoots](#iteration-realroots), [Iteration-Growth](#iteration-growth)
 
 No indirect candidates.
 
@@ -725,7 +726,7 @@ This paper cites no other paper in this collection.
 **Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures**  
 [2701.00783v1](https://hexagonmath.org/2701.00783v1) · `Kato2027IterationRadicals`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Iteration-RealRoots](#iteration-realroots)
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Iteration-RealRoots](#iteration-realroots), [Iteration-Growth](#iteration-growth)
 
 No indirect candidates.
 
@@ -999,5 +1000,28 @@ No indirect candidates.
 | [4](https://hexagonmath.org/pdf/2701.01650v1#page=11) | [Iteration-Information](#iteration-information) · Unversioned | Context | [2](https://hexagonmath.org/pdf/2701.01650v1#page=2) | The introduction compares named iterates with a variable base. No result about iterates enters the proofs. |
 | [5](https://hexagonmath.org/pdf/2701.01650v1#page=11) | [Relative-Arithmetic](#relative-arithmetic) · Unversioned | Context | [2](https://hexagonmath.org/pdf/2701.01650v1#page=2) | The introduction contrasts the reuse of outputs in ratio tables with separate time and output sorts in orbit tables. |
 | [12](https://hexagonmath.org/pdf/2701.01650v1#page=12) | [Iteration-Reconstruction](#iteration-reconstruction) · Unversioned | Context | [9](https://hexagonmath.org/pdf/2701.01650v1#page=9) | The comparison after Theorem 7.3 contrasts the bounded differences theorem for discrete time with equality of differences on the real line. The proof of Theorem 7.3 is independent. |
+
+[Back to index](#index)
+
+### Iteration-Growth
+
+**Normal-Closure Growth of Superattracting Algebraic Correspondences**  
+[2701.01657v2](https://hexagonmath.org/2701.01657v2) · `Kato2027IterationGrowth`
+
+**Cited by** —
+
+- **Paper-level candidates** [Iteration-Dimension](#iteration-dimension)
+- **Confirmed proof inputs** —
+- **Hypothesis only** —
+- **Excluded after review** [Iteration-Dimension](#iteration-dimension)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Iteration-Growth](#iteration-growth) → [Iteration-Radicals](#iteration-radicals) | — | — | [Iteration-Dimension](#iteration-dimension) | Corollary 5.2 uses the solvability criterion in Theorem 4.1 of Iteration-Radicals. Neither that criterion nor Propositions 7.1 and 7.3 use its Theorem 2.2, where Proposition 7.1 of Iteration-Dimension supplies the rational realization criterion. |
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [1](https://hexagonmath.org/pdf/2701.01657v2#page=14) | [Iteration-Radicals](#iteration-radicals) · Unversioned | Proof | [1–2, 5–6, 13](https://hexagonmath.org/pdf/2701.01657v2#page=6) | Corollary 5.2 applies Theorem 4.1 to rule out complex radical realizations when the successive kernels are nonsolvable. Section 1 invokes Propositions 7.1 and 7.3 and the following remark for the limits and tree dimensions. Corollary 5.1 extends the examples in Section 7. |
+| [9](https://hexagonmath.org/pdf/2701.01657v2#page=14) | [Iteration-Dimension](#iteration-dimension) · Unversioned | Context | [2](https://hexagonmath.org/pdf/2701.01657v2#page=2) | Section 1 recalls Theorem 2.1 on minimum semialgebraic dimension. Theorem 2.1 of the present paper constructs a scalar update and rules out dimension zero by strict decrease. Corollary 5.1 likewise uses nonconstant tails. |
 
 [Back to index](#index)

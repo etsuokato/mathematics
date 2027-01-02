@@ -44,7 +44,7 @@ topics:
       another characterization via consistency.
   realizations:
     name: Realizations of analytic orbits
-    guide: How many state coordinates are needed to reproduce a convergent orbit? Compare semialgebraic and rational updates and see how the coefficient field affects the answer. Then ask which orbits can be reproduced using square roots or more general radicals. For ordered real roots, compare the least polynomial degree with the prime divisors of the successive Galois group orders.
+    guide: How many state coordinates are needed to reproduce a convergent orbit? Compare semialgebraic and rational updates and see how the coefficient field affects the answer. Then ask which orbits can be reproduced using square roots or more general radicals. For ordered real roots, compare the least polynomial degree with the prime divisors of the successive Galois group orders. For a fixed local order and step degree, compare the growth of normal closures across different polynomial correspondences.
 papers:
 - key: Kato2027RecoveringMathematicalStructure
   hexagon: 2701.00948v1
@@ -923,3 +923,21 @@ papers:
     Claude Opus 5.6 provided AI review of successive drafts and checked the formatting and consistency of the Markdown, LaTeX and PDF files. Its proposals included the construction underlying Theorem 5.3, the parameter argument, the reduction to one expression, the extensions to orbit tables and restricted intercepts, the comparisons in Remarks 5.4 and 5.5, the order example and the converse for translation families containing the identity. It also suggested the comparison with discrete time, Proposition 7.4, Example 7.5 and the counterexample in Example 7.6, including the recovery of addition from small displacements. Gemini 3.1 Pro provided AI review of proofs, literature and exposition.
 
     [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01650v1#page=12)
+- key: Kato2027IterationGrowth
+  hexagon: 2701.01657v2
+  year: 2027
+  topic: realizations
+  title: Normal-Closure Growth of Superattracting Algebraic Correspondences
+  summary: >-
+    How fast can the normal closures of successive path fields grow?
+    For every local order and step degree at least two, both zero and maximal growth occur.
+    For a family of cyclic examples of degree a power of two, a relation among radicals
+    at each level determines the exact drop in the growth rate.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: >-
+    ChatGPT (GPT-6.3 Astra), including the use of Codex, was used from the initial research through proof development and verification, literature checks, drafting, revision, and preparation and verification of the LaTeX source and PDF. Its contributions include the two separation arguments, the kernel calculation, the level-character proof and prime-power extension, the degree-seven obstruction, the single-path degree proof and the exact depth-two index calculation. It verified the quartic and power-of-two arguments, replaced the valuation-one hypothesis by a proof using an odd prime and separation of roots, and determined the arithmetic step degrees in Theorem 6.7. It also reformatted references [1] and [9] for Hexagon.
+
+    Claude Opus 5.6 provided AI review of successive drafts, literature comparisons and suggestions on the real-coefficient restriction, exceptional parameters, the dihedral example and the binary criterion. It proposed the all-depth results for prime degrees and then arbitrary d ≤ p, with proofs using angular separation, subtree independence and solvable groups. It also supplied the even-degree counterexamples and the alternating relation underlying (10). ChatGPT checked and adapted these arguments, combining the first extension and the subtree fields in (9). Claude Opus 5.6 proposed the exact quartic growth formula and its proof using Eisenstein polynomials at 5, fixed classes of relations and quadratic characters. It also proposed the extension to powers of two under a valuation-one hypothesis and identified the odd-index product representing the fixed class.
+
+    [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01657v2#page=14)

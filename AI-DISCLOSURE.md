@@ -401,3 +401,13 @@ ChatGPT (GPT-6.3 Astra) was used for the initial research, proof development and
 
 ChatGPT (GPT-6.3 Astra) was used throughout the initial research, development and verification of proofs, literature review, drafting and revision. Work in Codex with the same model included checking the ordered tower argument and the solvable case, verifying the examples, checking references, and preparing the LaTeX source and PDF. Claude Opus 5.6 provided AI review of successive drafts, checked the manuscript's formatting, identified related literature, and proposed the refinement using simple sections in Lemma 4.1 and the formula and proof in Theorem 5.2.
 [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01640v1#page=8)
+
+### Kato2027IterationGrowth
+
+[Normal-Closure Growth of Superattracting Algebraic Correspondences](https://hexagonmath.org/2701.01657v2)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT (GPT-6.3 Astra), including the use of Codex, was used from the initial research through proof development and verification, literature checks, drafting, revision, and preparation and verification of the LaTeX source and PDF. Its contributions include the two separation arguments, the kernel calculation, the level-character proof and prime-power extension, the degree-seven obstruction, the single-path degree proof and the exact depth-two index calculation. It verified the quartic and power-of-two arguments, replaced the valuation-one hypothesis by a proof using an odd prime and separation of roots, and determined the arithmetic step degrees in Theorem 6.7. It also reformatted references [1] and [9] for Hexagon.
+Claude Opus 5.6 provided AI review of successive drafts, literature comparisons and suggestions on the real-coefficient restriction, exceptional parameters, the dihedral example and the binary criterion. It proposed the all-depth results for prime degrees and then arbitrary d ≤ p, with proofs using angular separation, subtree independence and solvable groups. It also supplied the even-degree counterexamples and the alternating relation underlying (10). ChatGPT checked and adapted these arguments, combining the first extension and the subtree fields in (9). Claude Opus 5.6 proposed the exact quartic growth formula and its proof using Eisenstein polynomials at 5, fixed classes of relations and quadratic characters. It also proposed the extension to powers of two under a valuation-one hypothesis and identified the odd-index product representing the fixed class.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01657v2#page=14)

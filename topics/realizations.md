@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Research map](../RESEARCH-MAP.md) · [BibTeX](../references.bib)
 
-How many state coordinates are needed to reproduce a convergent orbit? Compare semialgebraic and rational updates and see how the coefficient field affects the answer. Then ask which orbits can be reproduced using square roots or more general radicals. For ordered real roots, compare the least polynomial degree with the prime divisors of the successive Galois group orders.
+How many state coordinates are needed to reproduce a convergent orbit? Compare semialgebraic and rational updates and see how the coefficient field affects the answer. Then ask which orbits can be reproduced using square roots or more general radicals. For ordered real roots, compare the least polynomial degree with the prime divisors of the successive Galois group orders. For a fixed local order and step degree, compare the growth of normal closures across different polynomial correspondences.
 
 ## Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits
 
@@ -21,3 +21,9 @@ Which radical operations suffice to reproduce a convergent analytic orbit with a
 What is the least degree needed to select ordered real roots when reproducing an analytic orbit? The possible finite minima are 1, 2, 3 and every integer from 5 onward. For eventually solvable successive Galois groups, the minimum equals the eventual largest prime divisor of their orders, with value 1 for trivial groups.
 
 [2701.01640v1](https://hexagonmath.org/2701.01640v1) · [PDF](https://hexagonmath.org/pdf/2701.01640v1) · BibTeX `Kato2027IterationRealRoots` · [AI use](../AI-DISCLOSURE.md#kato2027iterationrealroots)
+
+## Normal-Closure Growth of Superattracting Algebraic Correspondences
+
+How fast can the normal closures of successive path fields grow? For every local order and step degree at least two, both zero and maximal growth occur. For a family of cyclic examples of degree a power of two, a relation among radicals at each level determines the exact drop in the growth rate.
+
+[2701.01657v2](https://hexagonmath.org/2701.01657v2) · [PDF](https://hexagonmath.org/pdf/2701.01657v2) · BibTeX `Kato2027IterationGrowth` · [AI use](../AI-DISCLOSURE.md#kato2027iterationgrowth)
