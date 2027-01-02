@@ -2,13 +2,21 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**39 papers · 154 citation pairs · 2 January 2027**
+**39 papers · 154 citation pairs · 2027-01-02**
 
-To find the results a paper uses, start with its **Proof** and **Hypothesis** columns. Follow the paper name for the cited results and links to the relevant PDF pages. The reverse index under each paper lists all papers that cite it.
+Across 321 paths, the paper graph gives **37 indirect candidates**. The theorem review found **10 proof inputs**, **1 hypothesis-only input** and **26 exclusions**.
 
 ## Reading the map
 
-Each row in the index starts with the citing paper. Each pair has one primary role, with proof use taking priority. A dependency may affect just one corollary. The map records how results are used and does not certify the proofs.
+Start with the citing paper. Each citation has one primary role, with proof use taking priority. Only proof and hypothesis links generate candidates. A candidate is reachable in at least two steps and is outside the direct inputs. Other citations may run in either direction.
+
+Follow the specific result used at each step. **Proof** carries the argument forward. **Hypothesis** limits the use to checking a condition. **Stop** closes that branch only. One proof path suffices even when a parallel proof exists. A condition counts separately only if no proof path survives. Exclusion requires every path to stop.
+
+The review follows the proofs as cited. For example, Abel-G11 §2 cites both Abel-G8 and Abel-G9 for the conjugacy. Abel-G9 Lemma 1.1 invokes Abel-G Lemma 4.2, so that route counts even though Abel-G8 also constructs the conjugacy.
+
+The review uses manuscript proofs and release records. It does not certify correctness or logical necessity. Only continuations relevant to indirect candidates appear in the branch tables. A paper can be a direct input on another route.
+
+For a new release, update the citation data and review each affected chain in [dependencies.yml](dependencies.yml). Record the versions examined and update the four indirect lists for each paper. Run `python build.py` to validate the decisions and rebuild this page. The checks enforce path coverage and consistency. The mathematical judgments come from the recorded reasons.
 
 | Role | Pairs | Meaning |
 |---|---:|---|
@@ -18,65 +26,62 @@ Each row in the index starts with the citing paper. Each pair has one primary ro
 | Application | 6 | An example, interpretation or follow-up observation uses or illustrates the result. |
 | Context | 59 | The citation identifies background, a comparison, notation or a method. |
 
-The 57 proof links and 4 hypothesis links form an acyclic graph. For example, [Abel](#abel), [Exceptional](#exceptional) and [Bayesian](#bayesian) cite one another. Exceptional and Bayesian both use results from Abel. Exceptional gives a probabilistic interpretation after proving Theorem 5, and Bayesian cites that theorem in a closing observation about Lie algebras.
-
-**Indirect inputs** are papers reachable through two or more proof or hypothesis links, excluding direct inputs. A path alone does not establish that the same theorem is needed at every step.
-
 ## Index
 
-| Paper | Proof | Hypothesis | All citations |
-|---|---|---|---:|
-| [Abel](#abel) | — | — | 2 |
-| [Exceptional](#exceptional) | [Abel](#abel) | — | 2 |
-| [Bayesian](#bayesian) | [Abel](#abel) | — | 2 |
-| [Sum-Direct](#sum-direct) | — | — | 1 |
-| [Change-of-Base](#change-of-base) | [Abel](#abel) | — | 1 |
-| [MomentDepth-A](#momentdepth-a) | — | — | 0 |
-| [RobustQuadrature-B](#robustquadrature-b) | — | — | 1 |
-| [IterationPairs-C](#iterationpairs-c) | [Change-of-Base](#change-of-base) | — | 1 |
-| [Grid-D](#grid-d) | [MomentDepth-A](#momentdepth-a), [RobustQuadrature-B](#robustquadrature-b) | — | 2 |
-| [Period-E](#period-e) | — | — | 4 |
-| [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base) | 2 |
-| [Frequency-F](#frequency-f) | — | — | 1 |
-| [Abel-G2](#abel-g2) | [Abel-G](#abel-g) | [Change-of-Base](#change-of-base) | 2 |
-| [KL-H](#kl-h) | — | — | 1 |
-| [Abel-G3](#abel-g3) | [Abel-G](#abel-g) | [Change-of-Base](#change-of-base) | 3 |
-| [KL-I1](#kl-i1) | — | — | 1 |
-| [KL-J1](#kl-j1) | [KL-H](#kl-h) | — | 2 |
-| [KL-I2](#kl-i2) | [KL-H](#kl-h) | — | 2 |
-| [KL-J2](#kl-j2) | [KL-H](#kl-h) | — | 3 |
-| [KL-I3](#kl-i3) | [KL-H](#kl-h), [KL-I1](#kl-i1) | — | 3 |
-| [Abel-G6](#abel-g6) | [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3) | — | 3 |
-| [Relative-Invariants](#relative-invariants) | — | — | 5 |
-| [Relative-Arithmetic](#relative-arithmetic) | — | — | 3 |
-| [Iteration-Information](#iteration-information) | [Abel](#abel), [Change-of-Base](#change-of-base) | — | 2 |
-| [Iteration-Successor](#iteration-successor) | [Iteration-Information](#iteration-information) | [Abel](#abel) | 3 |
-| [Abel-G4-G7](#abel-g4-g7) | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G](#abel-g) | — | 7 |
-| [Abel-G9](#abel-g9) | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G](#abel-g), [Abel-G4-G7](#abel-g4-g7) | — | 4 |
-| [Abel-G8](#abel-g8) | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | — | 3 |
-| [Abel-G10](#abel-g10) | — | — | 1 |
-| [Abel-G11](#abel-g11) | [Abel-G](#abel-g), [Abel-G8](#abel-g8), [Abel-G9](#abel-g9), [Abel-G10](#abel-g10), [Change-of-Base](#change-of-base) | — | 6 |
-| [Abel-G5](#abel-g5) | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G8](#abel-g8), [Abel-G9](#abel-g9), [Abel-G10](#abel-g10), [Abel-G11](#abel-g11) | — | 9 |
-| [Iteration-Dimension](#iteration-dimension) | — | — | 0 |
-| [Iteration-Radicals](#iteration-radicals) | [Iteration-Dimension](#iteration-dimension) | — | 1 |
-| [Frequency-Erasures](#frequency-erasures) | — | — | 1 |
-| [Recovering-Mathematical-Structure](#recovering-mathematical-structure) | [Abel-G11](#abel-g11), [Frequency-Erasures](#frequency-erasures) | — | 34 |
-| [Relative-Entropy-Survey](#relative-entropy-survey) | [KL-I2](#kl-i2) | — | 7 |
-| [Abel-Transitions-Survey](#abel-transitions-survey) | [Abel-G6](#abel-g6), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5) | — | 13 |
-| [Tetration-Rigidity-Survey](#tetration-rigidity-survey) | — | — | 6 |
-| [Relative-Arithmetic-Survey](#relative-arithmetic-survey) | [Abel](#abel), [Change-of-Base](#change-of-base), [IterationPairs-C](#iterationpairs-c), [Iteration-Successor](#iteration-successor), [Abel-G11](#abel-g11) | — | 10 |
+| Paper | Direct proof | Direct hypothesis | Candidates | Confirmed proof | Condition only | Citations |
+|---|---|---|---:|---|---|---:|
+| [Abel](#abel) | — | — | 0 | — | — | 2 |
+| [Exceptional](#exceptional) | [Abel](#abel) | — | 0 | — | — | 2 |
+| [Bayesian](#bayesian) | [Abel](#abel) | — | 0 | — | — | 2 |
+| [Sum-Direct](#sum-direct) | — | — | 0 | — | — | 1 |
+| [Change-of-Base](#change-of-base) | [Abel](#abel) | — | 0 | — | — | 1 |
+| [MomentDepth-A](#momentdepth-a) | — | — | 0 | — | — | 0 |
+| [RobustQuadrature-B](#robustquadrature-b) | — | — | 0 | — | — | 1 |
+| [IterationPairs-C](#iterationpairs-c) | [Change-of-Base](#change-of-base) | — | 1 | — | — | 1 |
+| [Grid-D](#grid-d) | [MomentDepth-A](#momentdepth-a), [RobustQuadrature-B](#robustquadrature-b) | — | 0 | — | — | 2 |
+| [Period-E](#period-e) | — | — | 0 | — | — | 4 |
+| [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base) | 1 | — | — | 2 |
+| [Frequency-F](#frequency-f) | — | — | 0 | — | — | 1 |
+| [Abel-G2](#abel-g2) | [Abel-G](#abel-g) | [Change-of-Base](#change-of-base) | 1 | — | — | 2 |
+| [KL-H](#kl-h) | — | — | 0 | — | — | 1 |
+| [Abel-G3](#abel-g3) | [Abel-G](#abel-g) | [Change-of-Base](#change-of-base) | 1 | — | — | 3 |
+| [KL-I1](#kl-i1) | — | — | 0 | — | — | 1 |
+| [KL-J1](#kl-j1) | [KL-H](#kl-h) | — | 0 | — | — | 2 |
+| [KL-I2](#kl-i2) | [KL-H](#kl-h) | — | 0 | — | — | 2 |
+| [KL-J2](#kl-j2) | [KL-H](#kl-h) | — | 0 | — | — | 3 |
+| [KL-I3](#kl-i3) | [KL-H](#kl-h), [KL-I1](#kl-i1) | — | 0 | — | — | 3 |
+| [Abel-G6](#abel-g6) | [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3) | — | 2 | — | [Change-of-Base](#change-of-base) | 3 |
+| [Relative-Invariants](#relative-invariants) | — | — | 0 | — | — | 5 |
+| [Relative-Arithmetic](#relative-arithmetic) | — | — | 0 | — | — | 3 |
+| [Iteration-Information](#iteration-information) | [Abel](#abel), [Change-of-Base](#change-of-base) | — | 0 | — | — | 2 |
+| [Iteration-Successor](#iteration-successor) | [Iteration-Information](#iteration-information) | [Abel](#abel) | 1 | — | — | 3 |
+| [Abel-G4-G7](#abel-g4-g7) | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G](#abel-g) | — | 1 | — | — | 7 |
+| [Abel-G9](#abel-g9) | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G](#abel-g), [Abel-G4-G7](#abel-g4-g7) | — | 1 | — | — | 4 |
+| [Abel-G8](#abel-g8) | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | — | 1 | — | — | 3 |
+| [Abel-G10](#abel-g10) | — | — | 0 | — | — | 1 |
+| [Abel-G11](#abel-g11) | [Abel-G](#abel-g), [Abel-G8](#abel-g8), [Abel-G9](#abel-g9), [Abel-G10](#abel-g10), [Change-of-Base](#change-of-base) | — | 3 | — | — | 6 |
+| [Abel-G5](#abel-g5) | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G8](#abel-g8), [Abel-G9](#abel-g9), [Abel-G10](#abel-g10), [Abel-G11](#abel-g11) | — | 2 | — | — | 9 |
+| [Iteration-Dimension](#iteration-dimension) | — | — | 0 | — | — | 0 |
+| [Iteration-Radicals](#iteration-radicals) | [Iteration-Dimension](#iteration-dimension) | — | 0 | — | — | 1 |
+| [Frequency-Erasures](#frequency-erasures) | — | — | 0 | — | — | 1 |
+| [Recovering-Mathematical-Structure](#recovering-mathematical-structure) | [Abel-G11](#abel-g11), [Frequency-Erasures](#frequency-erasures) | — | 8 | [Abel-G](#abel-g), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10) | — | 34 |
+| [Relative-Entropy-Survey](#relative-entropy-survey) | [KL-I2](#kl-i2) | — | 1 | — | — | 7 |
+| [Abel-Transitions-Survey](#abel-transitions-survey) | [Abel-G6](#abel-g6), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5) | — | 6 | [Abel-G](#abel-g), [Abel-G2](#abel-g2) | — | 13 |
+| [Tetration-Rigidity-Survey](#tetration-rigidity-survey) | — | — | 0 | — | — | 6 |
+| [Relative-Arithmetic-Survey](#relative-arithmetic-survey) | [Abel](#abel), [Change-of-Base](#change-of-base), [IterationPairs-C](#iterationpairs-c), [Iteration-Successor](#iteration-successor), [Abel-G11](#abel-g11) | — | 7 | [Abel-G](#abel-g), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10) | — | 10 |
 
 ## Evidence by paper
 
-The heading links in the index lead to the versions examined. Reference labels link to the bibliography. Page links open a relevant passage within the listed PDF pages. “Unversioned” means the original citation omits the version. The YAML uses the same BibTeX keys as [papers.yml](papers.yml).
+Reference labels link to the bibliography. Page links open a relevant passage within the listed PDF pages. “Unversioned” means the citation omits the version. Follow a paper name in a chain for its own references and passage links.
 
 ### Abel
 
 **Abel functions for exponential maps: Kneser's construction, sharp growth and analytic dependence**  
 [2612.06091v2](https://hexagonmath.org/2612.06091v2) · `Kato2026Abel`
 
-**Cited by** [Exceptional](#exceptional), [Bayesian](#bayesian), [Change-of-Base](#change-of-base), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey), [Tetration-Rigidity-Survey](#tetration-rigidity-survey), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)  
-**Indirect inputs** —
+**Cited by** [Exceptional](#exceptional), [Bayesian](#bayesian), [Change-of-Base](#change-of-base), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey), [Tetration-Rigidity-Survey](#tetration-rigidity-survey), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -90,8 +95,9 @@ The heading links in the index lead to the versions examined. Reference labels l
 **Lie algebras generated by tetration at integer heights: exceptional pairs and the Kneser case**  
 [2612.06796v2](https://hexagonmath.org/2612.06796v2) · `Kato2026Pairs`
 
-**Cited by** [Abel](#abel), [Bayesian](#bayesian), [Sum-Direct](#sum-direct), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Tetration-Rigidity-Survey](#tetration-rigidity-survey)  
-**Indirect inputs** —
+**Cited by** [Abel](#abel), [Bayesian](#bayesian), [Sum-Direct](#sum-direct), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Tetration-Rigidity-Survey](#tetration-rigidity-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -105,8 +111,9 @@ The heading links in the index lead to the versions examined. Reference labels l
 **A Bayesian characterization of the Cauchy family and the complex logarithm**  
 [2612.06807v2](https://hexagonmath.org/2612.06807v2) · `Kato2026Bayes`
 
-**Cited by** [Abel](#abel), [Exceptional](#exceptional), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Tetration-Rigidity-Survey](#tetration-rigidity-survey)  
-**Indirect inputs** —
+**Cited by** [Abel](#abel), [Exceptional](#exceptional), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Tetration-Rigidity-Survey](#tetration-rigidity-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -120,8 +127,9 @@ The heading links in the index lead to the versions examined. Reference labels l
 **Linear relations associated with integer tetration: Polynomial independence and algebraic rigidity**  
 [2612.07299v2](https://hexagonmath.org/2612.07299v2) · `Kato2026Relations`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Tetration-Rigidity-Survey](#tetration-rigidity-survey)  
-**Indirect inputs** —
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Tetration-Rigidity-Survey](#tetration-rigidity-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -134,8 +142,9 @@ The heading links in the index lead to the versions examined. Reference labels l
 **Change of base in tetration defines the integers**  
 [2612.08229v2](https://hexagonmath.org/2612.08229v2) · `Kato2026Integers`
 
-**Cited by** [IterationPairs-C](#iterationpairs-c), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey), [Tetration-Rigidity-Survey](#tetration-rigidity-survey), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)  
-**Indirect inputs** —
+**Cited by** [IterationPairs-C](#iterationpairs-c), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Relative-Invariants](#relative-invariants), [Relative-Arithmetic](#relative-arithmetic), [Iteration-Information](#iteration-information), [Iteration-Successor](#iteration-successor), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey), [Tetration-Rigidity-Survey](#tetration-rigidity-survey), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -148,8 +157,9 @@ The heading links in the index lead to the versions examined. Reference labels l
 **Maximum halfspace depth on the moment curve: Uniqueness in every dimension and exact values through dimension seven**  
 [2612.10138v1](https://hexagonmath.org/2612.10138v1) · `Kato2026MomentDepth`
 
-**Cited by** [RobustQuadrature-B](#robustquadrature-b), [Grid-D](#grid-d), [Period-E](#period-e), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
-**Indirect inputs** —
+**Cited by** [RobustQuadrature-B](#robustquadrature-b), [Grid-D](#grid-d), [Period-E](#period-e), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)
+
+No indirect candidates.
 
 This paper cites no other paper in this collection.
 
@@ -160,8 +170,9 @@ This paper cites no other paper in this collection.
 **Optimal deletion-robust quadrature for arbitrary interior moment targets: Exact sample counts and stability of positive weights**  
 [2612.10199v2](https://hexagonmath.org/2612.10199v2) · `Kato2026RobustQuadrature`
 
-**Cited by** [Grid-D](#grid-d), [Period-E](#period-e), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
-**Indirect inputs** —
+**Cited by** [Grid-D](#grid-d), [Period-E](#period-e), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -174,8 +185,16 @@ This paper cites no other paper in this collection.
 **Defining the Integers from Pairs of Individually O-Minimal Iteration Structures**  
 [2612.10176v2](https://hexagonmath.org/2612.10176v2) · `Kato2026IterationPairs`
 
-**Cited by** [Period-E](#period-e), [Abel-G](#abel-g), [Relative-Arithmetic](#relative-arithmetic), [Abel-G4-G7](#abel-g4-g7), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)  
-**Indirect inputs** [Abel](#abel)
+**Cited by** [Period-E](#period-e), [Abel-G](#abel-g), [Relative-Arithmetic](#relative-arithmetic), [Abel-G4-G7](#abel-g4-g7), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)
+
+- **Paper-level candidates** [Abel](#abel)
+- **Confirmed proof inputs** —
+- **Hypothesis only** —
+- **Excluded after review** [Abel](#abel)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [IterationPairs-C](#iterationpairs-c) → [Change-of-Base](#change-of-base) | — | — | [Abel](#abel) | IterationPairs-C Corollary 3.4 and Proposition 3.6 uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -188,8 +207,9 @@ This paper cites no other paper in this collection.
 **Deletion robustness on equally spaced moment curves: The cost of prescribing the empirical mean**  
 [2612.10361v2](https://hexagonmath.org/2612.10361v2) · `Kato2026Grid`
 
-**Cited by** [Period-E](#period-e), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
-**Indirect inputs** —
+**Cited by** [Period-E](#period-e), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -203,8 +223,9 @@ This paper cites no other paper in this collection.
 **Exact period recovery from moving windows under polynomial amplitude distortions**  
 [2612.10393v2](https://hexagonmath.org/2612.10393v2) · `Kato2026Period`
 
-**Cited by** [Frequency-F](#frequency-f), [KL-H](#kl-h), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
-**Indirect inputs** —
+**Cited by** [Frequency-F](#frequency-f), [KL-H](#kl-h), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -220,8 +241,16 @@ This paper cites no other paper in this collection.
 **Scales of exponential Abel transitions: Uniform recovery of the unit and criteria for multiplication**  
 [2612.10405v2](https://hexagonmath.org/2612.10405v2) · `Kato2026AbelTransitions`
 
-**Cited by** [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)  
-**Indirect inputs** [Abel](#abel)
+**Cited by** [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)
+
+- **Paper-level candidates** [Abel](#abel)
+- **Confirmed proof inputs** —
+- **Hypothesis only** —
+- **Excluded after review** [Abel](#abel)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Abel-G](#abel-g) → [Change-of-Base](#change-of-base) | — | — | [Abel](#abel) | Abel-G Fact 1.1 uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -235,8 +264,9 @@ This paper cites no other paper in this collection.
 **The cost of short windows in frequency recovery with a polynomial trend**  
 [2612.10553v2](https://hexagonmath.org/2612.10553v2) · `Kato2026Frequency`
 
-**Cited by** [Frequency-Erasures](#frequency-erasures), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
-**Indirect inputs** —
+**Cited by** [Frequency-Erasures](#frequency-erasures), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -249,8 +279,17 @@ This paper cites no other paper in this collection.
 **Beyond the halving scale of exponential Abel transitions**  
 [2612.10576v2](https://hexagonmath.org/2612.10576v2) · `Kato2026BeyondHalvingScale`
 
-**Cited by** [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
-**Indirect inputs** [Abel](#abel)
+**Cited by** [Abel-G3](#abel-g3), [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)
+
+- **Paper-level candidates** [Abel](#abel)
+- **Confirmed proof inputs** —
+- **Hypothesis only** —
+- **Excluded after review** [Abel](#abel)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Abel-G2](#abel-g2) → [Change-of-Base](#change-of-base) | — | — | [Abel](#abel) | Abel-G2 Theorems 4 and 11 (analytic case) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A. |
+| [Abel-G2](#abel-g2) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Lemma 3.1 and the conditional criteria of Proposition 1.2 and Theorem 2.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -264,8 +303,9 @@ This paper cites no other paper in this collection.
 **Characterizing relative entropy by one fixed three-point moment constraint**  
 [2612.10586v2](https://hexagonmath.org/2612.10586v2) · `Kato2026RelativeEntropy`
 
-**Cited by** [KL-I1](#kl-i1), [KL-J1](#kl-j1), [KL-I2](#kl-i2), [KL-J2](#kl-j2), [KL-I3](#kl-i3), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)  
-**Indirect inputs** —
+**Cited by** [KL-I1](#kl-i1), [KL-J1](#kl-j1), [KL-I2](#kl-i2), [KL-J2](#kl-j2), [KL-I3](#kl-i3), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -278,8 +318,17 @@ This paper cites no other paper in this collection.
 **Interpreting the real exponential field and recovering parameters from Abel transitions**  
 [2612.10843v2](https://hexagonmath.org/2612.10843v2) · `Kato2026AbelParameterRecovery`
 
-**Cited by** [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
-**Indirect inputs** [Abel](#abel)
+**Cited by** [Abel-G6](#abel-g6), [Relative-Invariants](#relative-invariants), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)
+
+- **Paper-level candidates** [Abel](#abel)
+- **Confirmed proof inputs** —
+- **Hypothesis only** —
+- **Excluded after review** [Abel](#abel)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Abel-G3](#abel-g3) → [Change-of-Base](#change-of-base) | — | — | [Abel](#abel) | Abel-G3 Theorems 5 and 11 (analytic case) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A. |
+| [Abel-G3](#abel-g3) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Theorem 5.1 and the transfer criteria of Proposition 1.2 and Theorem 7.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -294,8 +343,9 @@ This paper cites no other paper in this collection.
 **Identifying rewards and information costs from constrained choice**  
 [2612.10978v2](https://hexagonmath.org/2612.10978v2) · `Kato2026ConstrainedChoice`
 
-**Cited by** [KL-J1](#kl-j1), [KL-I2](#kl-i2), [KL-I3](#kl-i3), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)  
-**Indirect inputs** —
+**Cited by** [KL-J1](#kl-j1), [KL-I2](#kl-i2), [KL-I3](#kl-i3), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -308,8 +358,9 @@ This paper cites no other paper in this collection.
 **Characterizing relative entropy by invariance under likelihood tilts**  
 [2612.11098v2](https://hexagonmath.org/2612.11098v2) · `Kato2026LikelihoodTilts`
 
-**Cited by** [KL-J2](#kl-j2), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)  
-**Indirect inputs** —
+**Cited by** [KL-J2](#kl-j2), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -323,8 +374,9 @@ This paper cites no other paper in this collection.
 **Stability of KL choice and finite-design estimation of information costs under a three-point mean constraint**  
 [2612.11147v2](https://hexagonmath.org/2612.11147v2) · `Kato2026KLChoiceStability`
 
-**Cited by** [KL-J2](#kl-j2), [KL-I3](#kl-i3), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)  
-**Indirect inputs** —
+**Cited by** [KL-J2](#kl-j2), [KL-I3](#kl-i3), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -338,8 +390,9 @@ This paper cites no other paper in this collection.
 **Likelihood-tilt sensitivity of moment-constrained divergence projections on three points**  
 [2612.11284v2](https://hexagonmath.org/2612.11284v2) · `Kato2026LikelihoodTiltSensitivity`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)  
-**Indirect inputs** —
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -354,8 +407,9 @@ This paper cites no other paper in this collection.
 **From a three-action calibration to reward recovery in regularized control**  
 [2612.11320v2](https://hexagonmath.org/2612.11320v2) · `Kato2026RewardRecovery`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)  
-**Indirect inputs** —
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -370,8 +424,21 @@ This paper cites no other paper in this collection.
 **Definable families of slopes and centralizers of Abel time changes**  
 [2612.12010v2](https://hexagonmath.org/2612.12010v2) · `Kato2026AbelCentralizers`
 
-**Cited by** [Abel-G4-G7](#abel-g4-g7), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
-**Indirect inputs** [Abel](#abel), [Change-of-Base](#change-of-base)
+**Cited by** [Abel-G4-G7](#abel-g4-g7), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)
+
+- **Paper-level candidates** [Abel](#abel), [Change-of-Base](#change-of-base)
+- **Confirmed proof inputs** —
+- **Hypothesis only** [Change-of-Base](#change-of-base)
+- **Excluded after review** [Abel](#abel)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Abel-G6](#abel-g6) → [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base) | — | §4 invokes §1 of Abel-G for analytic pairs. Fact 1.1 uses Theorem 6.6 to check nonconstant drift. Proposition 1.2 itself takes nonconstancy as a hypothesis for integer recovery. |
+| [Abel-G6](#abel-g6) → [Abel-G](#abel-g) → [Change-of-Base](#change-of-base) | — | — | [Abel](#abel) | Abel-G §1 (analytic drift) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A. |
+| [Abel-G6](#abel-g6) → [Abel-G2](#abel-g2) | — | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g) | Theorems 1–2 use Proposition 8 (integer sampling and rational slope) and, for the affine remainder, the first part of Theorem 9. These arguments work in type A with the integers given. They use neither Abel-specific recovery nor analytic drift. |
+| [Abel-G6](#abel-g6) → [Abel-G3](#abel-g3) | [Abel-G](#abel-g) | [Change-of-Base](#change-of-base) | — | §4 cites §1 for analytic nonconstancy (Theorem 6.6). Lemma 1 and Theorems 2, 3 and 12 supply coordinates and rational dilations. The parameter-free unit comes from Abel-G Theorem 5.1. |
+| [Abel-G6](#abel-g6) → [Abel-G3](#abel-g3) → [Change-of-Base](#change-of-base) | — | — | [Abel](#abel) | Abel-G3 §1 (analytic drift) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A. |
+| [Abel-G6](#abel-g6) → [Abel-G3](#abel-g3) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is the unit in Theorem 5.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -386,8 +453,9 @@ This paper cites no other paper in this collection.
 **Two exponential maps determine the scale of Abel differences**  
 [2612.12050v2](https://hexagonmath.org/2612.12050v2) · `Kato2026RelativeInvariants`
 
-**Cited by** [Abel-G4-G7](#abel-g4-g7), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)  
-**Indirect inputs** —
+**Cited by** [Abel-G4-G7](#abel-g4-g7), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -404,8 +472,9 @@ This paper cites no other paper in this collection.
 **Arithmetic from ratios on a common domain**  
 [2612.12152v2](https://hexagonmath.org/2612.12152v2) · `Kato2026RelativeArithmetic`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)  
-**Indirect inputs** —
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -420,8 +489,9 @@ This paper cites no other paper in this collection.
 **Named iterates and a variable base: limits of arithmetic recovery**  
 [2612.12195v3](https://hexagonmath.org/2612.12195v3) · `Kato2026IterationInformation`
 
-**Cited by** [Iteration-Successor](#iteration-successor), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)  
-**Indirect inputs** —
+**Cited by** [Iteration-Successor](#iteration-successor), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -435,8 +505,16 @@ This paper cites no other paper in this collection.
 **Free generation by Kneser tetrations and the exclusion of successor**  
 [2612.12397v3](https://hexagonmath.org/2612.12397v3) · `Kato2026IterationSuccessor`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)  
-**Indirect inputs** [Change-of-Base](#change-of-base)
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)
+
+- **Paper-level candidates** [Change-of-Base](#change-of-base)
+- **Confirmed proof inputs** —
+- **Hypothesis only** —
+- **Excluded after review** [Change-of-Base](#change-of-base)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Iteration-Successor](#iteration-successor) → [Iteration-Information](#iteration-information) | — | — | [Change-of-Base](#change-of-base) | Corollary 1.2 uses Proposition 6. Its proof combines the finite list in Theorem 2 with isolated zeros on an initial interval. The drift analysis using Theorem A starts later (§6). |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -451,8 +529,19 @@ This paper cites no other paper in this collection.
 **Recovering multiplication from Abel transitions via invariant sets and difference relations**  
 [2612.13354v1](https://hexagonmath.org/2612.13354v1) · `Kato2026AbelInvariantSets`
 
-**Cited by** [Abel-G9](#abel-g9), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
-**Indirect inputs** [Abel](#abel)
+**Cited by** [Abel-G9](#abel-g9), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)
+
+- **Paper-level candidates** [Abel](#abel)
+- **Confirmed proof inputs** —
+- **Hypothesis only** —
+- **Excluded after review** [Abel](#abel)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Abel-G4-G7](#abel-g4-g7) → [Change-of-Base](#change-of-base) | — | — | [Abel](#abel) | Abel-G4-G7 §1 (time integers) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A. |
+| [Abel-G4-G7](#abel-g4-g7) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is the period and density criteria in Proposition 1.2 and Theorem 7.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-G4-G7](#abel-g4-g7) → [Abel-G3](#abel-g3) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base) | The numerical field and clock use Lemma 1 and Theorems 2–3 with the unit from Abel-G Theorem 5.1. Parameter recovery in Theorem 7 also works for arbitrary drift. The analytic corollaries of Theorems 5 and 11 are separate. |
+| [Abel-G4-G7](#abel-g4-g7) → [Abel-G3](#abel-g3) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is the unit in Theorem 5.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -471,8 +560,24 @@ This paper cites no other paper in this collection.
 **Sparse interpolation of Abel transitions and the o-minimal two-group question**  
 [2612.13465v1](https://hexagonmath.org/2612.13465v1) · `Kato2026SparseAbel`
 
-**Cited by** [Abel-G10](#abel-g10), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
-**Indirect inputs** [Abel](#abel)
+**Cited by** [Abel-G10](#abel-g10), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)
+
+- **Paper-level candidates** [Abel](#abel)
+- **Confirmed proof inputs** —
+- **Hypothesis only** —
+- **Excluded after review** [Abel](#abel)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Abel-G9](#abel-g9) → [Change-of-Base](#change-of-base) | — | — | [Abel](#abel) | Abel-G9 §1 (analytic drift) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A. |
+| [Abel-G9](#abel-g9) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Proposition 1.2 and Lemma 4.2. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-G9](#abel-g9) → [Abel-G3](#abel-g3) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base) | The numerical field and clock use Lemma 1 and Theorems 2–3 with the unit from Abel-G Theorem 5.1. Parameter recovery in Theorem 7 also works for arbitrary drift. The analytic corollaries of Theorems 5 and 11 are separate. |
+| [Abel-G9](#abel-g9) → [Abel-G3](#abel-g3) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is the unit in Theorem 5.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-G9](#abel-g9) → [Abel-G4-G7](#abel-g4-g7) | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | — | — | Proposition 3.1 uses the coordinate equivalences of Theorem A and the transfer in Proposition 6.1. Theorem A uses §1 (Theorem 6.6, Proposition 1.2 and the interpreted coordinates of Abel-G3) and the density and integer transfers. |
+| [Abel-G9](#abel-g9) → [Abel-G4-G7](#abel-g4-g7) → [Change-of-Base](#change-of-base) | — | — | [Abel](#abel) | Abel-G4-G7 §1 (analytic drift) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A. |
+| [Abel-G9](#abel-g9) → [Abel-G4-G7](#abel-g4-g7) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is the period and density criteria in Proposition 1.2 and Theorem 7.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-G9](#abel-g9) → [Abel-G4-G7](#abel-g4-g7) → [Abel-G3](#abel-g3) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base) | The numerical field and clock use Lemma 1 and Theorems 2–3 with the unit from Abel-G Theorem 5.1. Parameter recovery in Theorem 7 also works for arbitrary drift. The analytic corollaries of Theorems 5 and 11 are separate. |
+| [Abel-G9](#abel-g9) → [Abel-G4-G7](#abel-g4-g7) → [Abel-G3](#abel-g3) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is the unit in Theorem 5.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -488,8 +593,19 @@ This paper cites no other paper in this collection.
 **Quasianalytic phases and uniform level bounds for translates of Abel transitions**  
 [2612.13434v1](https://hexagonmath.org/2612.13434v1) · `Kato2026QuasianalyticAbel`
 
-**Cited by** [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
-**Indirect inputs** [Abel](#abel)
+**Cited by** [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)
+
+- **Paper-level candidates** [Abel](#abel)
+- **Confirmed proof inputs** —
+- **Hypothesis only** —
+- **Excluded after review** [Abel](#abel)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Abel-G8](#abel-g8) → [Change-of-Base](#change-of-base) | — | — | [Abel](#abel) | Abel-G8 §§1–2 (nonconstant drift) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A. |
+| [Abel-G8](#abel-g8) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Proposition 1.2 and the derivative bounds in Lemma 4.2. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-G8](#abel-g8) → [Abel-G3](#abel-g3) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base) | The numerical field and clock use Lemma 1 and Theorems 2–3 with the unit from Abel-G Theorem 5.1. Parameter recovery in Theorem 7 also works for arbitrary drift. The analytic corollaries of Theorems 5 and 11 are separate. |
+| [Abel-G8](#abel-g8) → [Abel-G3](#abel-g3) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is the unit in Theorem 5.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -504,8 +620,9 @@ This paper cites no other paper in this collection.
 **Finite Abel shifts and the o-minimal two-group question**  
 [2701.00083v1](https://hexagonmath.org/2701.00083v1) · `Kato2027FiniteAbelShifts`
 
-**Cited by** [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
-**Indirect inputs** —
+**Cited by** [Abel-G11](#abel-g11), [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -518,8 +635,20 @@ This paper cites no other paper in this collection.
 **Definable sets and multiplication for exponential Abel transitions**  
 [2701.00111v1](https://hexagonmath.org/2701.00111v1) · `Kato2027DefinableAbelTransitions`
 
-**Cited by** [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)  
-**Indirect inputs** [Abel](#abel), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7)
+**Cited by** [Abel-G5](#abel-g5), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)
+
+- **Paper-level candidates** [Abel](#abel), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7)
+- **Confirmed proof inputs** —
+- **Hypothesis only** —
+- **Excluded after review** [Abel](#abel), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Abel-G11](#abel-g11) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Theorem 2.1 in Proposition 5.2. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-G11](#abel-g11) → [Abel-G8](#abel-g8) | — | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | §2 uses the inverse branches in Lemma 2.1 and the weight in Theorem 1 for (1a)–(1c). The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds. |
+| [Abel-G11](#abel-g11) → [Abel-G9](#abel-g9) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7) | §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate. |
+| [Abel-G11](#abel-g11) → [Abel-G9](#abel-g9) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-G11](#abel-g11) → [Change-of-Base](#change-of-base) | — | — | [Abel](#abel) | Abel-G11 Proposition 5.1 (periods) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -537,8 +666,28 @@ This paper cites no other paper in this collection.
 **Growth tests on finite intervals and rigidity of interpolation for Abel transitions**  
 [2701.00227v1](https://hexagonmath.org/2701.00227v1) · `Kato2027AbelGrowthTests`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)  
-**Indirect inputs** [Abel](#abel), [Abel-G4-G7](#abel-g4-g7)
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Abel-Transitions-Survey](#abel-transitions-survey)
+
+- **Paper-level candidates** [Abel](#abel), [Abel-G4-G7](#abel-g4-g7)
+- **Confirmed proof inputs** —
+- **Hypothesis only** —
+- **Excluded after review** [Abel](#abel), [Abel-G4-G7](#abel-g4-g7)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Abel-G5](#abel-g5) → [Change-of-Base](#change-of-base) | — | — | [Abel](#abel) | Abel-G5 §1 and Appendix B (analytic obstruction) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A. |
+| [Abel-G5](#abel-g5) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Lemma 3.1 and the order criterion in Proposition 1.2. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-G5](#abel-g5) → [Abel-G2](#abel-g2) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base) | §9 uses Theorem 11(iii), whose proof invokes Abel-G Proposition 1.2 with nonconstancy assumed. Proposition 8 is a separate type A argument. No analytic specialization is needed. |
+| [Abel-G5](#abel-g5) → [Abel-G2](#abel-g2) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Proposition 1.2 with nonconstancy assumed in Theorem 11. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-G5](#abel-g5) → [Abel-G3](#abel-g3) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base) | The numerical field and clock use Lemma 1 and Theorems 2–3 with the unit from Abel-G Theorem 5.1. Parameter recovery in Theorem 7 also works for arbitrary drift. The analytic corollaries of Theorems 5 and 11 are separate. |
+| [Abel-G5](#abel-g5) → [Abel-G3](#abel-g3) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is the unit in Theorem 5.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-G5](#abel-g5) → [Abel-G8](#abel-g8) | — | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | §11 uses Theorem 1 for the quasianalytic bound on the limiting profile. Nonconstancy is supplied separately. The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds. |
+| [Abel-G5](#abel-g5) → [Abel-G9](#abel-g9) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7) | Appendix A uses the tail error of Lemma 1.1. Appendix B uses the successor construction of Propositions 2.6–2.7. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate. |
+| [Abel-G5](#abel-g5) → [Abel-G9](#abel-g9) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-G5](#abel-g5) → [Abel-G11](#abel-g11) | [Abel-G9](#abel-g9), [Abel-G8](#abel-g8) | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g) | §12 uses Theorem 1.1 and the flat extension from Proposition 5.2. Theorem 3.1 uses Theorem 2.1 with §2 conjugacy inputs from Abel-G8 and Abel-G9 and Fact 2.A from Abel-G10. Theorem 1.1 also applies Fact 2.B (Abel-G10 Theorem 4.1) to the orbit in §4. Proposition 5.1 and the null-sequence step in Proposition 5.2 are outside this argument. |
+| [Abel-G5](#abel-g5) → [Abel-G11](#abel-g11) → [Abel-G8](#abel-g8) | — | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | §2 uses the inverse branches in Lemma 2.1 and the weight in Theorem 1 for (1a)–(1c). The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds. |
+| [Abel-G5](#abel-g5) → [Abel-G11](#abel-g11) → [Abel-G9](#abel-g9) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7) | §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate. |
+| [Abel-G5](#abel-g5) → [Abel-G11](#abel-g11) → [Abel-G9](#abel-g9) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -559,8 +708,9 @@ This paper cites no other paper in this collection.
 **Local Convergence and Minimal Semialgebraic Realizations of Analytic Orbits**  
 [2701.00740v1](https://hexagonmath.org/2701.00740v1) · `Kato2027IterationDimension`
 
-**Cited by** [Iteration-Radicals](#iteration-radicals), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
-**Indirect inputs** —
+**Cited by** [Iteration-Radicals](#iteration-radicals), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)
+
+No indirect candidates.
 
 This paper cites no other paper in this collection.
 
@@ -571,8 +721,9 @@ This paper cites no other paper in this collection.
 **Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures**  
 [2701.00783v1](https://hexagonmath.org/2701.00783v1) · `Kato2027IterationRadicals`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
-**Indirect inputs** —
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -585,8 +736,9 @@ This paper cites no other paper in this collection.
 **Frequency identification after arbitrary erasures in a polynomial trend**  
 [2701.00909v1](https://hexagonmath.org/2701.00909v1) · `Kato2027FrequencyErasures`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
-**Indirect inputs** —
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure)
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -599,8 +751,19 @@ This paper cites no other paper in this collection.
 **Recovering Mathematical Structure from Partial Information: Relative quantities, iteration, rigidity, and statistical identification**  
 [2701.00948v1](https://hexagonmath.org/2701.00948v1) · `Kato2027RecoveringMathematicalStructure`
 
-**Cited by** [Relative-Entropy-Survey](#relative-entropy-survey), [Abel-Transitions-Survey](#abel-transitions-survey), [Tetration-Rigidity-Survey](#tetration-rigidity-survey), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)  
-**Indirect inputs** [Abel](#abel), [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10)
+**Cited by** [Relative-Entropy-Survey](#relative-entropy-survey), [Abel-Transitions-Survey](#abel-transitions-survey), [Tetration-Rigidity-Survey](#tetration-rigidity-survey), [Relative-Arithmetic-Survey](#relative-arithmetic-survey)
+
+- **Paper-level candidates** [Abel](#abel), [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10)
+- **Confirmed proof inputs** [Abel-G](#abel-g), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10)
+- **Hypothesis only** —
+- **Excluded after review** [Abel](#abel), [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Recovering-Mathematical-Structure](#recovering-mathematical-structure) → [Abel-G11](#abel-g11) | [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10) | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g) | Corollary 5.2 uses Theorem 1.1. Theorem 3.1 uses Theorem 2.1 with §2 conjugacy inputs from Abel-G8 and Abel-G9 and Fact 2.A from Abel-G10. Theorem 1.1 also applies Fact 2.B (Abel-G10 Theorem 4.1) to the orbit in §4. Proposition 5.1 and the null-sequence step in Proposition 5.2 are outside this argument. |
+| [Recovering-Mathematical-Structure](#recovering-mathematical-structure) → [Abel-G11](#abel-g11) → [Abel-G8](#abel-g8) | — | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | §2 uses the inverse branches in Lemma 2.1 and the weight in Theorem 1 for (1a)–(1c). The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds. |
+| [Recovering-Mathematical-Structure](#recovering-mathematical-structure) → [Abel-G11](#abel-g11) → [Abel-G9](#abel-g9) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7) | §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate. |
+| [Recovering-Mathematical-Structure](#recovering-mathematical-structure) → [Abel-G11](#abel-g11) → [Abel-G9](#abel-g9) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -646,8 +809,16 @@ This paper cites no other paper in this collection.
 **Identifying Relative Entropy from Constrained Choice**  
 [2701.01472v1](https://hexagonmath.org/2701.01472v1) · `Kato2027RelativeEntropySurvey`
 
-**Cited by** —  
-**Indirect inputs** [KL-H](#kl-h)
+**Cited by** —
+
+- **Paper-level candidates** [KL-H](#kl-h)
+- **Confirmed proof inputs** —
+- **Hypothesis only** —
+- **Excluded after review** [KL-H](#kl-h)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Relative-Entropy-Survey](#relative-entropy-survey) → [KL-I2](#kl-i2) | — | — | [KL-H](#kl-h) | §8.3 uses the upper bound in Theorem 7.1(2). Equation (6), the half-line argument in Theorem 3 and Proposition 4, and the centered comparisons give the bound. Theorem 3 adapts the method of KL-H Lemma 2 and proves the estimate afresh. Theorem 1 uses KL-H directly. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -666,8 +837,31 @@ This paper cites no other paper in this collection.
 **Abel Transitions and the Limits of Arithmetic Recovery**  
 [2701.01474v1](https://hexagonmath.org/2701.01474v1) · `Kato2027AbelTransitionsSurvey`
 
-**Cited by** —  
-**Indirect inputs** [Abel](#abel), [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7)
+**Cited by** —
+
+- **Paper-level candidates** [Abel](#abel), [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7)
+- **Confirmed proof inputs** [Abel-G](#abel-g), [Abel-G2](#abel-g2)
+- **Hypothesis only** —
+- **Excluded after review** [Abel](#abel), [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G6](#abel-g6) | [Abel-G2](#abel-g2) | — | [Abel-G](#abel-g), [Abel-G3](#abel-g3) | §6.5 applies only the finite-slope part of Theorem 2. Its denominator argument uses Theorem 1 and Abel-G2 Proposition 8. The survey supplies the time coordinates and integer hypothesis itself. The Abel application in §4 is separate. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G6](#abel-g6) → [Abel-G2](#abel-g2) | — | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g) | Theorems 1–2 use Proposition 8 (integer sampling and rational slope) and, for the affine remainder, the first part of Theorem 9. These arguments work in type A with the integers given. They use neither Abel-specific recovery nor analytic drift. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G9](#abel-g9) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7) | §11.3 uses Proposition 2.6. Its successor and exponential use the sample errors and derivative asymptotics of Lemma 1.1. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G9](#abel-g9) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G8](#abel-g8) | — | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | §§7.1–7.2 use the inverse branches and common weight of Theorem 1. The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G11](#abel-g11) | [Abel-G9](#abel-g9), [Abel-G8](#abel-g8) | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g) | Input 7.1 uses Theorem 3.1. Theorem 3.1 uses Theorem 2.1 with §2 conjugacy inputs from Abel-G8 and Abel-G9 and Fact 2.A from Abel-G10. Proposition 5.1 and the null-sequence step in Proposition 5.2 are outside this argument. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G11](#abel-g11) → [Abel-G8](#abel-g8) | — | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | §2 uses the inverse branches in Lemma 2.1 and the weight in Theorem 1 for (1a)–(1c). The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G11](#abel-g11) → [Abel-G9](#abel-g9) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7) | §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G11](#abel-g11) → [Abel-G9](#abel-g9) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G5](#abel-g5) | [Abel-G9](#abel-g9), [Abel-G11](#abel-g11) | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G2](#abel-g2), [Abel-G3](#abel-g3), [Abel-G8](#abel-g8) | §11.3 uses Theorems B.1, B.5 and Corollary B.7 via the sample normalization in Appendices A–B and Abel-G9 Proposition 2.6. §13 uses Proposition 12.3 via Abel-G11 §2 and Proposition 5.2. Equation (22) uses the local differentiation in (5). The growth tests, analytic nonflatness and obstruction after B.10 are separate. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G5](#abel-g5) → [Abel-G9](#abel-g9) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7) | Appendix A uses the tail error of Lemma 1.1. Appendix B uses the successor construction of Propositions 2.6–2.7. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G5](#abel-g5) → [Abel-G9](#abel-g9) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G5](#abel-g5) → [Abel-G11](#abel-g11) | [Abel-G9](#abel-g9), [Abel-G8](#abel-g8) | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g) | Proposition 12.3 takes (1a)–(1c) and flat extension from Proposition 5.2. These use both conjugacy references and Fact 2.A(1). The later null-sequence test for multiplication and the analytic period test are separate. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G5](#abel-g5) → [Abel-G11](#abel-g11) → [Abel-G8](#abel-g8) | — | — | [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3) | §2 uses the inverse branches in Lemma 2.1 and the weight in Theorem 1 for (1a)–(1c). The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G5](#abel-g5) → [Abel-G11](#abel-g11) → [Abel-G9](#abel-g9) | [Abel-G](#abel-g) | — | [Change-of-Base](#change-of-base), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7) | §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate. |
+| [Abel-Transitions-Survey](#abel-transitions-survey) → [Abel-G5](#abel-g5) → [Abel-G11](#abel-g11) → [Abel-G9](#abel-g9) → [Abel-G](#abel-g) | — | — | [Change-of-Base](#change-of-base) | The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -692,8 +886,9 @@ This paper cites no other paper in this collection.
 **Rigidity of Continuous Tetration**  
 [2701.01493v1](https://hexagonmath.org/2701.01493v1) · `Kato2027TetrationRigiditySurvey`
 
-**Cited by** —  
-**Indirect inputs** —
+**Cited by** —
+
+No indirect candidates.
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|
@@ -711,8 +906,19 @@ This paper cites no other paper in this collection.
 **Arithmetic from Relative Quantities and Iteration**  
 [2701.01490v1](https://hexagonmath.org/2701.01490v1) · `Kato2027RelativeArithmeticSurvey`
 
-**Cited by** —  
-**Indirect inputs** [Abel-G](#abel-g), [Abel-G3](#abel-g3), [Iteration-Information](#iteration-information), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10)
+**Cited by** —
+
+- **Paper-level candidates** [Abel-G](#abel-g), [Abel-G3](#abel-g3), [Iteration-Information](#iteration-information), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10)
+- **Confirmed proof inputs** [Abel-G](#abel-g), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10)
+- **Hypothesis only** —
+- **Excluded after review** [Abel-G3](#abel-g3), [Iteration-Information](#iteration-information), [Abel-G4-G7](#abel-g4-g7)
+
+| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |
+|---|---|---|---|---|
+| [Relative-Arithmetic-Survey](#relative-arithmetic-survey) → [Iteration-Successor](#iteration-successor) | — | — | [Iteration-Information](#iteration-information) | Theorem 10.2 needs freeness (Theorem 1.1, reduced to Proposition 4.1). Proposition 6 of Iteration-Information enters the separate graph-definability conclusion of Corollary 1.2. |
+| [Relative-Arithmetic-Survey](#relative-arithmetic-survey) → [Abel-G11](#abel-g11) | [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10) | — | [Abel-G](#abel-g) | §14.4 and Proposition 14.2 apply Theorem 1.1. The smooth example is a comparison. Theorem 3.1 uses Theorem 2.1 with §2 conjugacy inputs from Abel-G8 and Abel-G9 and Fact 2.A from Abel-G10. Theorem 1.1 also applies Fact 2.B (Abel-G10 Theorem 4.1) to the orbit in §4. Proposition 5.1 and the null-sequence step in Proposition 5.2 are outside this argument. |
+| [Relative-Arithmetic-Survey](#relative-arithmetic-survey) → [Abel-G11](#abel-g11) → [Abel-G8](#abel-g8) | — | — | [Abel-G](#abel-g), [Abel-G3](#abel-g3) | §2 uses the inverse branches in Lemma 2.1 and the weight in Theorem 1 for (1a)–(1c). The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds. |
+| [Relative-Arithmetic-Survey](#relative-arithmetic-survey) → [Abel-G11](#abel-g11) → [Abel-G9](#abel-g9) | [Abel-G](#abel-g) | — | [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7) | §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate. |
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
 |---|---|---|---|---|

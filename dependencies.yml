@@ -1,4 +1,4 @@
-schema_version: 1
+schema_version: 2
 as_of: '2027-01-02'
 direction: Citing paper to cited paper
 roles:
@@ -27,7 +27,10 @@ papers:
     - Abel-Transitions-Survey
     - Tetration-Rigidity-Survey
     - Relative-Arithmetic-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Exceptional:
     key: Kato2026Pairs
     hexagon: 2612.06796v2
@@ -38,7 +41,10 @@ papers:
     - Sum-Direct
     - Recovering-Mathematical-Structure
     - Tetration-Rigidity-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Bayesian:
     key: Kato2026Bayes
     hexagon: 2612.06807v2
@@ -48,16 +54,21 @@ papers:
     - Exceptional
     - Recovering-Mathematical-Structure
     - Tetration-Rigidity-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Sum-Direct:
     key: Kato2026Relations
     hexagon: 2612.07299v2
-    title: 'Linear relations associated with integer tetration: Polynomial independence and algebraic
-      rigidity'
+    title: 'Linear relations associated with integer tetration: Polynomial independence and algebraic rigidity'
     cited_by:
     - Recovering-Mathematical-Structure
     - Tetration-Rigidity-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Change-of-Base:
     key: Kato2026Integers
     hexagon: 2612.08229v2
@@ -80,28 +91,35 @@ papers:
     - Abel-Transitions-Survey
     - Tetration-Rigidity-Survey
     - Relative-Arithmetic-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   MomentDepth-A:
     key: Kato2026MomentDepth
     hexagon: 2612.10138v1
-    title: 'Maximum halfspace depth on the moment curve: Uniqueness in every dimension and exact values
-      through dimension seven'
+    title: 'Maximum halfspace depth on the moment curve: Uniqueness in every dimension and exact values through dimension seven'
     cited_by:
     - RobustQuadrature-B
     - Grid-D
     - Period-E
     - Recovering-Mathematical-Structure
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   RobustQuadrature-B:
     key: Kato2026RobustQuadrature
     hexagon: 2612.10199v2
-    title: 'Optimal deletion-robust quadrature for arbitrary interior moment targets: Exact sample counts
-      and stability of positive weights'
+    title: 'Optimal deletion-robust quadrature for arbitrary interior moment targets: Exact sample counts and stability of positive weights'
     cited_by:
     - Grid-D
     - Period-E
     - Recovering-Mathematical-Structure
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   IterationPairs-C:
     key: Kato2026IterationPairs
     hexagon: 2612.10176v2
@@ -113,17 +131,23 @@ papers:
     - Abel-G4-G7
     - Recovering-Mathematical-Structure
     - Relative-Arithmetic-Survey
-    indirect_inputs:
+    indirect_candidates:
+    - Abel
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded:
     - Abel
   Grid-D:
     key: Kato2026Grid
     hexagon: 2612.10361v2
-    title: 'Deletion robustness on equally spaced moment curves: The cost of prescribing the empirical
-      mean'
+    title: 'Deletion robustness on equally spaced moment curves: The cost of prescribing the empirical mean'
     cited_by:
     - Period-E
     - Recovering-Mathematical-Structure
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Period-E:
     key: Kato2026Period
     hexagon: 2612.10393v2
@@ -132,7 +156,10 @@ papers:
     - Frequency-F
     - KL-H
     - Recovering-Mathematical-Structure
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Abel-G:
     key: Kato2026AbelTransitions
     hexagon: 2612.10405v2
@@ -150,7 +177,11 @@ papers:
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
     - Relative-Arithmetic-Survey
-    indirect_inputs:
+    indirect_candidates:
+    - Abel
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded:
     - Abel
   Frequency-F:
     key: Kato2026Frequency
@@ -159,7 +190,10 @@ papers:
     cited_by:
     - Frequency-Erasures
     - Recovering-Mathematical-Structure
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Abel-G2:
     key: Kato2026BeyondHalvingScale
     hexagon: 2612.10576v2
@@ -172,7 +206,11 @@ papers:
     - Abel-G5
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
-    indirect_inputs:
+    indirect_candidates:
+    - Abel
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded:
     - Abel
   KL-H:
     key: Kato2026RelativeEntropy
@@ -186,7 +224,10 @@ papers:
     - KL-I3
     - Recovering-Mathematical-Structure
     - Relative-Entropy-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Abel-G3:
     key: Kato2026AbelParameterRecovery
     hexagon: 2612.10843v2
@@ -201,7 +242,11 @@ papers:
     - Abel-G5
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
-    indirect_inputs:
+    indirect_candidates:
+    - Abel
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded:
     - Abel
   KL-I1:
     key: Kato2026ConstrainedChoice
@@ -213,7 +258,10 @@ papers:
     - KL-I3
     - Recovering-Mathematical-Structure
     - Relative-Entropy-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   KL-J1:
     key: Kato2026LikelihoodTilts
     hexagon: 2612.11098v2
@@ -222,18 +270,23 @@ papers:
     - KL-J2
     - Recovering-Mathematical-Structure
     - Relative-Entropy-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   KL-I2:
     key: Kato2026KLChoiceStability
     hexagon: 2612.11147v2
-    title: Stability of KL choice and finite-design estimation of information costs under a three-point
-      mean constraint
+    title: Stability of KL choice and finite-design estimation of information costs under a three-point mean constraint
     cited_by:
     - KL-J2
     - KL-I3
     - Recovering-Mathematical-Structure
     - Relative-Entropy-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   KL-J2:
     key: Kato2026LikelihoodTiltSensitivity
     hexagon: 2612.11284v2
@@ -241,7 +294,10 @@ papers:
     cited_by:
     - Recovering-Mathematical-Structure
     - Relative-Entropy-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   KL-I3:
     key: Kato2026RewardRecovery
     hexagon: 2612.11320v2
@@ -249,7 +305,10 @@ papers:
     cited_by:
     - Recovering-Mathematical-Structure
     - Relative-Entropy-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Abel-G6:
     key: Kato2026AbelCentralizers
     hexagon: 2612.12010v2
@@ -259,9 +318,14 @@ papers:
     - Abel-G5
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
-    indirect_inputs:
+    indirect_candidates:
     - Abel
     - Change-of-Base
+    confirmed_proof: []
+    confirmed_hypothesis:
+    - Change-of-Base
+    excluded:
+    - Abel
   Relative-Invariants:
     key: Kato2026RelativeInvariants
     hexagon: 2612.12050v2
@@ -270,7 +334,10 @@ papers:
     - Abel-G4-G7
     - Recovering-Mathematical-Structure
     - Relative-Arithmetic-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Relative-Arithmetic:
     key: Kato2026RelativeArithmetic
     hexagon: 2612.12152v2
@@ -278,7 +345,10 @@ papers:
     cited_by:
     - Recovering-Mathematical-Structure
     - Relative-Arithmetic-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Iteration-Information:
     key: Kato2026IterationInformation
     hexagon: 2612.12195v3
@@ -287,7 +357,10 @@ papers:
     - Iteration-Successor
     - Recovering-Mathematical-Structure
     - Relative-Arithmetic-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Iteration-Successor:
     key: Kato2026IterationSuccessor
     hexagon: 2612.12397v3
@@ -295,7 +368,11 @@ papers:
     cited_by:
     - Recovering-Mathematical-Structure
     - Relative-Arithmetic-Survey
-    indirect_inputs:
+    indirect_candidates:
+    - Change-of-Base
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded:
     - Change-of-Base
   Abel-G4-G7:
     key: Kato2026AbelInvariantSets
@@ -305,7 +382,11 @@ papers:
     - Abel-G9
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
-    indirect_inputs:
+    indirect_candidates:
+    - Abel
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded:
     - Abel
   Abel-G9:
     key: Kato2026SparseAbel
@@ -317,7 +398,11 @@ papers:
     - Abel-G5
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
-    indirect_inputs:
+    indirect_candidates:
+    - Abel
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded:
     - Abel
   Abel-G8:
     key: Kato2026QuasianalyticAbel
@@ -328,7 +413,11 @@ papers:
     - Abel-G5
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
-    indirect_inputs:
+    indirect_candidates:
+    - Abel
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded:
     - Abel
   Abel-G10:
     key: Kato2027FiniteAbelShifts
@@ -339,7 +428,10 @@ papers:
     - Abel-G5
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Abel-G11:
     key: Kato2027DefinableAbelTransitions
     hexagon: 2701.00111v1
@@ -349,7 +441,13 @@ papers:
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
     - Relative-Arithmetic-Survey
-    indirect_inputs:
+    indirect_candidates:
+    - Abel
+    - Abel-G3
+    - Abel-G4-G7
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded:
     - Abel
     - Abel-G3
     - Abel-G4-G7
@@ -360,7 +458,12 @@ papers:
     cited_by:
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
-    indirect_inputs:
+    indirect_candidates:
+    - Abel
+    - Abel-G4-G7
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded:
     - Abel
     - Abel-G4-G7
   Iteration-Dimension:
@@ -370,32 +473,40 @@ papers:
     cited_by:
     - Iteration-Radicals
     - Recovering-Mathematical-Structure
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Iteration-Radicals:
     key: Kato2027IterationRadicals
     hexagon: 2701.00783v1
     title: Rational and Radical Realizations of Analytic Orbits via Towers of Normal Closures
     cited_by:
     - Recovering-Mathematical-Structure
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Frequency-Erasures:
     key: Kato2027FrequencyErasures
     hexagon: 2701.00909v1
     title: Frequency identification after arbitrary erasures in a polynomial trend
     cited_by:
     - Recovering-Mathematical-Structure
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Recovering-Mathematical-Structure:
     key: Kato2027RecoveringMathematicalStructure
     hexagon: 2701.00948v1
-    title: 'Recovering Mathematical Structure from Partial Information: Relative quantities, iteration,
-      rigidity, and statistical identification'
+    title: 'Recovering Mathematical Structure from Partial Information: Relative quantities, iteration, rigidity, and statistical identification'
     cited_by:
     - Relative-Entropy-Survey
     - Abel-Transitions-Survey
     - Tetration-Rigidity-Survey
     - Relative-Arithmetic-Survey
-    indirect_inputs:
+    indirect_candidates:
     - Abel
     - Change-of-Base
     - Abel-G
@@ -404,23 +515,47 @@ papers:
     - Abel-G9
     - Abel-G8
     - Abel-G10
+    confirmed_proof:
+    - Abel-G
+    - Abel-G9
+    - Abel-G8
+    - Abel-G10
+    confirmed_hypothesis: []
+    excluded:
+    - Abel
+    - Change-of-Base
+    - Abel-G3
+    - Abel-G4-G7
   Relative-Entropy-Survey:
     key: Kato2027RelativeEntropySurvey
     hexagon: 2701.01472v1
     title: Identifying Relative Entropy from Constrained Choice
     cited_by: []
-    indirect_inputs:
+    indirect_candidates:
+    - KL-H
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded:
     - KL-H
   Abel-Transitions-Survey:
     key: Kato2027AbelTransitionsSurvey
     hexagon: 2701.01474v1
     title: Abel Transitions and the Limits of Arithmetic Recovery
     cited_by: []
-    indirect_inputs:
+    indirect_candidates:
     - Abel
     - Change-of-Base
     - Abel-G
     - Abel-G2
+    - Abel-G3
+    - Abel-G4-G7
+    confirmed_proof:
+    - Abel-G
+    - Abel-G2
+    confirmed_hypothesis: []
+    excluded:
+    - Abel
+    - Change-of-Base
     - Abel-G3
     - Abel-G4-G7
   Tetration-Rigidity-Survey:
@@ -428,13 +563,16 @@ papers:
     hexagon: 2701.01493v1
     title: Rigidity of Continuous Tetration
     cited_by: []
-    indirect_inputs: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
   Relative-Arithmetic-Survey:
     key: Kato2027RelativeArithmeticSurvey
     hexagon: 2701.01490v1
     title: Arithmetic from Relative Quantities and Iteration
     cited_by: []
-    indirect_inputs:
+    indirect_candidates:
     - Abel-G
     - Abel-G3
     - Iteration-Information
@@ -442,6 +580,16 @@ papers:
     - Abel-G9
     - Abel-G8
     - Abel-G10
+    confirmed_proof:
+    - Abel-G
+    - Abel-G9
+    - Abel-G8
+    - Abel-G10
+    confirmed_hypothesis: []
+    excluded:
+    - Abel-G3
+    - Iteration-Information
+    - Abel-G4-G7
 citations:
 - source: Abel
   target: Exceptional
@@ -1941,3 +2089,746 @@ citations:
   bibliography: https://hexagonmath.org/pdf/2701.01490v1#page=43
   note: The introduction places the survey in the broader reconstruction programme and retains the numerical
     reference labels of the overview.
+reviewed_versions:
+  Abel: 2612.06091v2
+  Exceptional: 2612.06796v2
+  Bayesian: 2612.06807v2
+  Sum-Direct: 2612.07299v2
+  Change-of-Base: 2612.08229v2
+  MomentDepth-A: 2612.10138v1
+  RobustQuadrature-B: 2612.10199v2
+  IterationPairs-C: 2612.10176v2
+  Grid-D: 2612.10361v2
+  Period-E: 2612.10393v2
+  Abel-G: 2612.10405v2
+  Frequency-F: 2612.10553v2
+  Abel-G2: 2612.10576v2
+  KL-H: 2612.10586v2
+  Abel-G3: 2612.10843v2
+  KL-I1: 2612.10978v2
+  KL-J1: 2612.11098v2
+  KL-I2: 2612.11147v2
+  KL-J2: 2612.11284v2
+  KL-I3: 2612.11320v2
+  Abel-G6: 2612.12010v2
+  Relative-Invariants: 2612.12050v2
+  Relative-Arithmetic: 2612.12152v2
+  Iteration-Information: 2612.12195v3
+  Iteration-Successor: 2612.12397v3
+  Abel-G4-G7: 2612.13354v1
+  Abel-G9: 2612.13465v1
+  Abel-G8: 2612.13434v1
+  Abel-G10: 2701.00083v1
+  Abel-G11: 2701.00111v1
+  Abel-G5: 2701.00227v1
+  Iteration-Dimension: 2701.00740v1
+  Iteration-Radicals: 2701.00783v1
+  Frequency-Erasures: 2701.00909v1
+  Recovering-Mathematical-Structure: 2701.00948v1
+  Relative-Entropy-Survey: 2701.01472v1
+  Abel-Transitions-Survey: 2701.01474v1
+  Tetration-Rigidity-Survey: 2701.01493v1
+  Relative-Arithmetic-Survey: 2701.01490v1
+reviews:
+- chain:
+  - IterationPairs-C
+  - Change-of-Base
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel
+  reason: IterationPairs-C Corollary 3.4 and Proposition 3.6 uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A.
+- chain:
+  - Abel-G
+  - Change-of-Base
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel
+  reason: Abel-G Fact 1.1 uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A.
+- chain:
+  - Abel-G2
+  - Change-of-Base
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel
+  reason: Abel-G2 Theorems 4 and 11 (analytic case) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A.
+- chain:
+  - Abel-G2
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Lemma 3.1 and the conditional criteria of Proposition 1.2 and Theorem 2.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G3
+  - Change-of-Base
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel
+  reason: Abel-G3 Theorems 5 and 11 (analytic case) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A.
+- chain:
+  - Abel-G3
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Theorem 5.1 and the transfer criteria of Proposition 1.2 and Theorem 7.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G6
+  - Abel-G
+  proof: []
+  hypothesis:
+  - Change-of-Base
+  stop: []
+  reason: §4 invokes §1 of Abel-G for analytic pairs. Fact 1.1 uses Theorem 6.6 to check nonconstant drift. Proposition 1.2 itself takes nonconstancy as a hypothesis for integer recovery.
+- chain:
+  - Abel-G6
+  - Abel-G
+  - Change-of-Base
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel
+  reason: Abel-G §1 (analytic drift) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A.
+- chain:
+  - Abel-G6
+  - Abel-G2
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  reason: Theorems 1–2 use Proposition 8 (integer sampling and rational slope) and, for the affine remainder, the first part of Theorem 9. These arguments work in type A with the integers given. They use neither Abel-specific recovery nor analytic drift.
+- chain:
+  - Abel-G6
+  - Abel-G3
+  proof:
+  - Abel-G
+  hypothesis:
+  - Change-of-Base
+  stop: []
+  reason: §4 cites §1 for analytic nonconstancy (Theorem 6.6). Lemma 1 and Theorems 2, 3 and 12 supply coordinates and rational dilations. The parameter-free unit comes from Abel-G Theorem 5.1.
+- chain:
+  - Abel-G6
+  - Abel-G3
+  - Change-of-Base
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel
+  reason: Abel-G3 §1 (analytic drift) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A.
+- chain:
+  - Abel-G6
+  - Abel-G3
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is the unit in Theorem 5.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Iteration-Successor
+  - Iteration-Information
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: Corollary 1.2 uses Proposition 6. Its proof combines the finite list in Theorem 2 with isolated zeros on an initial interval. The drift analysis using Theorem A starts later (§6).
+- chain:
+  - Abel-G4-G7
+  - Change-of-Base
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel
+  reason: Abel-G4-G7 §1 (time integers) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A.
+- chain:
+  - Abel-G4-G7
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is the period and density criteria in Proposition 1.2 and Theorem 7.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G4-G7
+  - Abel-G3
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The numerical field and clock use Lemma 1 and Theorems 2–3 with the unit from Abel-G Theorem 5.1. Parameter recovery in Theorem 7 also works for arbitrary drift. The analytic corollaries of Theorems 5 and 11 are separate.
+- chain:
+  - Abel-G4-G7
+  - Abel-G3
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is the unit in Theorem 5.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G9
+  - Change-of-Base
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel
+  reason: Abel-G9 §1 (analytic drift) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A.
+- chain:
+  - Abel-G9
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Proposition 1.2 and Lemma 4.2. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G9
+  - Abel-G3
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The numerical field and clock use Lemma 1 and Theorems 2–3 with the unit from Abel-G Theorem 5.1. Parameter recovery in Theorem 7 also works for arbitrary drift. The analytic corollaries of Theorems 5 and 11 are separate.
+- chain:
+  - Abel-G9
+  - Abel-G3
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is the unit in Theorem 5.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G9
+  - Abel-G4-G7
+  proof:
+  - Change-of-Base
+  - Abel-G
+  - Abel-G3
+  hypothesis: []
+  stop: []
+  reason: Proposition 3.1 uses the coordinate equivalences of Theorem A and the transfer in Proposition 6.1. Theorem A uses §1 (Theorem 6.6, Proposition 1.2 and the interpreted coordinates of Abel-G3) and the density and integer transfers.
+- chain:
+  - Abel-G9
+  - Abel-G4-G7
+  - Change-of-Base
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel
+  reason: Abel-G4-G7 §1 (analytic drift) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A.
+- chain:
+  - Abel-G9
+  - Abel-G4-G7
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is the period and density criteria in Proposition 1.2 and Theorem 7.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G9
+  - Abel-G4-G7
+  - Abel-G3
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The numerical field and clock use Lemma 1 and Theorems 2–3 with the unit from Abel-G Theorem 5.1. Parameter recovery in Theorem 7 also works for arbitrary drift. The analytic corollaries of Theorems 5 and 11 are separate.
+- chain:
+  - Abel-G9
+  - Abel-G4-G7
+  - Abel-G3
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is the unit in Theorem 5.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G8
+  - Change-of-Base
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel
+  reason: Abel-G8 §§1–2 (nonconstant drift) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A.
+- chain:
+  - Abel-G8
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Proposition 1.2 and the derivative bounds in Lemma 4.2. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G8
+  - Abel-G3
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The numerical field and clock use Lemma 1 and Theorems 2–3 with the unit from Abel-G Theorem 5.1. Parameter recovery in Theorem 7 also works for arbitrary drift. The analytic corollaries of Theorems 5 and 11 are separate.
+- chain:
+  - Abel-G8
+  - Abel-G3
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is the unit in Theorem 5.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G11
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Theorem 2.1 in Proposition 5.2. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G11
+  - Abel-G8
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  - Abel-G3
+  reason: §2 uses the inverse branches in Lemma 2.1 and the weight in Theorem 1 for (1a)–(1c). The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds.
+- chain:
+  - Abel-G11
+  - Abel-G9
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G3
+  - Abel-G4-G7
+  reason: §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate.
+- chain:
+  - Abel-G11
+  - Abel-G9
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G11
+  - Change-of-Base
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel
+  reason: Abel-G11 Proposition 5.1 (periods) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A.
+- chain:
+  - Abel-G5
+  - Change-of-Base
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel
+  reason: Abel-G5 §1 and Appendix B (analytic obstruction) uses Theorem 6.6. Its proof sums increments and applies Theorem 4.1 to the conjugacy. The Kneser inputs F1–F5 serve Theorems B and C and Appendix A.
+- chain:
+  - Abel-G5
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Lemma 3.1 and the order criterion in Proposition 1.2. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G5
+  - Abel-G2
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: §9 uses Theorem 11(iii), whose proof invokes Abel-G Proposition 1.2 with nonconstancy assumed. Proposition 8 is a separate type A argument. No analytic specialization is needed.
+- chain:
+  - Abel-G5
+  - Abel-G2
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Proposition 1.2 with nonconstancy assumed in Theorem 11. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G5
+  - Abel-G3
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The numerical field and clock use Lemma 1 and Theorems 2–3 with the unit from Abel-G Theorem 5.1. Parameter recovery in Theorem 7 also works for arbitrary drift. The analytic corollaries of Theorems 5 and 11 are separate.
+- chain:
+  - Abel-G5
+  - Abel-G3
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is the unit in Theorem 5.1. The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G5
+  - Abel-G8
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  - Abel-G3
+  reason: §11 uses Theorem 1 for the quasianalytic bound on the limiting profile. Nonconstancy is supplied separately. The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds.
+- chain:
+  - Abel-G5
+  - Abel-G9
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G3
+  - Abel-G4-G7
+  reason: Appendix A uses the tail error of Lemma 1.1. Appendix B uses the successor construction of Propositions 2.6–2.7. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate.
+- chain:
+  - Abel-G5
+  - Abel-G9
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-G5
+  - Abel-G11
+  proof:
+  - Abel-G9
+  - Abel-G8
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  reason: §12 uses Theorem 1.1 and the flat extension from Proposition 5.2. Theorem 3.1 uses Theorem 2.1 with §2 conjugacy inputs from Abel-G8 and Abel-G9 and Fact 2.A from Abel-G10. Theorem 1.1 also applies Fact 2.B (Abel-G10 Theorem 4.1) to the orbit in §4. Proposition 5.1 and the null-sequence step in Proposition 5.2 are outside this argument.
+- chain:
+  - Abel-G5
+  - Abel-G11
+  - Abel-G8
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  - Abel-G3
+  reason: §2 uses the inverse branches in Lemma 2.1 and the weight in Theorem 1 for (1a)–(1c). The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds.
+- chain:
+  - Abel-G5
+  - Abel-G11
+  - Abel-G9
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G3
+  - Abel-G4-G7
+  reason: §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate.
+- chain:
+  - Abel-G5
+  - Abel-G11
+  - Abel-G9
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Recovering-Mathematical-Structure
+  - Abel-G11
+  proof:
+  - Abel-G9
+  - Abel-G8
+  - Abel-G10
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  reason: Corollary 5.2 uses Theorem 1.1. Theorem 3.1 uses Theorem 2.1 with §2 conjugacy inputs from Abel-G8 and Abel-G9 and Fact 2.A from Abel-G10. Theorem 1.1 also applies Fact 2.B (Abel-G10 Theorem 4.1) to the orbit in §4. Proposition 5.1 and the null-sequence step in Proposition 5.2 are outside this argument.
+- chain:
+  - Recovering-Mathematical-Structure
+  - Abel-G11
+  - Abel-G8
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  - Abel-G3
+  reason: §2 uses the inverse branches in Lemma 2.1 and the weight in Theorem 1 for (1a)–(1c). The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds.
+- chain:
+  - Recovering-Mathematical-Structure
+  - Abel-G11
+  - Abel-G9
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G3
+  - Abel-G4-G7
+  reason: §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate.
+- chain:
+  - Recovering-Mathematical-Structure
+  - Abel-G11
+  - Abel-G9
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Relative-Entropy-Survey
+  - KL-I2
+  proof: []
+  hypothesis: []
+  stop:
+  - KL-H
+  reason: §8.3 uses the upper bound in Theorem 7.1(2). Equation (6), the half-line argument in Theorem 3 and Proposition 4, and the centered comparisons give the bound. Theorem 3 adapts the method of KL-H Lemma 2 and proves the estimate afresh. Theorem 1 uses KL-H directly.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G6
+  proof:
+  - Abel-G2
+  hypothesis: []
+  stop:
+  - Abel-G
+  - Abel-G3
+  reason: §6.5 applies only the finite-slope part of Theorem 2. Its denominator argument uses Theorem 1 and Abel-G2 Proposition 8. The survey supplies the time coordinates and integer hypothesis itself. The Abel application in §4 is separate.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G6
+  - Abel-G2
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  reason: Theorems 1–2 use Proposition 8 (integer sampling and rational slope) and, for the affine remainder, the first part of Theorem 9. These arguments work in type A with the integers given. They use neither Abel-specific recovery nor analytic drift.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G9
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G3
+  - Abel-G4-G7
+  reason: §11.3 uses Proposition 2.6. Its successor and exponential use the sample errors and derivative asymptotics of Lemma 1.1. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G9
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G8
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  - Abel-G3
+  reason: §§7.1–7.2 use the inverse branches and common weight of Theorem 1. The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G11
+  proof:
+  - Abel-G9
+  - Abel-G8
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  reason: Input 7.1 uses Theorem 3.1. Theorem 3.1 uses Theorem 2.1 with §2 conjugacy inputs from Abel-G8 and Abel-G9 and Fact 2.A from Abel-G10. Proposition 5.1 and the null-sequence step in Proposition 5.2 are outside this argument.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G11
+  - Abel-G8
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  - Abel-G3
+  reason: §2 uses the inverse branches in Lemma 2.1 and the weight in Theorem 1 for (1a)–(1c). The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G11
+  - Abel-G9
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G3
+  - Abel-G4-G7
+  reason: §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G11
+  - Abel-G9
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G5
+  proof:
+  - Abel-G9
+  - Abel-G11
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  - Abel-G2
+  - Abel-G3
+  - Abel-G8
+  reason: §11.3 uses Theorems B.1, B.5 and Corollary B.7 via the sample normalization in Appendices A–B and Abel-G9 Proposition 2.6. §13 uses Proposition 12.3 via Abel-G11 §2 and Proposition 5.2. Equation (22) uses the local differentiation in (5). The growth tests, analytic nonflatness and obstruction after B.10 are separate.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G5
+  - Abel-G9
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G3
+  - Abel-G4-G7
+  reason: Appendix A uses the tail error of Lemma 1.1. Appendix B uses the successor construction of Propositions 2.6–2.7. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G5
+  - Abel-G9
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G5
+  - Abel-G11
+  proof:
+  - Abel-G9
+  - Abel-G8
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  reason: Proposition 12.3 takes (1a)–(1c) and flat extension from Proposition 5.2. These use both conjugacy references and Fact 2.A(1). The later null-sequence test for multiplication and the analytic period test are separate.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G5
+  - Abel-G11
+  - Abel-G8
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G
+  - Abel-G3
+  reason: §2 uses the inverse branches in Lemma 2.1 and the weight in Theorem 1 for (1a)–(1c). The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G5
+  - Abel-G11
+  - Abel-G9
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  - Abel-G3
+  - Abel-G4-G7
+  reason: §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate.
+- chain:
+  - Abel-Transitions-Survey
+  - Abel-G5
+  - Abel-G11
+  - Abel-G9
+  - Abel-G
+  proof: []
+  hypothesis: []
+  stop:
+  - Change-of-Base
+  reason: The input is Lemma 4.2 (smooth convergence). The smooth arguments construct the limit in Lemma 3.1. They do not invoke the analytic specialization in Fact 1.1.
+- chain:
+  - Relative-Arithmetic-Survey
+  - Iteration-Successor
+  proof: []
+  hypothesis: []
+  stop:
+  - Iteration-Information
+  reason: Theorem 10.2 needs freeness (Theorem 1.1, reduced to Proposition 4.1). Proposition 6 of Iteration-Information enters the separate graph-definability conclusion of Corollary 1.2.
+- chain:
+  - Relative-Arithmetic-Survey
+  - Abel-G11
+  proof:
+  - Abel-G9
+  - Abel-G8
+  - Abel-G10
+  hypothesis: []
+  stop:
+  - Abel-G
+  reason: §14.4 and Proposition 14.2 apply Theorem 1.1. The smooth example is a comparison. Theorem 3.1 uses Theorem 2.1 with §2 conjugacy inputs from Abel-G8 and Abel-G9 and Fact 2.A from Abel-G10. Theorem 1.1 also applies Fact 2.B (Abel-G10 Theorem 4.1) to the orbit in §4. Proposition 5.1 and the null-sequence step in Proposition 5.2 are outside this argument.
+- chain:
+  - Relative-Arithmetic-Survey
+  - Abel-G11
+  - Abel-G8
+  proof: []
+  hypothesis: []
+  stop:
+  - Abel-G
+  - Abel-G3
+  reason: §2 uses the inverse branches in Lemma 2.1 and the weight in Theorem 1 for (1a)–(1c). The quantitative proof uses the branch estimates and analytic composition. They already bound the compact limit. Naming the limit P, excluding constant drift and the later counting and clock applications add no input to these bounds.
+- chain:
+  - Relative-Arithmetic-Survey
+  - Abel-G11
+  - Abel-G9
+  proof:
+  - Abel-G
+  hypothesis: []
+  stop:
+  - Abel-G3
+  - Abel-G4-G7
+  reason: §2 invokes Lemma 1.1 for the smooth conjugacy (1a). Abel-G8 Lemma 2.1 is a parallel construction. Lemma 1.1 uses Abel-G Lemma 4.2 for smooth convergence. It needs neither nowhere analyticity nor interpreted coordinates. The transfer and invariant-set results in §§2–3 are separate.

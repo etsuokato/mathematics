@@ -90,6 +90,188 @@ class CatalogueLoader(yaml.SafeLoader):
         return mapping
 
 
+RESULTS = ("indirect_candidates", "confirmed_proof", "confirmed_hypothesis", "excluded")
+DECISIONS = ("proof", "hypothesis", "stop")
+
+
+def require(ok, reason):
+    if not ok:
+        fail("dependencies.yml", reason)
+
+
+def check_list(items, expected):
+    require(isinstance(items, list) and all(isinstance(x, str) for x in items)
+            and len(items) == len(set(items)) and set(items) == set(expected),
+            "inconsistent dependency list")
+
+
+def check_dependencies(dep, catalogue):
+    """Verify human decisions against every eligible path, including alternative routes."""
+    require(dep["schema_version"] == 2, "expected schema 2 for the current catalogue")
+    nodes = dep["papers"]
+    current = {p["key"]: (p["hexagon"], p["title"]) for p in catalogue["papers"]}
+    require(len(nodes) == len(current) == len(catalogue["papers"])
+            and {p["key"]: (p["hexagon"], p["title"]) for p in nodes.values()} == current,
+            "catalogue mismatch")
+    require(all(re.fullmatch(r"[a-zA-Z0-9-]+", n) for n in nodes)
+            and len({n.lower() for n in nodes}) == len(nodes), "ambiguous paper anchor")
+    require(dep["reviewed_versions"] == {n: row["hexagon"] for n, row in nodes.items()},
+            "release changed, review theorem uses")
+    check_list(dep["dependency_roles"], {"proof", "hypothesis"})
+    check_list(list(dep["roles"]), {"proof", "hypothesis", "rederived", "application", "context"})
+    edges = {}
+    graph = {n: [] for n in nodes}
+    reverse = {n: [] for n in nodes}
+    for c in dep["citations"]:
+        u, v = c["source"], c["target"]
+        require(u in nodes and v in nodes and u != v and (u, v) not in edges
+                and c["role"] in dep["roles"], "invalid or duplicate citation")
+        edges[u, v] = c["role"]
+        reverse[v].append(u)
+        if c["role"] in dep["dependency_roles"]:
+            graph[u].append(v)
+        base = HEX + "pdf/" + nodes[u]["hexagon"] + "#page="
+        require(all(re.fullmatch(re.escape(base) + r"[1-9]\d*", c[k])
+                    for k in ("passage", "bibliography")), "incorrect PDF source")
+        identifier = nodes[v]["hexagon"].split("v")[0]
+        require(re.fullmatch(re.escape(identifier) + r"(v[1-9]\d*)?", c["cited_id"]),
+                "incorrect cited identifier")
+
+    reviews = {}
+    for row in dep["reviews"]:
+        chain = tuple(row["chain"])
+        require(len(chain) >= 2 and chain not in reviews and isinstance(row["reason"], str)
+                and row["reason"].strip() and "\n" not in row["reason"] and "|" not in row["reason"],
+                "duplicate or incomplete theorem review")
+        require(all(isinstance(row[k], list) for k in DECISIONS), "invalid decision")
+        reviews[chain] = row
+
+    def routes(chain):
+        for target in graph[chain[-1]]:
+            require(target not in chain, "dependency cycle")
+            path = chain + (target,)
+            if len(path) >= 3 and target not in graph[path[0]]:
+                yield path
+            yield from routes(path)
+
+    # A stop closes every extension of this prefix, never a different branch.
+    required = {}
+    total = 0
+    for n, paper in nodes.items():
+        check_list(paper["cited_by"], reverse[n])
+        candidates, proof, conditions = set(), set(), set()
+        for path in routes((n,)):
+            total += 1
+            target = path[-1]
+            candidates.add(target)
+            conditional = edges[path[:2]] == "hypothesis"
+            for i in range(2, len(path)):
+                prefix, step = path[:i], path[i]
+                required.setdefault(prefix, set()).add(step)
+                require(prefix in reviews, "missing theorem review")
+                row = reviews[prefix]
+                if step in row["stop"]:
+                    break
+                conditional |= step in row["hypothesis"] or edges[path[i-1:i+1]] == "hypothesis"
+            else:
+                (conditions if conditional else proof).add(target)
+        for key, expected in zip(RESULTS, (candidates, proof, conditions - proof,
+                                          candidates - proof - conditions)):
+            check_list(paper[key], expected)
+    require(reviews.keys() == required.keys(), "stale theorem review")
+    for prefix, choices in required.items():
+        check_list([n for k in DECISIONS for n in reviews[prefix][k]], choices)
+    return total
+
+
+def render_dependencies(dep, total):
+    nodes, citations = dep["papers"], dep["citations"]
+    counts = Counter(c["role"] for c in citations)
+    pairs, proof, conditions, excluded = (
+        sum(len(p[k]) for p in nodes.values()) for k in RESULTS)
+    lines = [
+        "# Citations and proof dependencies", "",
+        "[Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · "
+        "[Machine-readable data](dependencies.yml)", "",
+        f"**{len(nodes)} papers · {len(citations)} citation pairs · {dep['as_of']}**", "",
+        f"Across {total} paths, the paper graph gives **{pairs} indirect candidates**. "
+        f"The theorem review found **{proof} proof inputs**, **{conditions} hypothesis-only "
+        f"{'input' if conditions == 1 else 'inputs'}** "
+        f"and **{excluded} exclusions**.", "",
+        "## Reading the map", "",
+        "Start with the citing paper. Each citation has one primary role, with proof use taking priority. "
+        "Only proof and hypothesis links generate candidates. A candidate is reachable in at least two "
+        "steps and is outside the direct inputs. Other citations may run in either direction.", "",
+        "Follow the specific result used at each step. **Proof** carries the argument forward. "
+        "**Hypothesis** limits the use to checking a condition. **Stop** closes that branch only. "
+        "One proof path suffices even when a parallel proof exists. A condition counts separately "
+        "only if no proof path survives. Exclusion requires every path to stop.", "",
+        "The review follows the proofs as cited. For example, Abel-G11 §2 cites both Abel-G8 "
+        "and Abel-G9 for the conjugacy. Abel-G9 Lemma 1.1 invokes Abel-G Lemma 4.2, "
+        "so that route counts even though Abel-G8 also constructs the conjugacy.", "",
+        "The review uses manuscript proofs and release records. "
+        "It does not certify correctness or logical necessity. Only continuations relevant to "
+        "indirect candidates appear in the branch tables. A paper can be a direct input on another route.", "",
+        "For a new release, update the citation data and review each affected chain in "
+        "[dependencies.yml](dependencies.yml). Record the versions examined and update the four "
+        "indirect lists for each paper. Run `python build.py` to validate the decisions and rebuild "
+        "this page. The checks enforce path coverage and consistency. The mathematical judgments "
+        "come from the recorded reasons.", "",
+        "| Role | Pairs | Meaning |", "|---|---:|---|",
+    ]
+    for role, meaning in dep["roles"].items():
+        lines.append(f"| {role.title()} | {counts[role]} | {meaning} |")
+
+    def link(n):
+        return f"[{n}](#{n.lower()})"
+
+    def links(items):
+        return ", ".join(map(link, items)) or "—"
+
+    lines.extend(["", "## Index", "",
+                  "| Paper | Direct proof | Direct hypothesis | Candidates | Confirmed proof | Condition only | Citations |",
+                  "|---|---|---|---:|---|---|---:|"])
+    by_source = {n: [c for c in citations if c["source"] == n] for n in nodes}
+    for n, p in nodes.items():
+        rows = by_source[n]
+        direct = [links(c["target"] for c in rows if c["role"] == k) for k in DECISIONS[:2]]
+        lines.append(f"| {link(n)} | {direct[0]} | {direct[1]} | {len(p['indirect_candidates'])} | "
+                     f"{links(p['confirmed_proof'])} | {links(p['confirmed_hypothesis'])} | {len(rows)} |")
+    lines.extend(["", "## Evidence by paper", "",
+                  "Reference labels link to the bibliography. Page links open a relevant passage within "
+                  "the listed PDF pages. “Unversioned” means the citation omits the version. "
+                  "Follow a paper name in a chain for its own references and passage links.", ""])
+    for n, p in nodes.items():
+        h = p["hexagon"]
+        lines.extend([f"### {n}", "", f"**{p['title']}**  ", f"[{h}]({HEX}{h}) · `{p['key']}`",
+                      "", "**Cited by** " + links(p["cited_by"]), ""])
+        if p["indirect_candidates"]:
+            for key, title in zip(RESULTS, ("Paper-level candidates", "Confirmed proof inputs",
+                                            "Hypothesis only", "Excluded after review")):
+                lines.append(f"- **{title}** {links(p[key])}")
+            lines.extend(["", "| Chain so far | Proof | Hypothesis | Stop | Theorem evidence |",
+                          "|---|---|---|---|---|"])
+            for row in dep["reviews"]:
+                if row["chain"][0] == n:
+                    chain = " → ".join(map(link, row["chain"]))
+                    decisions = " | ".join(links(row[k]) for k in DECISIONS)
+                    lines.append(f"| {chain} | {decisions} | {row['reason']} |")
+            lines.append("")
+        else:
+            lines.extend(["No indirect candidates.", ""])
+        if by_source[n]:
+            lines.extend(["| Ref. | Cited paper | Role | PDF pp. | Use |", "|---|---|---|---|---|"])
+            for c in by_source[n]:
+                v = re.search(r"v\d+$", c["cited_id"])
+                lines.append(f"| {c['reference']}({c['bibliography']}) | {link(c['target'])} · "
+                             f"{v[0] if v else 'Unversioned'} | {c['role'].title()} | "
+                             f"[{c['pages']}]({c['passage']}) | {c['note']} |")
+        else:
+            lines.append("This paper cites no other paper in this collection.")
+        lines.extend(["", "[Back to index](#index)", ""])
+    return "\n".join(lines)
+
+
 def validate_yaml(path, text):
     try:
         data = yaml.load(text, Loader=CatalogueLoader)
@@ -102,11 +284,22 @@ def validate_yaml(path, text):
             for paper in data["papers"]:
                 fields(paper, "key hexagon year topic title summary text_origin human_understanding ai author")
         else:
-            fields(data, "schema_version as_of direction roles dependency_roles papers citations",
-                   ("roles", "papers", "citations"))
+            # Older commits retain their original schema for privacy audits.
+            legacy = data["schema_version"] == 1
+            extra = () if legacy else ("reviews", "reviewed_versions")
+            fields(data, "schema_version as_of direction roles dependency_roles papers citations "
+                   + " ".join(extra), ("roles", "papers", "citations", *extra))
             fields(data["roles"], "proof hypothesis rederived application context")
+            keys = "indirect_inputs" if legacy else " ".join(RESULTS)
             for paper in data["papers"].values():
-                fields(paper, "key hexagon title cited_by indirect_inputs")
+                fields(paper, "key hexagon title cited_by " + keys)
+            if not legacy:
+                for n, version in data["reviewed_versions"].items():
+                    if n not in data["papers"] or not isinstance(version, str):
+                        raise ValueError
+                    inspect_text("YAML value", version)
+                for row in data["reviews"]:
+                    fields(row, "chain proof hypothesis stop reason")
             for citation in data["citations"]:
                 fields(citation, "source target role reference cited_id pages passage bibliography note")
         return data
@@ -196,7 +389,9 @@ def check_worktree():
     check_topics(snapshot)
     if "papers.yml" not in snapshot:
         fail("catalogue", "missing papers.yml")
-    return snapshot["papers.yml"]
+    if "dependencies.yml" not in snapshot:
+        fail("catalogue", "missing dependencies.yml")
+    return snapshot["papers.yml"], snapshot["dependencies.yml"]
 
 
 parser = argparse.ArgumentParser()
@@ -211,7 +406,11 @@ if args.check_commit is not None:
     print("Git privacy check passed")
     sys.exit(0)
 
-data = check_worktree()
+data, dependencies = check_worktree()
+try:
+    path_count = check_dependencies(dependencies, data)
+except (AttributeError, KeyError, TypeError, ValueError):
+    fail("dependencies.yml", "invalid review or catalogue data")
 if args.check_privacy:
     print("Working tree privacy check passed")
     sys.exit(0)
@@ -303,6 +502,7 @@ for slug, topic in topics.items():
 home.extend(["## Sources and maintenance",
              f"The [original repository]({ARCHIVE}) preserves the first four manuscripts, their TeX sources, releases and the code for Figure 2. Cite the individual Hexagon version used.",
              "[Metadata](papers.yml) · [How to update the catalogue](MAINTENANCE.md)"])
+write("DEPENDENCIES.md", render_dependencies(dependencies, path_count))
 write("README.md", "\n\n".join(home))
 write("PAPERS.md", "\n\n".join(index))
 write("AI-DISCLOSURE.md", "\n\n".join(ai))
