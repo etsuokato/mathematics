@@ -172,6 +172,7 @@ papers:
     - KL-J2
     - KL-I3
     - Recovering-Mathematical-Structure
+    - Relative-Entropy-Survey
     indirect_inputs: []
   Abel-G3:
     key: Kato2026AbelParameterRecovery
@@ -197,6 +198,7 @@ papers:
     - KL-I2
     - KL-I3
     - Recovering-Mathematical-Structure
+    - Relative-Entropy-Survey
     indirect_inputs: []
   KL-J1:
     key: Kato2026LikelihoodTilts
@@ -205,6 +207,7 @@ papers:
     cited_by:
     - KL-J2
     - Recovering-Mathematical-Structure
+    - Relative-Entropy-Survey
     indirect_inputs: []
   KL-I2:
     key: Kato2026KLChoiceStability
@@ -215,6 +218,7 @@ papers:
     - KL-J2
     - KL-I3
     - Recovering-Mathematical-Structure
+    - Relative-Entropy-Survey
     indirect_inputs: []
   KL-J2:
     key: Kato2026LikelihoodTiltSensitivity
@@ -222,6 +226,7 @@ papers:
     title: Likelihood-tilt sensitivity of moment-constrained divergence projections on three points
     cited_by:
     - Recovering-Mathematical-Structure
+    - Relative-Entropy-Survey
     indirect_inputs: []
   KL-I3:
     key: Kato2026RewardRecovery
@@ -229,6 +234,7 @@ papers:
     title: From a three-action calibration to reward recovery in regularized control
     cited_by:
     - Recovering-Mathematical-Structure
+    - Relative-Entropy-Survey
     indirect_inputs: []
   Abel-G6:
     key: Kato2026AbelCentralizers
@@ -358,7 +364,8 @@ papers:
     hexagon: 2701.00948v1
     title: 'Recovering Mathematical Structure from Partial Information: Relative quantities, iteration,
       rigidity, and statistical identification'
-    cited_by: []
+    cited_by:
+    - Relative-Entropy-Survey
     indirect_inputs:
     - Abel
     - Change-of-Base
@@ -368,6 +375,13 @@ papers:
     - Abel-G9
     - Abel-G8
     - Abel-G10
+  Relative-Entropy-Survey:
+    key: Kato2027RelativeEntropySurvey
+    hexagon: 2701.01472v1
+    title: Identifying Relative Entropy from Constrained Choice
+    cited_by: []
+    indirect_inputs:
+    - KL-H
 citations:
 - source: Abel
   target: Exceptional
@@ -1504,3 +1518,72 @@ citations:
   bibliography: https://hexagonmath.org/pdf/2701.00948v1#page=23
   note: Section 9.4 uses Theorems 1.2 and 1.3 and Proposition 6.1 for the threshold comparison and the
     quartic example. The outer-window calculation is also explained directly.
+- source: Relative-Entropy-Survey
+  target: KL-H
+  role: rederived
+  reference: '[14]'
+  cited_id: '2612.10586'
+  pages: 1,4,7,11,12,13,23,24,25,26,27,39,40
+  passage: https://hexagonmath.org/pdf/2701.01472v1#page=11
+  bibliography: https://hexagonmath.org/pdf/2701.01472v1#page=41
+  note: Sections 4 and 9 rederive the fixed-mean characterization and the one-sided and two-sided gap
+    tests (Theorems 1, 8 and 9).
+- source: Relative-Entropy-Survey
+  target: KL-I1
+  role: rederived
+  reference: '[16]'
+  cited_id: '2612.10978'
+  pages: 1,10,13,14,15,39,40
+  passage: https://hexagonmath.org/pdf/2701.01472v1#page=14
+  bibliography: https://hexagonmath.org/pdf/2701.01472v1#page=41
+  note: Section 5 proves the local equation and the unknown-reward classification (Lemma A and Theorems
+    1 and 3). Section 12 applies the classification to calibration.
+- source: Relative-Entropy-Survey
+  target: KL-J1
+  role: rederived
+  reference: '[17]'
+  cited_id: '2612.11098'
+  pages: 1,4,13,17,18,19,39,40
+  passage: https://hexagonmath.org/pdf/2701.01472v1#page=17
+  bibliography: https://hexagonmath.org/pdf/2701.01472v1#page=41
+  note: Sections 4.3 and 6–7 reconstruct the partition argument, the subgroup classification and the single-step
+    test (Proposition 4, Lemma 2.1 and Theorems 1–3).
+- source: Relative-Entropy-Survey
+  target: KL-I2
+  role: proof
+  reference: '[18]'
+  cited_id: '2612.11147'
+  pages: 1,21,23,24,31,34,39,40,41
+  passage: https://hexagonmath.org/pdf/2701.01472v1#page=23
+  bibliography: https://hexagonmath.org/pdf/2701.01472v1#page=41
+  note: Section 8.3 uses Theorem 7.1(2) for the matching upper bound of order 1/T at the middle target
+    with negative contrast. Sections 8 and 11 also derive cutoff and spline estimates.
+- source: Relative-Entropy-Survey
+  target: KL-J2
+  role: rederived
+  reference: '[19]'
+  cited_id: '2612.11284'
+  pages: 1,27,28,31,39,40
+  passage: https://hexagonmath.org/pdf/2701.01472v1#page=27
+  bibliography: https://hexagonmath.org/pdf/2701.01472v1#page=41
+  note: Section 10 rederives the characterization of vanishing sensitivity on distant tilt intervals and
+    the directional example (Theorem 3 and Proposition 4).
+- source: Relative-Entropy-Survey
+  target: KL-I3
+  role: rederived
+  reference: '[20]'
+  cited_id: '2612.11320'
+  pages: 1,8,35,36,37,38,39
+  passage: https://hexagonmath.org/pdf/2701.01472v1#page=36
+  bibliography: https://hexagonmath.org/pdf/2701.01472v1#page=41
+  note: Section 12 rederives the recurrent calibration criterion and the reward compatibility equations
+    (Proposition 6 and Theorem 2) and compares conditioning as in Proposition 5.
+- source: Relative-Entropy-Survey
+  target: Recovering-Mathematical-Structure
+  role: context
+  reference: '[S]'
+  cited_id: '2701.00948'
+  pages: 1,39
+  passage: https://hexagonmath.org/pdf/2701.01472v1#page=39
+  bibliography: https://hexagonmath.org/pdf/2701.01472v1#page=41
+  note: Section 1 adopts the numbering of the broader overview. Section 13.1 explains its contextual role.

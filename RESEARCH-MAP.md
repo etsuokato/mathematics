@@ -2,7 +2,7 @@
 
 [Catalogue](README.md) · [All papers](PAPERS.md)
 
-The [survey](https://hexagonmath.org/2701.00948v1) connects all seven research areas. Its [reading guide](https://hexagonmath.org/pdf/2701.00948v1#page=21) pairs each question with the relevant sections and papers. The [citation and dependency map](DEPENDENCIES.md#recovering-mathematical-structure) identifies which results the survey uses in its arguments.
+The [collection overview](https://hexagonmath.org/2701.00948v1) connects all seven research areas. Its [reading guide](https://hexagonmath.org/pdf/2701.00948v1#page=21) pairs each question with the relevant sections and papers. The [citation and dependency map](DEPENDENCIES.md#recovering-mathematical-structure) identifies which results the survey uses in its arguments.
 
 These reading routes follow mathematical questions. A link indicates a connection in subject matter and need not indicate a proof dependency.
 
@@ -21,3 +21,5 @@ Start with [Kneser tetration](topics/tetration.md). The normalized Abel coordina
 ## What determines a divergence?
 
 [Information theory](topics/information.md) asks whether knowing the optimizer under a single moment constraint determines an entire divergence. Compare the role of consistency in the [Bayesian paper](topics/tetration.md) and the role of varying positive priors in the relative entropy result.
+
+The [relative entropy survey](https://hexagonmath.org/2701.01472v1) compares six papers on constrained choice. Start with the [fixed-mean experiment](https://hexagonmath.org/pdf/2701.01472v1#page=11), then compare [approximate observations](https://hexagonmath.org/pdf/2701.01472v1#page=21) with [reward recovery under feedback](https://hexagonmath.org/pdf/2701.01472v1#page=36). The [citation map](DEPENDENCIES.md#relative-entropy-survey) separates results proved again in the survey from the upper bound it uses.

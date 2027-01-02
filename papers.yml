@@ -4,8 +4,9 @@ contact: etsuokato.r@gmail.com
 topics:
   surveys:
     name: Surveys
-    guide: Start with the reading guide on page 21 to find a section by question, then follow its references
-      to the original proofs.
+    guide: For an overview of the collection, start with the reading guide on page 21 of Recovering Mathematical
+      Structure from Partial Information. For information costs, see Section 4 of Identifying Relative
+      Entropy from Constrained Choice for exact identification and Sections 8–11 for approximate or finite observations.
   tetration:
     name: Kneser tetration and its applications
     guide: Start with the normalized Abel coordinate. The Lie algebra and Bayesian papers use its height derivative
@@ -55,6 +56,21 @@ papers:
     ChatGPT (GPT-6.3 Astra), including Codex, helped organize the survey, compare sources, develop illustrative arguments and questions, draft and revise the text, prepare the TeX source and PDF, and check the bibliography. Claude Opus 5.6 and Gemini 3.1 Pro reviewed the manuscript and checked the formatting. The frequency erasure problem arose while preparing the survey. Claude Opus 5.6 suggested the period-five example and the count of empty windows. The [frequency erasures paper](https://hexagonmath.org/2701.00909v1) gives the proofs and details of that investigation.
 
     [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.00948v1#page=21)
+- key: Kato2027RelativeEntropySurvey
+  hexagon: 2701.01472v1
+  year: 2027
+  topic: surveys
+  title: Identifying Relative Entropy from Constrained Choice
+  summary: When do observed choices identify relative entropy? This survey compares six papers that vary
+    the reference distribution while holding a three-point mean constraint fixed. It explains how an
+    unknown reward can leave a total variation ambiguity, compares three measures of approximation error,
+    and separates cost calibration from reward recovery in control problems.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: >-
+    ChatGPT (GPT-6.3 Astra), including the use of Codex, was used to investigate prior work, rederive and check arguments, develop examples, draft and revise this survey, and prepare and check the LaTeX source and PDF. Anthropic Claude Opus 5.6 and Google Gemini 3.1 Pro supplied AI reviews of three successive drafts and checked the formatting of three later drafts. The revision draws on their comments, including the comparison with the normalized least-squares bound in [18], the clarification of the half-line estimate in §8, the comparison with inertial updating, the hypotheses of the spline estimate, and the orientation of KL in the comparison table. The uniform-prior example in §2.3 was suggested by Claude Opus 5.6. The proof checks are AI-assisted mathematical derivations. They do not constitute independent human peer review or formal verification.
+
+    [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01472v1#page=41)
 - key: Kato2026Abel
   hexagon: 2612.06091v2
   year: 2026

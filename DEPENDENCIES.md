@@ -2,7 +2,7 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**35 papers · 118 citation pairs · 2 January 2027**
+**36 papers · 125 citation pairs · 2 January 2027**
 
 To find the results a paper uses, start with its **Proof** and **Hypothesis** columns. Follow the paper name for the cited results and links to the relevant PDF pages. The reverse index under each paper lists all papers that cite it.
 
@@ -12,13 +12,13 @@ Each row in the index starts with the citing paper. Each pair has one primary ro
 
 | Role | Pairs | Meaning |
 |---|---:|---|
-| Proof | 45 | A proof or derivation uses a cited result. |
+| Proof | 46 | A proof or derivation uses a cited result. |
 | Hypothesis | 4 | A cited result verifies a hypothesis for a particular case. |
-| Rederived | 11 | The paper also derives the result or the part it needs. |
+| Rederived | 16 | The paper also derives the result or the part it needs. |
 | Application | 6 | An example, interpretation or follow-up observation uses or illustrates the result. |
-| Context | 52 | The citation identifies background, a comparison, notation or a method. |
+| Context | 53 | The citation identifies background, a comparison, notation or a method. |
 
-The 45 proof links and 4 hypothesis links form an acyclic graph. For example, [Abel](#abel), [Exceptional](#exceptional) and [Bayesian](#bayesian) cite one another. Exceptional and Bayesian both use results from Abel. Exceptional gives a probabilistic interpretation after proving Theorem 5, and Bayesian cites that theorem in a closing observation about Lie algebras.
+The 46 proof links and 4 hypothesis links form an acyclic graph. For example, [Abel](#abel), [Exceptional](#exceptional) and [Bayesian](#bayesian) cite one another. Exceptional and Bayesian both use results from Abel. Exceptional gives a probabilistic interpretation after proving Theorem 5, and Bayesian cites that theorem in a closing observation about Lie algebras.
 
 **Indirect inputs** are papers reachable through two or more proof or hypothesis links, excluding direct inputs. A path alone does not establish that the same theorem is needed at every step.
 
@@ -61,10 +61,11 @@ The 45 proof links and 4 hypothesis links form an acyclic graph. For example, [A
 | [Iteration-Radicals](#iteration-radicals) | [Iteration-Dimension](#iteration-dimension) | — | 1 |
 | [Frequency-Erasures](#frequency-erasures) | — | — | 1 |
 | [Recovering-Mathematical-Structure](#recovering-mathematical-structure) | [Abel-G11](#abel-g11), [Frequency-Erasures](#frequency-erasures) | — | 34 |
+| [Relative-Entropy-Survey](#relative-entropy-survey) | [KL-I2](#kl-i2) | — | 7 |
 
 ## Evidence by paper
 
-The heading links in the index lead to the versions examined. Reference labels link to the bibliography. Page links open the first listed PDF page. “Unversioned” means the original citation omits the version. The YAML uses the same BibTeX keys as [papers.yml](papers.yml).
+The heading links in the index lead to the versions examined. Reference labels link to the bibliography. Page links open a relevant passage within the listed PDF pages. “Unversioned” means the original citation omits the version. The YAML uses the same BibTeX keys as [papers.yml](papers.yml).
 
 ### Abel
 
@@ -260,7 +261,7 @@ This paper cites no other paper in this collection.
 **Characterizing relative entropy by one fixed three-point moment constraint**  
 [2612.10586v2](https://hexagonmath.org/2612.10586v2) · `Kato2026RelativeEntropy`
 
-**Cited by** [KL-I1](#kl-i1), [KL-J1](#kl-j1), [KL-I2](#kl-i2), [KL-J2](#kl-j2), [KL-I3](#kl-i3), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [KL-I1](#kl-i1), [KL-J1](#kl-j1), [KL-I2](#kl-i2), [KL-J2](#kl-j2), [KL-I3](#kl-i3), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)  
 **Indirect inputs** —
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -290,7 +291,7 @@ This paper cites no other paper in this collection.
 **Identifying rewards and information costs from constrained choice**  
 [2612.10978v2](https://hexagonmath.org/2612.10978v2) · `Kato2026ConstrainedChoice`
 
-**Cited by** [KL-J1](#kl-j1), [KL-I2](#kl-i2), [KL-I3](#kl-i3), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [KL-J1](#kl-j1), [KL-I2](#kl-i2), [KL-I3](#kl-i3), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)  
 **Indirect inputs** —
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -304,7 +305,7 @@ This paper cites no other paper in this collection.
 **Characterizing relative entropy by invariance under likelihood tilts**  
 [2612.11098v2](https://hexagonmath.org/2612.11098v2) · `Kato2026LikelihoodTilts`
 
-**Cited by** [KL-J2](#kl-j2), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [KL-J2](#kl-j2), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)  
 **Indirect inputs** —
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -319,7 +320,7 @@ This paper cites no other paper in this collection.
 **Stability of KL choice and finite-design estimation of information costs under a three-point mean constraint**  
 [2612.11147v2](https://hexagonmath.org/2612.11147v2) · `Kato2026KLChoiceStability`
 
-**Cited by** [KL-J2](#kl-j2), [KL-I3](#kl-i3), [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [KL-J2](#kl-j2), [KL-I3](#kl-i3), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)  
 **Indirect inputs** —
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -334,7 +335,7 @@ This paper cites no other paper in this collection.
 **Likelihood-tilt sensitivity of moment-constrained divergence projections on three points**  
 [2612.11284v2](https://hexagonmath.org/2612.11284v2) · `Kato2026LikelihoodTiltSensitivity`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)  
 **Indirect inputs** —
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -350,7 +351,7 @@ This paper cites no other paper in this collection.
 **From a three-action calibration to reward recovery in regularized control**  
 [2612.11320v2](https://hexagonmath.org/2612.11320v2) · `Kato2026RewardRecovery`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure)  
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Entropy-Survey](#relative-entropy-survey)  
 **Indirect inputs** —
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -595,7 +596,7 @@ This paper cites no other paper in this collection.
 **Recovering Mathematical Structure from Partial Information: Relative quantities, iteration, rigidity, and statistical identification**  
 [2701.00948v1](https://hexagonmath.org/2701.00948v1) · `Kato2027RecoveringMathematicalStructure`
 
-**Cited by** —  
+**Cited by** [Relative-Entropy-Survey](#relative-entropy-survey)  
 **Indirect inputs** [Abel](#abel), [Change-of-Base](#change-of-base), [Abel-G](#abel-g), [Abel-G3](#abel-g3), [Abel-G4-G7](#abel-g4-g7), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10)
 
 | Ref. | Cited paper | Role | PDF pp. | Use |
@@ -634,5 +635,25 @@ This paper cites no other paper in this collection.
 | [32](https://hexagonmath.org/pdf/2701.00948v1#page=23) | [Iteration-Dimension](#iteration-dimension) · Unversioned | Rederived | [10,11,12,20,21](https://hexagonmath.org/pdf/2701.00948v1#page=10) | Section 6.2 reconstructs the lower bound and the root-selection argument for Theorem 2.1. |
 | [33](https://hexagonmath.org/pdf/2701.00948v1#page=23) | [Iteration-Radicals](#iteration-radicals) · Unversioned | Context | [10,11,12,20,21](https://hexagonmath.org/pdf/2701.00948v1#page=10) | Survey discussion of radical realizations in Sections 6.1, 6.3, 6.4, 10.3. |
 | [34](https://hexagonmath.org/pdf/2701.00948v1#page=23) | [Frequency-Erasures](#frequency-erasures) · Unversioned | Proof | [2,18,19,20,21](https://hexagonmath.org/pdf/2701.00948v1#page=2) | Section 9.4 uses Theorems 1.2 and 1.3 and Proposition 6.1 for the threshold comparison and the quartic example. The outer-window calculation is also explained directly. |
+
+[Back to index](#index)
+
+### Relative-Entropy-Survey
+
+**Identifying Relative Entropy from Constrained Choice**  
+[2701.01472v1](https://hexagonmath.org/2701.01472v1) · `Kato2027RelativeEntropySurvey`
+
+**Cited by** —  
+**Indirect inputs** [KL-H](#kl-h)
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [14](https://hexagonmath.org/pdf/2701.01472v1#page=41) | [KL-H](#kl-h) · Unversioned | Rederived | [1,4,7,11,12,13,23,24,25,26,27,39,40](https://hexagonmath.org/pdf/2701.01472v1#page=11) | Sections 4 and 9 rederive the fixed-mean characterization and the one-sided and two-sided gap tests (Theorems 1, 8 and 9). |
+| [16](https://hexagonmath.org/pdf/2701.01472v1#page=41) | [KL-I1](#kl-i1) · Unversioned | Rederived | [1,10,13,14,15,39,40](https://hexagonmath.org/pdf/2701.01472v1#page=14) | Section 5 proves the local equation and the unknown-reward classification (Lemma A and Theorems 1 and 3). Section 12 applies the classification to calibration. |
+| [17](https://hexagonmath.org/pdf/2701.01472v1#page=41) | [KL-J1](#kl-j1) · Unversioned | Rederived | [1,4,13,17,18,19,39,40](https://hexagonmath.org/pdf/2701.01472v1#page=17) | Sections 4.3 and 6–7 reconstruct the partition argument, the subgroup classification and the single-step test (Proposition 4, Lemma 2.1 and Theorems 1–3). |
+| [18](https://hexagonmath.org/pdf/2701.01472v1#page=41) | [KL-I2](#kl-i2) · Unversioned | Proof | [1,21,23,24,31,34,39,40,41](https://hexagonmath.org/pdf/2701.01472v1#page=23) | Section 8.3 uses Theorem 7.1(2) for the matching upper bound of order 1/T at the middle target with negative contrast. Sections 8 and 11 also derive cutoff and spline estimates. |
+| [19](https://hexagonmath.org/pdf/2701.01472v1#page=41) | [KL-J2](#kl-j2) · Unversioned | Rederived | [1,27,28,31,39,40](https://hexagonmath.org/pdf/2701.01472v1#page=27) | Section 10 rederives the characterization of vanishing sensitivity on distant tilt intervals and the directional example (Theorem 3 and Proposition 4). |
+| [20](https://hexagonmath.org/pdf/2701.01472v1#page=41) | [KL-I3](#kl-i3) · Unversioned | Rederived | [1,8,35,36,37,38,39](https://hexagonmath.org/pdf/2701.01472v1#page=36) | Section 12 rederives the recurrent calibration criterion and the reward compatibility equations (Proposition 6 and Theorem 2) and compares conditioning as in Proposition 5. |
+| [S](https://hexagonmath.org/pdf/2701.01472v1#page=41) | [Recovering-Mathematical-Structure](#recovering-mathematical-structure) · Unversioned | Context | [1,39](https://hexagonmath.org/pdf/2701.01472v1#page=39) | Section 1 adopts the numbering of the broader overview. Section 13.1 explains its contextual role. |
 
 [Back to index](#index)
