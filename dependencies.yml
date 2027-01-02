@@ -26,6 +26,7 @@ papers:
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
     - Tetration-Rigidity-Survey
+    - Relative-Arithmetic-Survey
     indirect_inputs: []
   Exceptional:
     key: Kato2026Pairs
@@ -78,6 +79,7 @@ papers:
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
     - Tetration-Rigidity-Survey
+    - Relative-Arithmetic-Survey
     indirect_inputs: []
   MomentDepth-A:
     key: Kato2026MomentDepth
@@ -110,6 +112,7 @@ papers:
     - Relative-Arithmetic
     - Abel-G4-G7
     - Recovering-Mathematical-Structure
+    - Relative-Arithmetic-Survey
     indirect_inputs:
     - Abel
   Grid-D:
@@ -146,6 +149,7 @@ papers:
     - Abel-G5
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
+    - Relative-Arithmetic-Survey
     indirect_inputs:
     - Abel
   Frequency-F:
@@ -265,6 +269,7 @@ papers:
     cited_by:
     - Abel-G4-G7
     - Recovering-Mathematical-Structure
+    - Relative-Arithmetic-Survey
     indirect_inputs: []
   Relative-Arithmetic:
     key: Kato2026RelativeArithmetic
@@ -272,6 +277,7 @@ papers:
     title: Arithmetic from ratios on a common domain
     cited_by:
     - Recovering-Mathematical-Structure
+    - Relative-Arithmetic-Survey
     indirect_inputs: []
   Iteration-Information:
     key: Kato2026IterationInformation
@@ -280,6 +286,7 @@ papers:
     cited_by:
     - Iteration-Successor
     - Recovering-Mathematical-Structure
+    - Relative-Arithmetic-Survey
     indirect_inputs: []
   Iteration-Successor:
     key: Kato2026IterationSuccessor
@@ -287,6 +294,7 @@ papers:
     title: Free generation by Kneser tetrations and the exclusion of successor
     cited_by:
     - Recovering-Mathematical-Structure
+    - Relative-Arithmetic-Survey
     indirect_inputs:
     - Change-of-Base
   Abel-G4-G7:
@@ -340,6 +348,7 @@ papers:
     - Abel-G5
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
+    - Relative-Arithmetic-Survey
     indirect_inputs:
     - Abel
     - Abel-G3
@@ -385,6 +394,7 @@ papers:
     - Relative-Entropy-Survey
     - Abel-Transitions-Survey
     - Tetration-Rigidity-Survey
+    - Relative-Arithmetic-Survey
     indirect_inputs:
     - Abel
     - Change-of-Base
@@ -419,6 +429,19 @@ papers:
     title: Rigidity of Continuous Tetration
     cited_by: []
     indirect_inputs: []
+  Relative-Arithmetic-Survey:
+    key: Kato2027RelativeArithmeticSurvey
+    hexagon: 2701.01490v1
+    title: Arithmetic from Relative Quantities and Iteration
+    cited_by: []
+    indirect_inputs:
+    - Abel-G
+    - Abel-G3
+    - Iteration-Information
+    - Abel-G4-G7
+    - Abel-G9
+    - Abel-G8
+    - Abel-G10
 citations:
 - source: Abel
   target: Exceptional
@@ -1815,3 +1838,106 @@ citations:
   bibliography: https://hexagonmath.org/pdf/2701.01493v1#page=42
   note: The introduction expands Section 4 of the overview. The numerical citation labels follow that
     overview.
+- source: Relative-Arithmetic-Survey
+  target: Abel
+  role: proof
+  reference: '[1]'
+  cited_id: '2612.06091'
+  pages: 3,21,24,25,26,27,28,32,40
+  passage: https://hexagonmath.org/pdf/2701.01490v1#page=24
+  bibliography: https://hexagonmath.org/pdf/2701.01490v1#page=43
+  note: Sections 11–12 use the positive Kneser family and the large-base estimates of Theorems D and E.
+    Theorem 12.3 adapts the matching argument to a set of bases dense on a final interval.
+- source: Relative-Arithmetic-Survey
+  target: Change-of-Base
+  role: proof
+  reference: '[5]'
+  cited_id: '2612.08229'
+  pages: 3,30,31,32,37,40,41
+  passage: https://hexagonmath.org/pdf/2701.01490v1#page=32
+  bibliography: https://hexagonmath.org/pdf/2701.01490v1#page=43
+  note: Proposition 13.4 uses Theorem C to define the restricted graph in the expanded field. Section
+    14.4 uses Theorem 6.6 for distinct shifts. For Corollary 13.3 the periodic limit from Theorem A also
+    has an alternative derivation.
+- source: Relative-Arithmetic-Survey
+  target: IterationPairs-C
+  role: proof
+  reference: '[8]'
+  cited_id: '2612.10176'
+  pages: 3,35,36,37,41
+  passage: https://hexagonmath.org/pdf/2701.01490v1#page=35
+  bibliography: https://hexagonmath.org/pdf/2701.01490v1#page=43
+  note: Sections 14.1–14.2 use the planar trajectories and analytic estimates of Lemmas 2.1–2.2 and Section
+    2.2 to recover integers from local maxima. Section 14.3 derives the matching argument of Proposition
+    2.3.
+- source: Relative-Arithmetic-Survey
+  target: Abel-G
+  role: context
+  reference: '[11]'
+  cited_id: '2612.10405'
+  pages: 31,37
+  passage: https://hexagonmath.org/pdf/2701.01490v1#page=37
+  bibliography: https://hexagonmath.org/pdf/2701.01490v1#page=43
+  note: Section 13.2 compares the drift calculation with Lemma 3.1. Section 14.4 contrasts uniform recovery
+    of the unit (Theorem 5.1) and an interval field (Proposition 1.2) with global multiplication.
+- source: Relative-Arithmetic-Survey
+  target: Relative-Invariants
+  role: rederived
+  reference: '[22]'
+  cited_id: '2612.12050'
+  pages: 3,17,40
+  passage: https://hexagonmath.org/pdf/2701.01490v1#page=17
+  bibliography: https://hexagonmath.org/pdf/2701.01490v1#page=43
+  note: Sections 7–8 derive the one-way rigidity and scale conclusions for Abel differences, including
+    Theorem 11 and Corollary 12, without the asymptotic drift theorem.
+- source: Relative-Arithmetic-Survey
+  target: Iteration-Information
+  role: rederived
+  reference: '[23]'
+  cited_id: '2612.12195'
+  pages: 3,21,22,23,27,40
+  passage: https://hexagonmath.org/pdf/2701.01490v1#page=22
+  bibliography: https://hexagonmath.org/pdf/2701.01490v1#page=43
+  note: Section 9 proves the locality and analytic word reductions, including Proposition 6 in Theorem
+    9.2. Theorem 12.3 addresses the restricted-base question in Section 8. The finite length bounds are
+    background.
+- source: Relative-Arithmetic-Survey
+  target: Iteration-Successor
+  role: proof
+  reference: '[24]'
+  cited_id: '2612.12397'
+  pages: 3,23,24,40
+  passage: https://hexagonmath.org/pdf/2701.01490v1#page=23
+  bibliography: https://hexagonmath.org/pdf/2701.01490v1#page=43
+  note: Section 10 takes freeness from Theorem 1.1 and combines it with Theorem 9.2 to exclude successor
+    in Theorem 10.2.
+- source: Relative-Arithmetic-Survey
+  target: Relative-Arithmetic
+  role: rederived
+  reference: '[25]'
+  cited_id: '2612.12152'
+  pages: 3,7,8,10,12,13,34,40
+  passage: https://hexagonmath.org/pdf/2701.01490v1#page=8
+  bibliography: https://hexagonmath.org/pdf/2701.01490v1#page=43
+  note: Sections 4–6 derive the two-scale test, calibration, the uniform degree obstruction and periodic
+    coding. Section 13 compares the coding argument with Corollary 15.
+- source: Relative-Arithmetic-Survey
+  target: Abel-G11
+  role: proof
+  reference: '[30]'
+  cited_id: '2701.00111'
+  pages: 3,37,38,39,41
+  passage: https://hexagonmath.org/pdf/2701.01490v1#page=37
+  bibliography: https://hexagonmath.org/pdf/2701.01490v1#page=43
+  note: The boundary bound of Theorem 1.1 rules out global multiplication in Section 14.4 and in the distinct-base
+    case of Proposition 14.2 after a common conjugacy.
+- source: Relative-Arithmetic-Survey
+  target: Recovering-Mathematical-Structure
+  role: context
+  reference: '[S]'
+  cited_id: '2701.00948'
+  pages: '3'
+  passage: https://hexagonmath.org/pdf/2701.01490v1#page=3
+  bibliography: https://hexagonmath.org/pdf/2701.01490v1#page=43
+  note: The introduction places the survey in the broader reconstruction programme and retains the numerical
+    reference labels of the overview.

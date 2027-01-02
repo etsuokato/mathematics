@@ -2,17 +2,17 @@
 
 [ORCID 0009-0009-4172-0817](https://orcid.org/0009-0009-4172-0817) · [etsuokato.r@gmail.com](mailto:etsuokato.r@gmail.com)
 
-**38 preprints** in **8 areas**. Each topic includes a reading guide and links to versioned Hexagon records and PDFs. For source files, open the record and select **Download source**.
+**39 preprints** in **8 areas**. Each topic includes a reading guide and links to versioned Hexagon records and PDFs. For source files, open the record and select **Download source**.
 
 [All papers](PAPERS.md) · [BibTeX](references.bib) · [AI use](AI-DISCLOSURE.md) · [Research map](RESEARCH-MAP.md)
 
-**Hexagon versions in this catalogue** · v1 (14) · v2 (22) · v3 (2)
+**Hexagon versions in this catalogue** · v1 (15) · v2 (22) · v3 (2)
 
 ## Browse by topic
 
 | Topic | Papers |
 | --- | ---: |
-| [Surveys](topics/surveys.md) | 4 |
+| [Surveys](topics/surveys.md) | 5 |
 | [Kneser tetration and its applications](topics/tetration.md) | 4 |
 | [Definability and iteration](topics/definability.md) | 5 |
 | [Moment problems and quadrature](topics/moments.md) | 3 |

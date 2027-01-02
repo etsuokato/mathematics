@@ -10,6 +10,8 @@ topics:
       For Abel transitions, compare the field on slopes in Section 4 with the obstruction on the time line in Section 10.
       For continuous tetration, follow the height derivative from the Abel coordinate in Section 2 to the
       phase law in Section 6. Section 7 compares two ways to measure distances between function spaces.
+      For arithmetic from iteration, compare the named graphs in Theorem 10.2 with the variable base
+      in Theorem 12.3 and Corollary 13.3.
   tetration:
     name: Kneser tetration and its applications
     guide: Start with the normalized Abel coordinate. The Lie algebra and Bayesian papers use its height derivative
@@ -111,6 +113,29 @@ papers:
     six-sample estimate and made explicit the lower bound with a constant first numerator.
 
     [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01493v1#page=40)
+- key: Kato2027RelativeArithmeticSurvey
+  hexagon: 2701.01490v1
+  year: 2027
+  topic: surveys
+  title: Arithmetic from Relative Quantities and Iteration
+  summary: When does a ratio table recover arithmetic on the original numbers? The survey compares
+    changes of coordinates with the information carried by iteration. Individually named Kneser
+    tetrations cannot define successor, even with unary predicates and parameters. A single graph
+    with a variable base ranging over a set dense on a final interval uniformly defines order,
+    addition, multiplication, positive exponentiation and the positive integers without parameters.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: >-
+    OpenAI ChatGPT (GPT-6.3 Astra), including the use of Codex, was used for the initial exposition
+    and examples, literature research, comparison of overlapping arguments, proof development and
+    verification, the restricted-base argument, drafting, revision and typesetting checks.
+    Anthropic Claude Opus 5.6 and Google Gemini 3.1 Pro provided AI reviews and formatting checks.
+    Claude also suggested the distance-to-integers example, the projective-set consequence, the
+    comparison and minimality argument in Section 13.4, both cases of Proposition 14.2, the alternative
+    periodic-limit argument using Chernikov, Kaplan and Padgett, and the interval-field observation.
+    ChatGPT with Codex checked these arguments and revised the exposition and references.
+
+    [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01490v1#page=42)
 - key: Kato2026Abel
   hexagon: 2612.06091v2
   year: 2026

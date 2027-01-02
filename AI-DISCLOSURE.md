@@ -42,6 +42,15 @@ ChatGPT (GPT-6.3 Astra) was used for literature comparison, mathematical derivat
 ChatGPT (GPT-6.3 Astra), including the use of Codex, compared sources, investigated prior work, developed and checked proofs and examples, drafted and revised the survey, and prepared and checked the LaTeX source and PDF. This included the valuation argument in Section 5.5. Claude Opus 5.6 and Gemini 3.1 Pro provided four rounds of AI review and checked the formatting. Claude proposed the double-zero upper bound and Hausdorff lower bound for adjacent heights, the counterexample in Proposition 7.4 and the two-scale proof of Proposition 7.5. ChatGPT checked these proposals, developed the three-point lower bound, extended it to all larger second heights, derived the six-sample estimate and made explicit the lower bound with a constant first numerator.
 [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01493v1#page=40)
 
+### Kato2027RelativeArithmeticSurvey
+
+[Arithmetic from Relative Quantities and Iteration](https://hexagonmath.org/2701.01490v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+OpenAI ChatGPT (GPT-6.3 Astra), including the use of Codex, was used for the initial exposition and examples, literature research, comparison of overlapping arguments, proof development and verification, the restricted-base argument, drafting, revision and typesetting checks. Anthropic Claude Opus 5.6 and Google Gemini 3.1 Pro provided AI reviews and formatting checks. Claude also suggested the distance-to-integers example, the projective-set consequence, the comparison and minimality argument in Section 13.4, both cases of Proposition 14.2, the alternative periodic-limit argument using Chernikov, Kaplan and Padgett, and the interval-field observation. ChatGPT with Codex checked these arguments and revised the exposition and references.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01490v1#page=42)
+
 ## Kneser tetration and its applications
 
 ### Kato2026Abel

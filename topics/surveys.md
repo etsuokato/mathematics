@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Research map](../RESEARCH-MAP.md) · [BibTeX](../references.bib)
 
-For an overview of the collection, start with the reading guide on page 21 of Recovering Mathematical Structure from Partial Information. For information costs, see Section 4 of Identifying Relative Entropy from Constrained Choice for exact identification and Sections 8–11 for approximate or finite observations. For Abel transitions, compare the field on slopes in Section 4 with the obstruction on the time line in Section 10. For continuous tetration, follow the height derivative from the Abel coordinate in Section 2 to the phase law in Section 6. Section 7 compares two ways to measure distances between function spaces.
+For an overview of the collection, start with the reading guide on page 21 of Recovering Mathematical Structure from Partial Information. For information costs, see Section 4 of Identifying Relative Entropy from Constrained Choice for exact identification and Sections 8–11 for approximate or finite observations. For Abel transitions, compare the field on slopes in Section 4 with the obstruction on the time line in Section 10. For continuous tetration, follow the height derivative from the Abel coordinate in Section 2 to the phase law in Section 6. Section 7 compares two ways to measure distances between function spaces. For arithmetic from iteration, compare the named graphs in Theorem 10.2 with the variable base in Theorem 12.3 and Corollary 13.3.
 
 ## Recovering Mathematical Structure from Partial Information: Relative quantities, iteration, rigidity, and statistical identification
 
@@ -27,3 +27,9 @@ Can an observer who adds times and converts between two Abel coordinates also mu
 How does the choice of a continuous height affect the derivative at height one? This survey connects the Kneser normalization and a probability law for fractional height to Lie algebras of vector fields. It derives the direct sum of the exceptional spaces and gives sharp separation rates for pairs with a fixed common lower height and for two specific pairs of moving heights.
 
 [2701.01493v1](https://hexagonmath.org/2701.01493v1) · [PDF](https://hexagonmath.org/pdf/2701.01493v1) · BibTeX `Kato2027TetrationRigiditySurvey` · [AI use](../AI-DISCLOSURE.md#kato2027tetrationrigiditysurvey)
+
+## Arithmetic from Relative Quantities and Iteration
+
+When does a ratio table recover arithmetic on the original numbers? The survey compares changes of coordinates with the information carried by iteration. Individually named Kneser tetrations cannot define successor, even with unary predicates and parameters. A single graph with a variable base ranging over a set dense on a final interval uniformly defines order, addition, multiplication, positive exponentiation and the positive integers without parameters.
+
+[2701.01490v1](https://hexagonmath.org/2701.01490v1) · [PDF](https://hexagonmath.org/pdf/2701.01490v1) · BibTeX `Kato2027RelativeArithmeticSurvey` · [AI use](../AI-DISCLOSURE.md#kato2027relativearithmeticsurvey)

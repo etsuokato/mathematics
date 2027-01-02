@@ -16,6 +16,9 @@
 **Rigidity of Continuous Tetration**  
 [2701.01493v1](https://hexagonmath.org/2701.01493v1) · [PDF](https://hexagonmath.org/pdf/2701.01493v1) · BibTeX `Kato2027TetrationRigiditySurvey`
 
+**Arithmetic from Relative Quantities and Iteration**  
+[2701.01490v1](https://hexagonmath.org/2701.01490v1) · [PDF](https://hexagonmath.org/pdf/2701.01490v1) · BibTeX `Kato2027RelativeArithmeticSurvey`
+
 ## [Kneser tetration and its applications](topics/tetration.md)
 
 **Abel functions for exponential maps: Kneser's construction, sharp growth and analytic dependence**  
