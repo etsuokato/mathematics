@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Research map](../RESEARCH-MAP.md) · [BibTeX](../references.bib)
 
-For an overview of the collection, start with the reading guide on page 21 of Recovering Mathematical Structure from Partial Information. For information costs, see Section 4 of Identifying Relative Entropy from Constrained Choice for exact identification and Sections 8–11 for approximate or finite observations. For Abel transitions, compare the field on slopes in Section 4 with the obstruction on the time line in Section 10.
+For an overview of the collection, start with the reading guide on page 21 of Recovering Mathematical Structure from Partial Information. For information costs, see Section 4 of Identifying Relative Entropy from Constrained Choice for exact identification and Sections 8–11 for approximate or finite observations. For Abel transitions, compare the field on slopes in Section 4 with the obstruction on the time line in Section 10. For continuous tetration, follow the height derivative from the Abel coordinate in Section 2 to the phase law in Section 6. Section 7 compares two ways to measure distances between function spaces.
 
 ## Recovering Mathematical Structure from Partial Information: Relative quantities, iteration, rigidity, and statistical identification
 
@@ -21,3 +21,9 @@ When do observed choices identify relative entropy? This survey compares six pap
 Can an observer who adds times and converts between two Abel coordinates also multiply times? This survey explains how the transition determines both exponential parameters and interprets a real exponential field. For analytic coordinates, a uniform bound on unary boundaries rules out multiplication on the original time line. A smooth example shows why regularity matters.
 
 [2701.01474v1](https://hexagonmath.org/2701.01474v1) · [PDF](https://hexagonmath.org/pdf/2701.01474v1) · BibTeX `Kato2027AbelTransitionsSurvey` · [AI use](../AI-DISCLOSURE.md#kato2027abeltransitionssurvey)
+
+## Rigidity of Continuous Tetration
+
+How does the choice of a continuous height affect the derivative at height one? This survey connects the Kneser normalization and a probability law for fractional height to Lie algebras of vector fields. It derives the direct sum of the exceptional spaces and gives sharp separation rates for pairs with a fixed common lower height and for two specific pairs of moving heights.
+
+[2701.01493v1](https://hexagonmath.org/2701.01493v1) · [PDF](https://hexagonmath.org/pdf/2701.01493v1) · BibTeX `Kato2027TetrationRigiditySurvey` · [AI use](../AI-DISCLOSURE.md#kato2027tetrationrigiditysurvey)

@@ -33,6 +33,15 @@ ChatGPT (GPT-6.3 Astra), including the use of Codex, was used to investigate pri
 ChatGPT (GPT-6.3 Astra) was used for literature comparison, mathematical derivations, proof checks, examples, drafting and revision. Codex was used to prepare and check the LaTeX source and PDF. Claude Opus 5.6 and Gemini 3.1 Pro reviewed three successive drafts and checked the typography and formatting of three subsequent drafts. Their comments informed corrections to cross-references and revisions of the historical discussion, notation and proof details. The manuscript is primarily AI-generated.
 [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01474v1#page=35)
 
+### Kato2027TetrationRigiditySurvey
+
+[Rigidity of Continuous Tetration](https://hexagonmath.org/2701.01493v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT (GPT-6.3 Astra), including the use of Codex, compared sources, investigated prior work, developed and checked proofs and examples, drafted and revised the survey, and prepared and checked the LaTeX source and PDF. This included the valuation argument in Section 5.5. Claude Opus 5.6 and Gemini 3.1 Pro provided four rounds of AI review and checked the formatting. Claude proposed the double-zero upper bound and Hausdorff lower bound for adjacent heights, the counterexample in Proposition 7.4 and the two-scale proof of Proposition 7.5. ChatGPT checked these proposals, developed the three-point lower bound, extended it to all larger second heights, derived the six-sample estimate and made explicit the lower bound with a constant first numerator.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01493v1#page=40)
+
 ## Kneser tetration and its applications
 
 ### Kato2026Abel

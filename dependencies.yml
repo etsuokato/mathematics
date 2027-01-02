@@ -25,6 +25,7 @@ papers:
     - Iteration-Successor
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
+    - Tetration-Rigidity-Survey
     indirect_inputs: []
   Exceptional:
     key: Kato2026Pairs
@@ -35,6 +36,7 @@ papers:
     - Bayesian
     - Sum-Direct
     - Recovering-Mathematical-Structure
+    - Tetration-Rigidity-Survey
     indirect_inputs: []
   Bayesian:
     key: Kato2026Bayes
@@ -44,6 +46,7 @@ papers:
     - Abel
     - Exceptional
     - Recovering-Mathematical-Structure
+    - Tetration-Rigidity-Survey
     indirect_inputs: []
   Sum-Direct:
     key: Kato2026Relations
@@ -52,6 +55,7 @@ papers:
       rigidity'
     cited_by:
     - Recovering-Mathematical-Structure
+    - Tetration-Rigidity-Survey
     indirect_inputs: []
   Change-of-Base:
     key: Kato2026Integers
@@ -73,6 +77,7 @@ papers:
     - Abel-G5
     - Recovering-Mathematical-Structure
     - Abel-Transitions-Survey
+    - Tetration-Rigidity-Survey
     indirect_inputs: []
   MomentDepth-A:
     key: Kato2026MomentDepth
@@ -379,6 +384,7 @@ papers:
     cited_by:
     - Relative-Entropy-Survey
     - Abel-Transitions-Survey
+    - Tetration-Rigidity-Survey
     indirect_inputs:
     - Abel
     - Change-of-Base
@@ -407,6 +413,12 @@ papers:
     - Abel-G2
     - Abel-G3
     - Abel-G4-G7
+  Tetration-Rigidity-Survey:
+    key: Kato2027TetrationRigiditySurvey
+    hexagon: 2701.01493v1
+    title: Rigidity of Continuous Tetration
+    cited_by: []
+    indirect_inputs: []
 citations:
 - source: Abel
   target: Exceptional
@@ -1743,3 +1755,63 @@ citations:
   bibliography: https://hexagonmath.org/pdf/2701.01474v1#page=37
   note: Section 14.1 relates this survey to Section 5 of the collection overview. The numerical citation
     labels follow that overview.
+- source: Tetration-Rigidity-Survey
+  target: Abel
+  role: rederived
+  reference: '[1]'
+  cited_id: '2612.06091'
+  pages: 2,5,8,9,10,29
+  passage: https://hexagonmath.org/pdf/2701.01493v1#page=5
+  bibliography: https://hexagonmath.org/pdf/2701.01493v1#page=41
+  note: Sections 2.1–2.6 reconstruct the Abel coordinate and prove Theorems 2.1–2.4, covering uniqueness,
+    sharp growth, real analyticity and the large-base derivative bounds.
+- source: Tetration-Rigidity-Survey
+  target: Exceptional
+  role: rederived
+  reference: '[2]'
+  cited_id: '2612.06796'
+  pages: 2,3,11,12,13,14,15,16,20
+  passage: https://hexagonmath.org/pdf/2701.01493v1#page=13
+  bibliography: https://hexagonmath.org/pdf/2701.01493v1#page=41
+  note: Sections 3–4 derive the integer-height fields, the quadratic criterion and the time integral test.
+    Corollary 4.3 excludes exceptional Kneser pairs using the estimates proved in Section 2.
+- source: Tetration-Rigidity-Survey
+  target: Bayesian
+  role: rederived
+  reference: '[3]'
+  cited_id: '2612.06807'
+  pages: 2,22,23,24,26,27,28,29,30
+  passage: https://hexagonmath.org/pdf/2701.01493v1#page=28
+  bibliography: https://hexagonmath.org/pdf/2701.01493v1#page=41
+  note: Section 6 derives the one-level and two-level classifications and the kernel description. Theorem
+    6.6 identifies the phase law using the quotient developed in Section 2.
+- source: Tetration-Rigidity-Survey
+  target: Sum-Direct
+  role: rederived
+  reference: '[4]'
+  cited_id: '2612.07299'
+  pages: 2,16,17,19,20,21,39
+  passage: https://hexagonmath.org/pdf/2701.01493v1#page=17
+  bibliography: https://hexagonmath.org/pdf/2701.01493v1#page=41
+  note: Theorem 5.1 derives the classification of relations and the rational-exponent extension using
+    valuations. Corollary 5.2 gives the direct sum used in Section 7.
+- source: Tetration-Rigidity-Survey
+  target: Change-of-Base
+  role: context
+  reference: '[5]'
+  cited_id: '2612.08229'
+  pages: 2,38
+  passage: https://hexagonmath.org/pdf/2701.01493v1#page=38
+  bibliography: https://hexagonmath.org/pdf/2701.01493v1#page=41
+  note: Section 7.8 distinguishes the use of ordinary real differentiation from definability in a restricted
+    language. The integer recovery result is background only.
+- source: Tetration-Rigidity-Survey
+  target: Recovering-Mathematical-Structure
+  role: context
+  reference: '[S]'
+  cited_id: '2701.00948'
+  pages: 2,41
+  passage: https://hexagonmath.org/pdf/2701.01493v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.01493v1#page=42
+  note: The introduction expands Section 4 of the overview. The numerical citation labels follow that
+    overview.
