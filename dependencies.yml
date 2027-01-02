@@ -590,6 +590,15 @@ papers:
     - Abel-G3
     - Iteration-Information
     - Abel-G4-G7
+  Iteration-Delays:
+    key: Kato2027IterationDelays
+    hexagon: 2701.01584v1
+    title: Recovering Successor from Unlabelled Additive Delays
+    cited_by: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
 citations:
 - source: Abel
   target: Exceptional
@@ -2129,6 +2138,7 @@ reviewed_versions:
   Abel-Transitions-Survey: 2701.01474v1
   Tetration-Rigidity-Survey: 2701.01493v1
   Relative-Arithmetic-Survey: 2701.01490v1
+  Iteration-Delays: 2701.01584v1
 reviews:
 - chain:
   - IterationPairs-C

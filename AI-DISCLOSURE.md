@@ -127,6 +127,14 @@ OpenAI ChatGPT (GPT-6.3 Astra) assisted with mathematical research, checking and
 
 OpenAI ChatGPT (GPT-6.3 Astra) assisted with mathematical research, proof development, drafting and revision. Anthropic Claude Opus 5.6 reviewed the manuscript and proposed proof strategies and extensions, including contributions to Theorem 14 and Proposition 17. Google Gemini 3.1 Pro reviewed the manuscript.
 
+### Kato2027IterationDelays
+
+[Recovering Successor from Unlabelled Additive Delays](https://hexagonmath.org/2701.01584v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+OpenAI ChatGPT (GPT-6.3 Astra) was used throughout the initial research, proof development and verification, literature checks, drafting and revision. OpenAI Codex was used for manuscript editing, LaTeX preparation, PDF compilation and consistency checks. Anthropic Claude Opus 5.6 and Google Gemini 3.1 Pro reviewed the manuscript, checked proofs and suggested literature. Claude Opus 5.6 also proposed the two-copy encoding, direct order test, extensions to cofinite delay sets, isomorphism argument, gcd–lcm reduction, rank bounds, full-table comparison and factorial-interval argument. ChatGPT checked these proposals and developed the parameter count, the necessity proof for the joint classification, the exact rank proof and the finite game argument.
+
 ## Moment problems and quadrature
 
 ### Kato2026MomentDepth

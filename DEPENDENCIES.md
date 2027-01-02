@@ -2,7 +2,7 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**39 papers · 154 citation pairs · 2027-01-02**
+**40 papers · 154 citation pairs · 2027-01-02**
 
 Across 321 paths, the paper graph gives **37 indirect candidates**. The theorem review found **10 proof inputs**, **1 hypothesis-only input** and **26 exclusions**.
 
@@ -69,6 +69,7 @@ For a new release, update the citation data and review each affected chain in [d
 | [Abel-Transitions-Survey](#abel-transitions-survey) | [Abel-G6](#abel-g6), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10), [Abel-G11](#abel-g11), [Abel-G5](#abel-g5) | — | 6 | [Abel-G](#abel-g), [Abel-G2](#abel-g2) | — | 13 |
 | [Tetration-Rigidity-Survey](#tetration-rigidity-survey) | — | — | 0 | — | — | 6 |
 | [Relative-Arithmetic-Survey](#relative-arithmetic-survey) | [Abel](#abel), [Change-of-Base](#change-of-base), [IterationPairs-C](#iterationpairs-c), [Iteration-Successor](#iteration-successor), [Abel-G11](#abel-g11) | — | 7 | [Abel-G](#abel-g), [Abel-G9](#abel-g9), [Abel-G8](#abel-g8), [Abel-G10](#abel-g10) | — | 10 |
+| [Iteration-Delays](#iteration-delays) | — | — | 0 | — | — | 0 |
 
 ## Evidence by paper
 
@@ -932,5 +933,18 @@ No indirect candidates.
 | [25](https://hexagonmath.org/pdf/2701.01490v1#page=43) | [Relative-Arithmetic](#relative-arithmetic) · Unversioned | Rederived | [3,7,8,10,12,13,34,40](https://hexagonmath.org/pdf/2701.01490v1#page=8) | Sections 4–6 derive the two-scale test, calibration, the uniform degree obstruction and periodic coding. Section 13 compares the coding argument with Corollary 15. |
 | [30](https://hexagonmath.org/pdf/2701.01490v1#page=43) | [Abel-G11](#abel-g11) · Unversioned | Proof | [3,37,38,39,41](https://hexagonmath.org/pdf/2701.01490v1#page=37) | The boundary bound of Theorem 1.1 rules out global multiplication in Section 14.4 and in the distinct-base case of Proposition 14.2 after a common conjugacy. |
 | [S](https://hexagonmath.org/pdf/2701.01490v1#page=43) | [Recovering-Mathematical-Structure](#recovering-mathematical-structure) · Unversioned | Context | [3](https://hexagonmath.org/pdf/2701.01490v1#page=3) | The introduction places the survey in the broader reconstruction programme and retains the numerical reference labels of the overview. |
+
+[Back to index](#index)
+
+### Iteration-Delays
+
+**Recovering Successor from Unlabelled Additive Delays**  
+[2701.01584v1](https://hexagonmath.org/2701.01584v1) · `Kato2027IterationDelays`
+
+**Cited by** —
+
+No indirect candidates.
+
+This paper cites no other paper in this collection.
 
 [Back to index](#index)

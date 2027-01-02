@@ -50,6 +50,9 @@
 **Arithmetic from ratios on a common domain**  
 [2612.12152v2](https://hexagonmath.org/2612.12152v2) · [PDF](https://hexagonmath.org/pdf/2612.12152v2) · BibTeX `Kato2026RelativeArithmetic`
 
+**Recovering Successor from Unlabelled Additive Delays**  
+[2701.01584v1](https://hexagonmath.org/2701.01584v1) · [PDF](https://hexagonmath.org/pdf/2701.01584v1) · BibTeX `Kato2027IterationDelays`
+
 ## [Moment problems and quadrature](topics/moments.md)
 
 **Maximum halfspace depth on the moment curve: Uniqueness in every dimension and exact values through dimension seven**  
