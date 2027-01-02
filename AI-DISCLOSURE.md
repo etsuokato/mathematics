@@ -143,6 +143,16 @@ OpenAI ChatGPT (GPT-6.3 Astra) was used throughout the initial research, proof d
 
 OpenAI ChatGPT (GPT-6.3 Astra) was used throughout the initial research, proof development and verification, literature review, drafting and revision. OpenAI Codex edited the manuscript, prepared the LaTeX source, compiled the PDF and checked consistency. Anthropic Claude Opus 5.6 reviewed four drafts and checked formatting and consistency. It proposed the bounded-difference criterion, coset interchange, extensions beyond monoids, the finite-parameter classification and extensions of the sharp count, a density test and a comparison with projected delays. Google Gemini 3.1 Pro reviewed the first two drafts and suggested clarifications and references. ChatGPT verified the proposals, developed elimination for arbitrary offsets and proved the density equivalence and the strict loss of definability under projection.
 
+### Kato2027IterationAffine
+
+[Recovering Real Arithmetic from Affine Orbit Transitions](https://hexagonmath.org/2701.01650v1)
+
+**Primarily AI-generated text** · **Human understanding: no parts**
+
+ChatGPT (GPT-6.3 Astra), including the use of Codex, was used throughout the initial research, proof development and verification, literature review, drafting and revision. Codex was used to edit the manuscript, prepare and check the LaTeX source and PDF, and verify references. ChatGPT checked the proposed arguments, gave the direct algebraic reduction to a single expression, modified the initialization in Theorem 5.3, developed the unmarked order test in Example 7.2 and extended Theorem 7.3 to arbitrary nonempty displacement sets and finitely many parameters. It verified the bounded-ratio construction in Example 7.6 and supplied the explicit product test there. It also checked the comparison with restricted multiplication against the cited sources.
+Claude Opus 5.6 provided AI review of successive drafts and checked the formatting and consistency of the Markdown, LaTeX and PDF files. Its proposals included the construction underlying Theorem 5.3, the parameter argument, the reduction to one expression, the extensions to orbit tables and restricted intercepts, the comparisons in Remarks 5.4 and 5.5, the order example and the converse for translation families containing the identity. It also suggested the comparison with discrete time, Proposition 7.4, Example 7.5 and the counterexample in Example 7.6, including the recovery of addition from small displacements. Gemini 3.1 Pro provided AI review of proofs, literature and exposition.
+[AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01650v1#page=12)
+
 ## Moment problems and quadrature
 
 ### Kato2026MomentDepth

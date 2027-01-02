@@ -2,7 +2,7 @@
 
 [Home](README.md) · [All papers](PAPERS.md) · [Research map](RESEARCH-MAP.md) · [Machine-readable data](dependencies.yml)
 
-**42 papers · 159 citation pairs · 2027-01-02**
+**43 papers · 162 citation pairs · 2027-01-02**
 
 Across 321 paths, the paper graph gives **37 indirect candidates**. The theorem review found **10 proof inputs**, **1 hypothesis-only input** and **26 exclusions**.
 
@@ -24,7 +24,7 @@ For a new release, update the citation data and review each affected chain in [d
 | Hypothesis | 4 | A cited result verifies a hypothesis for a particular case. |
 | Rederived | 29 | The paper also derives the result or the part it needs. |
 | Application | 6 | An example, interpretation or follow-up observation uses or illustrates the result. |
-| Context | 61 | The citation identifies background, a comparison, notation or a method. |
+| Context | 64 | The citation identifies background, a comparison, notation or a method. |
 
 ## Index
 
@@ -72,6 +72,7 @@ For a new release, update the citation data and review each affected chain in [d
 | [Iteration-Delays](#iteration-delays) | — | — | 0 | — | — | 0 |
 | [Iteration-Reconstruction](#iteration-reconstruction) | — | — | 0 | — | — | 3 |
 | [Iteration-RealRoots](#iteration-realroots) | [Iteration-Dimension](#iteration-dimension), [Iteration-Radicals](#iteration-radicals) | — | 0 | — | — | 2 |
+| [Iteration-Affine](#iteration-affine) | — | — | 0 | — | — | 3 |
 
 ## Evidence by paper
 
@@ -475,7 +476,7 @@ No indirect candidates.
 **Arithmetic from ratios on a common domain**  
 [2612.12152v2](https://hexagonmath.org/2612.12152v2) · `Kato2026RelativeArithmetic`
 
-**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey), [Iteration-Reconstruction](#iteration-reconstruction)
+**Cited by** [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey), [Iteration-Reconstruction](#iteration-reconstruction), [Iteration-Affine](#iteration-affine)
 
 No indirect candidates.
 
@@ -492,7 +493,7 @@ No indirect candidates.
 **Named iterates and a variable base: limits of arithmetic recovery**  
 [2612.12195v3](https://hexagonmath.org/2612.12195v3) · `Kato2026IterationInformation`
 
-**Cited by** [Iteration-Successor](#iteration-successor), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey), [Iteration-Reconstruction](#iteration-reconstruction)
+**Cited by** [Iteration-Successor](#iteration-successor), [Recovering-Mathematical-Structure](#recovering-mathematical-structure), [Relative-Arithmetic-Survey](#relative-arithmetic-survey), [Iteration-Reconstruction](#iteration-reconstruction), [Iteration-Affine](#iteration-affine)
 
 No indirect candidates.
 
@@ -956,7 +957,7 @@ This paper cites no other paper in this collection.
 **What Can an Iteration Table Recover? Time, Updates and Arithmetic**  
 [2701.01621v1](https://hexagonmath.org/2701.01621v1) · `Kato2027IterationReconstruction`
 
-**Cited by** —
+**Cited by** [Iteration-Affine](#iteration-affine)
 
 No indirect candidates.
 
@@ -981,5 +982,22 @@ No indirect candidates.
 |---|---|---|---|---|
 | [1](https://hexagonmath.org/pdf/2701.01640v1#page=8) | [Iteration-Dimension](#iteration-dimension) · Unversioned | Proof | [1, 4](https://hexagonmath.org/pdf/2701.01640v1#page=4) | Proposition 3.3 uses Theorem 2.1 to deduce finite transcendence degree from a semialgebraic realization. Section 1 states the same necessity for bounded-degree root selection. |
 | [2](https://hexagonmath.org/pdf/2701.01640v1#page=8) | [Iteration-Radicals](#iteration-radicals) · Unversioned | Proof | [1–7](https://hexagonmath.org/pdf/2701.01640v1#page=4) | Corollary 3.2 uses Lemma 8.4 and its proof to preserve the allowed radical primes. Lemma 5.1 invokes Proposition 3.1 for the shift inclusion and group embedding used in Theorem 5.2. Theorem 3.1 adapts Theorem 8.5. Theorem 4.2 extends the examples in Lemma 6.3 and Proposition 6.5. Section 5 compares Theorems 4.1 and 8.2. |
+
+[Back to index](#index)
+
+### Iteration-Affine
+
+**Recovering Real Arithmetic from Affine Orbit Transitions**  
+[2701.01650v1](https://hexagonmath.org/2701.01650v1) · `Kato2027IterationAffine`
+
+**Cited by** —
+
+No indirect candidates.
+
+| Ref. | Cited paper | Role | PDF pp. | Use |
+|---|---|---|---|---|
+| [4](https://hexagonmath.org/pdf/2701.01650v1#page=11) | [Iteration-Information](#iteration-information) · Unversioned | Context | [2](https://hexagonmath.org/pdf/2701.01650v1#page=2) | The introduction compares named iterates with a variable base. No result about iterates enters the proofs. |
+| [5](https://hexagonmath.org/pdf/2701.01650v1#page=11) | [Relative-Arithmetic](#relative-arithmetic) · Unversioned | Context | [2](https://hexagonmath.org/pdf/2701.01650v1#page=2) | The introduction contrasts the reuse of outputs in ratio tables with separate time and output sorts in orbit tables. |
+| [12](https://hexagonmath.org/pdf/2701.01650v1#page=12) | [Iteration-Reconstruction](#iteration-reconstruction) · Unversioned | Context | [9](https://hexagonmath.org/pdf/2701.01650v1#page=9) | The comparison after Theorem 7.3 contrasts the bounded differences theorem for discrete time with equality of differences on the real line. The proof of Theorem 7.3 is independent. |
 
 [Back to index](#index)

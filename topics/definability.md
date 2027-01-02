@@ -45,3 +45,9 @@ Suppose we observe only whether the difference between two natural numbers belon
 When the rows of an iteration table are translates of one injective sequence, which relations on time can the table define? The greatest common divisor d of the offsets determines the positive shifts definable without parameters. With finitely many parameters, order and addition are recoverable exactly when the normalized offsets have finite arithmetic diameter. In that case, successor, order and addition each require exactly d − 1 parameters.
 
 [2701.01621v1](https://hexagonmath.org/2701.01621v1) · [PDF](https://hexagonmath.org/pdf/2701.01621v1) · BibTeX `Kato2027IterationReconstruction` · [AI use](../AI-DISCLOSURE.md#kato2027iterationreconstruction)
+
+## Recovering Real Arithmetic from Affine Orbit Transitions
+
+When all intercepts are allowed and the slopes include 1, the affine evaluation relation with 0 and 1 marked defines real multiplication exactly when a single rational expression in the allowed slopes takes every real value. For analytic slope sets, generating the real field suffices. In general, even a rigid marked structure can fail to define order.
+
+[2701.01650v1](https://hexagonmath.org/2701.01650v1) · [PDF](https://hexagonmath.org/pdf/2701.01650v1) · BibTeX `Kato2027IterationAffine` · [AI use](../AI-DISCLOSURE.md#kato2027iterationaffine)

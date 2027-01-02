@@ -905,3 +905,21 @@ papers:
     ChatGPT (GPT-6.3 Astra) was used throughout the initial research, development and verification of proofs, literature review, drafting and revision. Work in Codex with the same model included checking the ordered tower argument and the solvable case, verifying the examples, checking references, and preparing the LaTeX source and PDF. Claude Opus 5.6 provided AI review of successive drafts, checked the manuscript's formatting, identified related literature, and proposed the refinement using simple sections in Lemma 4.1 and the formula and proof in Theorem 5.2.
 
     [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01640v1#page=8)
+- key: Kato2027IterationAffine
+  hexagon: 2701.01650v1
+  year: 2027
+  topic: definability
+  title: Recovering Real Arithmetic from Affine Orbit Transitions
+  summary: >-
+    When all intercepts are allowed and the slopes include 1, the affine evaluation relation
+    with 0 and 1 marked defines real multiplication exactly when a single rational expression
+    in the allowed slopes takes every real value. For analytic slope sets, generating the real
+    field suffices. In general, even a rigid marked structure can fail to define order.
+  text_origin: Primarily AI-generated text
+  human_understanding: no parts
+  ai: >-
+    ChatGPT (GPT-6.3 Astra), including the use of Codex, was used throughout the initial research, proof development and verification, literature review, drafting and revision. Codex was used to edit the manuscript, prepare and check the LaTeX source and PDF, and verify references. ChatGPT checked the proposed arguments, gave the direct algebraic reduction to a single expression, modified the initialization in Theorem 5.3, developed the unmarked order test in Example 7.2 and extended Theorem 7.3 to arbitrary nonempty displacement sets and finitely many parameters. It verified the bounded-ratio construction in Example 7.6 and supplied the explicit product test there. It also checked the comparison with restricted multiplication against the cited sources.
+
+    Claude Opus 5.6 provided AI review of successive drafts and checked the formatting and consistency of the Markdown, LaTeX and PDF files. Its proposals included the construction underlying Theorem 5.3, the parameter argument, the reduction to one expression, the extensions to orbit tables and restricted intercepts, the comparisons in Remarks 5.4 and 5.5, the order example and the converse for translation families containing the identity. It also suggested the comparison with discrete time, Proposition 7.4, Example 7.5 and the counterexample in Example 7.6, including the recovery of addition from small displacements. Gemini 3.1 Pro provided AI review of proofs, literature and exposition.
+
+    [AI disclosure in the PDF](https://hexagonmath.org/pdf/2701.01650v1#page=12)

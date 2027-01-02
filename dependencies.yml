@@ -346,6 +346,7 @@ papers:
     - Recovering-Mathematical-Structure
     - Relative-Arithmetic-Survey
     - Iteration-Reconstruction
+    - Iteration-Affine
     indirect_candidates: []
     confirmed_proof: []
     confirmed_hypothesis: []
@@ -359,6 +360,7 @@ papers:
     - Recovering-Mathematical-Structure
     - Relative-Arithmetic-Survey
     - Iteration-Reconstruction
+    - Iteration-Affine
     indirect_candidates: []
     confirmed_proof: []
     confirmed_hypothesis: []
@@ -608,7 +610,8 @@ papers:
     key: Kato2027IterationReconstruction
     hexagon: 2701.01621v1
     title: What Can an Iteration Table Recover? Time, Updates and Arithmetic
-    cited_by: []
+    cited_by:
+    - Iteration-Affine
     indirect_candidates: []
     confirmed_proof: []
     confirmed_hypothesis: []
@@ -617,6 +620,15 @@ papers:
     key: Kato2027IterationRealRoots
     hexagon: 2701.01640v1
     title: Bounded-Degree Real Root Selection in Analytic Orbit Realization
+    cited_by: []
+    indirect_candidates: []
+    confirmed_proof: []
+    confirmed_hypothesis: []
+    excluded: []
+  Iteration-Affine:
+    key: Kato2027IterationAffine
+    hexagon: 2701.01650v1
+    title: Recovering Real Arithmetic from Affine Orbit Transitions
     cited_by: []
     indirect_candidates: []
     confirmed_proof: []
@@ -2165,6 +2177,33 @@ citations:
   passage: https://hexagonmath.org/pdf/2701.01640v1#page=4
   bibliography: https://hexagonmath.org/pdf/2701.01640v1#page=8
   note: Corollary 3.2 uses Lemma 8.4 and its proof to preserve the allowed radical primes. Lemma 5.1 invokes Proposition 3.1 for the shift inclusion and group embedding used in Theorem 5.2. Theorem 3.1 adapts Theorem 8.5. Theorem 4.2 extends the examples in Lemma 6.3 and Proposition 6.5. Section 5 compares Theorems 4.1 and 8.2.
+- source: Iteration-Affine
+  target: Iteration-Information
+  role: context
+  reference: '[4]'
+  cited_id: '2612.12195'
+  pages: '2'
+  passage: https://hexagonmath.org/pdf/2701.01650v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.01650v1#page=11
+  note: The introduction compares named iterates with a variable base. No result about iterates enters the proofs.
+- source: Iteration-Affine
+  target: Relative-Arithmetic
+  role: context
+  reference: '[5]'
+  cited_id: '2612.12152'
+  pages: '2'
+  passage: https://hexagonmath.org/pdf/2701.01650v1#page=2
+  bibliography: https://hexagonmath.org/pdf/2701.01650v1#page=11
+  note: The introduction contrasts the reuse of outputs in ratio tables with separate time and output sorts in orbit tables.
+- source: Iteration-Affine
+  target: Iteration-Reconstruction
+  role: context
+  reference: '[12]'
+  cited_id: '2701.01621'
+  pages: '9'
+  passage: https://hexagonmath.org/pdf/2701.01650v1#page=9
+  bibliography: https://hexagonmath.org/pdf/2701.01650v1#page=12
+  note: The comparison after Theorem 7.3 contrasts the bounded differences theorem for discrete time with equality of differences on the real line. The proof of Theorem 7.3 is independent.
 reviewed_versions:
   Abel: 2612.06091v2
   Exceptional: 2612.06796v2
@@ -2208,6 +2247,7 @@ reviewed_versions:
   Iteration-Delays: 2701.01584v1
   Iteration-Reconstruction: 2701.01621v1
   Iteration-RealRoots: 2701.01640v1
+  Iteration-Affine: 2701.01650v1
 reviews:
 - chain:
   - IterationPairs-C

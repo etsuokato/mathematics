@@ -56,6 +56,9 @@
 **What Can an Iteration Table Recover? Time, Updates and Arithmetic**  
 [2701.01621v1](https://hexagonmath.org/2701.01621v1) · [PDF](https://hexagonmath.org/pdf/2701.01621v1) · BibTeX `Kato2027IterationReconstruction`
 
+**Recovering Real Arithmetic from Affine Orbit Transitions**  
+[2701.01650v1](https://hexagonmath.org/2701.01650v1) · [PDF](https://hexagonmath.org/pdf/2701.01650v1) · BibTeX `Kato2027IterationAffine`
+
 ## [Moment problems and quadrature](topics/moments.md)
 
 **Maximum halfspace depth on the moment curve: Uniqueness in every dimension and exact values through dimension seven**  
